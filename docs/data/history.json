@@ -714,6 +714,11 @@
    "em": "2026-11-18T20:38:37.535Z",
    "preco": 28.9,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-11-28T17:37:17.670Z",
+   "preco": 48.4,
+   "fonte": "promobit"
   }
  ],
  "ebike-descontaminante-ferroso": [
@@ -1436,6 +1441,11 @@
    "em": "2026-11-28T07:57:10.537Z",
    "preco": 6,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-11-28T17:37:17.670Z",
+   "preco": 13,
+   "fonte": "promobit"
   }
  ],
  "estufa-moc3063": [
@@ -1641,6 +1651,11 @@
    "em": "2026-11-27T23:30:07.714Z",
    "preco": 46.41,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-11-28T17:37:17.670Z",
+   "preco": 13,
+   "fonte": "promobit"
   }
  ],
  "estufa-zmpt101b": [
@@ -1794,6 +1809,11 @@
   {
    "em": "2026-11-28T07:57:10.537Z",
    "preco": 6,
+   "fonte": "promobit"
+  },
+  {
+   "em": "2026-11-28T17:37:17.670Z",
+   "preco": 13,
    "fonte": "promobit"
   }
  ],
@@ -2030,6 +2050,11 @@
   {
    "em": "2026-11-28T07:57:10.537Z",
    "preco": 6,
+   "fonte": "promobit"
+  },
+  {
+   "em": "2026-11-28T17:37:17.670Z",
+   "preco": 13,
    "fonte": "promobit"
   }
  ],
