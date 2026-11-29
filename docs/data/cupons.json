@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-29T02:38:50.784Z",
+ "geradoEm": "2026-11-29T07:37:37.798Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -8,56 +8,56 @@
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
     {
+     "codigo": "VALEAPENANOMELI25",
+     "descricao": "Desconto de 25% em produtos selecionados, limitado a R$ 500.",
+     "titulo": "Economize 25% em produtos selecionados",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "SUPERPROMO15",
+     "descricao": "Desconto de 15% em produtos selecionados, limitado a R$ 500.",
+     "titulo": "Garanta 15% OFF usando código Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "PROMONOML30",
+     "descricao": "Desconto de 30% em produtos selecionados, limitado a R$ 500.",
+     "titulo": "Aproveite 30% de economia em suas compras",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "COMMELI25",
+     "descricao": "Desconto de 25% em produtos selecionados, limitado a R$ 500.",
+     "titulo": "Seu cupom Mercado Livre com 25% de desconto",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "AMOMELI30",
+     "descricao": "Desconto de 30% em produtos selecionados, limitado a R$ 500.",
+     "titulo": "Cupom Mercado Livre oferece 30% OFF em itens selecionados",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "QUEROPROMOS22",
      "descricao": "Desconto de 22% em produtos selecionados, limitado a R$ 500.",
      "titulo": "Use o código Mercado Livre e ganhe 22% de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PROMOFLASH18",
      "descricao": "Desconto de 18% em produtos selecionados, limitado a R$ 500.",
      "titulo": "Ganhe 18% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CORREPROAPP25",
      "descricao": "Desconto de 25% em produtos selecionados, limitado a R$ 500.",
      "titulo": "25% de desconto em suas compras",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "CORREAQUIML30",
-     "descricao": "Desconto de 30% em produtos selecionados, limitado a R$ 500.",
-     "titulo": "Economize 30% usando código Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "CORREAQUIML25",
-     "descricao": "Desconto de 25% em produtos selecionados, limitado a R$ 500.",
-     "titulo": "Garanta 25% OFF em produtos selecionados",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "CHEGUEIML25",
-     "descricao": "Desconto de 25% em produtos selecionados, limitado a R$ 500.",
-     "titulo": "Cupom Mercado Livre garante 25% de desconto",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "BOMDEMAIS25",
-     "descricao": "Desconto de 25% em produtos selecionados, limitado a R$ 500.",
-     "titulo": "Aproveite 25% OFF em seus pedidos",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "CUPONOMOVEIS",
-     "descricao": "Em compras a partir de R$859 em produtos selecionados.",
-     "titulo": "R$150 OFF com cupom Mercado Livre exclusivo",
-     "verificadoHoje": true
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-11-29T02:38:50.784Z"
+   "em": "2026-11-29T07:37:37.798Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-11-29T02:38:50.784Z"
+   "em": "2026-11-29T07:37:37.798Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-11-29T02:38:50.784Z"
+   "em": "2026-11-29T07:37:37.798Z"
   },
   {
    "loja": "Magalu",
@@ -185,7 +185,7 @@
      "codigo": "LU100",
      "descricao": "Economize R$100 ao usar o código promocional no carrinho de compras.",
      "titulo": "Economize R$100 com cupom Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAGALU100",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-11-29T02:38:50.784Z"
+   "em": "2026-11-29T07:37:37.798Z"
   },
   {
    "loja": "KaBuM",
@@ -243,7 +243,7 @@
      "codigo": "HYPERX10",
      "descricao": "Seleção de periféricos com 10% de desconto.",
      "titulo": "Os melhores itens do site com 10% OFF utilizando cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "NOTE15OFF",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-11-29T02:38:50.784Z"
+   "em": "2026-11-29T07:37:37.798Z"
   }
  ]
 }
