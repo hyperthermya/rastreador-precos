@@ -690,6 +690,11 @@
    "em": "2026-11-27T12:36:54.344Z",
    "preco": 179.01,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-11-29T17:56:23.174Z",
+   "preco": 178.38,
+   "fonte": "zoom"
   }
  ],
  "ebike-manete-freio-hidraulico": [
@@ -1676,6 +1681,11 @@
    "em": "2026-11-29T07:37:37.798Z",
    "preco": 18.35,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-11-29T17:56:23.174Z",
+   "preco": 46.41,
+   "fonte": "zoom"
   }
  ],
  "estufa-zmpt101b": [
@@ -1845,6 +1855,11 @@
    "em": "2026-11-29T07:37:37.798Z",
    "preco": 18.35,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-11-29T17:56:23.174Z",
+   "preco": 20.34,
+   "fonte": "zoom"
   }
  ],
  "estufa-aht20-bmp280": [
@@ -1979,6 +1994,11 @@
    "em": "2026-11-29T07:37:37.798Z",
    "preco": 18.35,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-11-29T17:56:23.174Z",
+   "preco": 30.63,
+   "fonte": "zoom"
   }
  ],
  "estufa-74hc595": [
@@ -2101,6 +2121,11 @@
    "em": "2026-11-29T07:37:37.798Z",
    "preco": 18.35,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-11-29T17:56:23.174Z",
+   "preco": 18.9,
+   "fonte": "zoom"
   }
  ],
  "estufa-fugu2-indutor-100uh": [
