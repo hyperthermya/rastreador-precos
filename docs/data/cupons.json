@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-30T01:21:19.772Z",
+ "geradoEm": "2026-11-30T10:18:52.968Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -7,12 +7,6 @@
    "alerta": true,
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
-    {
-     "codigo": "CUPONOMOVEIS",
-     "descricao": "Em compras a partir de R$859 em produtos selecionados.",
-     "titulo": "R$150 OFF com cupom Mercado Livre exclusivo",
-     "verificadoHoje": true
-    },
     {
      "codigo": "VALEAPENANOMELI25",
      "descricao": "Desconto de 25% em produtos selecionados, limitado a R$ 500.",
@@ -54,10 +48,16 @@
      "descricao": "Desconto de 18% em produtos selecionados, limitado a R$ 500.",
      "titulo": "Ganhe 18% OFF com cupom Mercado Livre",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "CORREPROAPP25",
+     "descricao": "Desconto de 25% em produtos selecionados, limitado a R$ 500.",
+     "titulo": "25% de desconto em suas compras",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-11-30T01:21:19.772Z"
+   "em": "2026-11-30T10:18:52.968Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-11-30T01:21:19.772Z"
+   "em": "2026-11-30T10:18:52.968Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-11-30T01:21:19.772Z"
+   "em": "2026-11-30T10:18:52.968Z"
   },
   {
    "loja": "Magalu",
@@ -185,7 +185,7 @@
      "codigo": "LU100",
      "descricao": "Economize R$100 ao usar o código promocional no carrinho de compras.",
      "titulo": "Economize R$100 com cupom Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAGALU100",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-11-30T01:21:19.772Z"
+   "em": "2026-11-30T10:18:52.968Z"
   },
   {
    "loja": "KaBuM",
@@ -243,7 +243,7 @@
      "codigo": "HYPERX10",
      "descricao": "Seleção de periféricos com 10% de desconto.",
      "titulo": "Os melhores itens do site com 10% OFF utilizando cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "NOTE15OFF",
@@ -255,6 +255,12 @@
      "codigo": "DISCONELES",
      "descricao": "Válido na compra do Console Sony PlayStation 5 com Leitor de Discos e 2 jogos..",
      "titulo": "R$500 OFF no PlayStation 5 com 2 jogos aplicando cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "SOFTWARES12",
+     "descricao": "Desconto válido para produtos selecionados.",
+     "titulo": "Cupom KaBuM! oferece 12% OFF em suas compras",
      "verificadoHoje": false
     },
     {
@@ -280,16 +286,10 @@
      "descricao": "Aplique o cupom KaBuM! no carrinho de compras.",
      "titulo": "Seleção de Monitores com 15% de desconto",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "JBL30",
-     "descricao": "Confira os produtos da seleção e aproveite para economizar sem sair de casa!",
-     "titulo": "Itens da JBL com 30% de desconto",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-11-30T01:21:19.772Z"
+   "em": "2026-11-30T10:18:52.968Z"
   }
  ]
 }
