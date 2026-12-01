@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-30T23:33:06.514Z",
+ "geradoEm": "2026-12-01T05:51:13.426Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,53 +11,53 @@
      "codigo": "OFERTABF20",
      "descricao": "Em compras acima de R$159, com desconto limitado a R$200.",
      "titulo": "Cupom Mercado Livre garante 20% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CHEGUEIML30",
      "descricao": "30% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Desconto imperdível de 30% utilizando cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "VEMPROMELI25",
      "descricao": "25% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Mercado Livre oferece 25% de desconto com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAISPORMENOS25",
      "descricao": "25% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Obtenha desconto de 25% com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "QUEROPROMO22",
      "descricao": "22% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "22% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "QUEROJA25",
      "descricao": "25% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Suas compras com 25% de economia no Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PROMOFLASH15",
      "descricao": "15% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Aplique cupom Mercado Livre e tenha 15% OFF em seus pedidos",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PROMOFASHION",
      "descricao": "Em compras acima de R$79, com desconto limitado a R$20.",
      "titulo": "O melhor da moda com 15% de desconto aplicando cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-11-30T23:33:06.514Z"
+   "em": "2026-12-01T05:51:13.426Z"
   },
   {
    "loja": "Amazon",
@@ -69,7 +69,7 @@
      "codigo": "PRIMEIRA20BF",
      "descricao": "R$20 OFF na primeira compra.",
      "titulo": "Amazon oferece R$20 OFF com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "BLACK150",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-11-30T23:33:06.514Z"
+   "em": "2026-12-01T05:51:13.426Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-11-30T23:33:06.514Z"
+   "em": "2026-12-01T05:51:13.426Z"
   },
   {
    "loja": "Magalu",
@@ -185,31 +185,31 @@
      "codigo": "LU100",
      "descricao": "Economize R$100 ao usar o código promocional no carrinho de compras.",
      "titulo": "Economize R$100 com cupom Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU50",
      "descricao": "R$50 OFF para itens selecionados vendidos pelo Magalu.",
      "titulo": "R$50 OFF utilizando cupom Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU350",
      "descricao": "Válido apenas para ofertas selecionadas.",
      "titulo": "Cupom Magalu garante R$350 OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU300",
      "descricao": "Aplique o cupom de desconto no carrinho de compras.",
      "titulo": "R$300 OFF em suas compras",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU200",
      "descricao": "Válido apenas nas compras acima de R$2.300.",
      "titulo": "Economize R$200 com voucher Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAGALU100",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-11-30T23:33:06.514Z"
+   "em": "2026-12-01T05:51:13.426Z"
   },
   {
    "loja": "KaBuM",
@@ -243,53 +243,53 @@
      "codigo": "BFSUPORTE",
      "descricao": "Válido nas compras da seleção.",
      "titulo": "Produtos selecionados com 10% OFF usando cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "BFSETUP10",
      "descricao": "A melhor maneira de economizar em suas compras.",
      "titulo": "Monte seu setup com 10% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "TEL250",
      "descricao": "Válido para os smartphones do link. Aplique o cupom no carrinho de compras.",
      "titulo": "Smartphones com R$250 OFF",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "TEL40",
-     "descricao": "Válido para os smartphones Motorola do link.",
-     "titulo": "Compre Smartphone Motorola com R$40 OFF usando cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "IMPRESS7OFF",
-     "descricao": "Válido para as impressoras da seleção. Aplique o cupom no carrinho de compras.",
-     "titulo": "Impressoras selecionadas com 7% OFF usando código KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "TEL30",
-     "descricao": "Válido para os smartphones do link, como Galaxy A07 e Moto G06. Aplique o cupom no carrinho de compras.",
-     "titulo": "Suas compras com R$30 de desconto",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "JOGUIN",
-     "descricao": "Desconto válido para produtos selecionados.",
-     "titulo": "Cupom KaBuM! oferece 45% OFF em seleção de jogos",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "100NOPS5",
      "descricao": "Válido para o console PlayStation 5 Slim Digital Branco com 2 jogos. Aplique o cupom no carrinho de compras.",
      "titulo": "Ganhe R$100 OFF no PlayStation 5",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "RELAX5",
+     "descricao": "Válido para a Cadeira de Escritório Presidente Legacy Preta.",
+     "titulo": "Aproveite 5% de desconto usando código KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "TEL40",
+     "descricao": "Válido para os smartphones Motorola do link.",
+     "titulo": "Compre Smartphone Motorola com R$40 OFF usando cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "TEL30",
+     "descricao": "Válido para os smartphones do link, como Galaxy A07 e Moto G06. Aplique o cupom no carrinho de compras.",
+     "titulo": "Suas compras com R$30 de desconto",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "JOGUIN",
+     "descricao": "Desconto válido para produtos selecionados.",
+     "titulo": "Cupom KaBuM! oferece 45% OFF em seleção de jogos",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-11-30T23:33:06.514Z"
+   "em": "2026-12-01T05:51:13.426Z"
   }
  ]
 }
