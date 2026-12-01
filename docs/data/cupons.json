@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-01T05:51:13.426Z",
+ "geradoEm": "2026-12-01T12:15:02.562Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -8,56 +8,56 @@
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
     {
-     "codigo": "OFERTABF20",
-     "descricao": "Em compras acima de R$159, com desconto limitado a R$200.",
-     "titulo": "Cupom Mercado Livre garante 20% OFF",
-     "verificadoHoje": false
-    },
-    {
      "codigo": "CHEGUEIML30",
      "descricao": "30% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Desconto imperdível de 30% utilizando cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "VEMPROMELI25",
      "descricao": "25% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Mercado Livre oferece 25% de desconto com cupom",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MAISPORMENOS25",
      "descricao": "25% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Obtenha desconto de 25% com cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "QUEROPROMO22",
      "descricao": "22% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "22% OFF com cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "QUEROJA25",
      "descricao": "25% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Suas compras com 25% de economia no Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "PROMOFLASH15",
      "descricao": "15% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Aplique cupom Mercado Livre e tenha 15% OFF em seus pedidos",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
-     "codigo": "PROMOFASHION",
-     "descricao": "Em compras acima de R$79, com desconto limitado a R$20.",
-     "titulo": "O melhor da moda com 15% de desconto aplicando cupom Mercado Livre",
+     "codigo": "VALEAPENANOMELI25",
+     "descricao": "Desconto de 25% em produtos selecionados, limitado a R$500.",
+     "titulo": "Garanta 25% de desconto com cupom Mercado Livre",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "SUPERPROMO15",
+     "descricao": "Desconto de 15% em produtos selecionados, limitado a R$500.",
+     "titulo": "15% OFF usando código Mercado Livre",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-01T05:51:13.426Z"
+   "em": "2026-12-01T12:15:02.562Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-01T05:51:13.426Z"
+   "em": "2026-12-01T12:15:02.562Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-01T05:51:13.426Z"
+   "em": "2026-12-01T12:15:02.562Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-01T05:51:13.426Z"
+   "em": "2026-12-01T12:15:02.562Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-01T05:51:13.426Z"
+   "em": "2026-12-01T12:15:02.562Z"
   }
  ]
 }
