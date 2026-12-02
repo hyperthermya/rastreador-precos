@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-01T12:15:02.562Z",
+ "geradoEm": "2026-12-02T02:51:01.391Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -14,50 +14,50 @@
      "verificadoHoje": true
     },
     {
-     "codigo": "VEMPROMELI25",
-     "descricao": "25% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
-     "titulo": "Mercado Livre oferece 25% de desconto com cupom",
+     "codigo": "HOMETECH",
+     "descricao": "10% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrodomésticos, limitado a R$150.",
+     "titulo": "Cupom Mercado Livre oferece 10% OFF",
      "verificadoHoje": true
     },
     {
-     "codigo": "MAISPORMENOS25",
-     "descricao": "25% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
-     "titulo": "Obtenha desconto de 25% com cupom Mercado Livre",
+     "codigo": "CASAINTELIGENTE",
+     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrodomésticos, limitado a R$100.",
+     "titulo": "8% OFF com cupom Mercado Livre",
      "verificadoHoje": true
     },
     {
-     "codigo": "QUEROPROMO22",
-     "descricao": "22% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
-     "titulo": "22% OFF com cupom Mercado Livre",
+     "codigo": "OBRAPRO",
+     "descricao": "10% OFF em compras a partir de R$129 em produtos selecionados de casa e construção, limitado a R$40.",
+     "titulo": "Momento Mercado Livre: 10% OFF com cupom",
      "verificadoHoje": true
     },
     {
-     "codigo": "QUEROJA25",
-     "descricao": "25% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
-     "titulo": "Suas compras com 25% de economia no Mercado Livre",
+     "codigo": "MODODIVA",
+     "descricao": "10% OFF em compras a partir de R$79 em produtos selecionados de moda, limitado a R$30.",
+     "titulo": "A chance de economizar 10% em suas compras aplicando código Mercado Livre",
      "verificadoHoje": true
     },
     {
-     "codigo": "PROMOFLASH15",
-     "descricao": "15% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
-     "titulo": "Aplique cupom Mercado Livre e tenha 15% OFF em seus pedidos",
+     "codigo": "GLOWUP",
+     "descricao": "10% OFF em compras a partir de R$129 em produtos selecionados de beleza, limitado a R$20.",
+     "titulo": "Aproveite 10% de desconto com cupom Mercado Livre",
      "verificadoHoje": true
     },
     {
-     "codigo": "VALEAPENANOMELI25",
-     "descricao": "Desconto de 25% em produtos selecionados, limitado a R$500.",
-     "titulo": "Garanta 25% de desconto com cupom Mercado Livre",
+     "codigo": "LARCOMESTILO",
+     "descricao": "8% OFF em compras a partir de R$129 em produtos selecionados de casa e decoração, limitado a R$30.",
+     "titulo": "Casa e decoração com 8% OFF no Mercado Livre",
      "verificadoHoje": true
     },
     {
-     "codigo": "SUPERPROMO15",
-     "descricao": "Desconto de 15% em produtos selecionados, limitado a R$500.",
-     "titulo": "15% OFF usando código Mercado Livre",
-     "verificadoHoje": false
+     "codigo": "RODALIVRE",
+     "descricao": "8% OFF em compras a partir de R$129 em produtos selecionados de autopartes e acessórios, limitado a R$30.",
+     "titulo": "Código promocional Mercado Livre concede 8% OFF",
+     "verificadoHoje": true
     }
    ],
    "ok": true,
-   "em": "2026-12-01T12:15:02.562Z"
+   "em": "2026-12-02T02:51:01.391Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-01T12:15:02.562Z"
+   "em": "2026-12-02T02:51:01.391Z"
   },
   {
    "loja": "Casas Bahia",
@@ -123,6 +123,18 @@
    "alerta": false,
    "url": "https://www.cuponomia.com.br/desconto/casas-bahia",
    "cupons": [
+    {
+     "codigo": "HOMETECH",
+     "descricao": "Válido em itens de tecnologia e eletrodomésticos, em compras acima de R$199. Desconto máximo de R$150.",
+     "titulo": "Aproveite 10% OFF com cupom Casas Bahia",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "CASAINTELIGENTE",
+     "descricao": "Válido em compras a partir de R$199. Desconto máximo de R$100.",
+     "titulo": "Use o código Casas Bahia e ganhe 8% OFF",
+     "verificadoHoje": true
+    },
     {
      "codigo": "MAISBLACK",
      "descricao": "Em compras acima de R$199, com desconto máximo limitado a R$150.",
@@ -158,22 +170,10 @@
      "descricao": "Em compras acima de R$199, com desconto máximo limitado a R$80.",
      "titulo": "Aproveite para economizar 15% com cupom Casas Bahia",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "SUPEROFF",
-     "descricao": "Em compras acima de R$1.499, com desconto máximo limitado a R$250.",
-     "titulo": "Compre com código promocional Casas Bahia e garanta 25% OFF",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "BLACKVIPMELI",
-     "descricao": "Em compras acima de R$199, com desconto máximo limitado a R$100.",
-     "titulo": "Cupom Casas Bahia oferece 15% OFF",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-01T12:15:02.562Z"
+   "em": "2026-12-02T02:51:01.391Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-01T12:15:02.562Z"
+   "em": "2026-12-02T02:51:01.391Z"
   },
   {
    "loja": "KaBuM",
@@ -240,56 +240,56 @@
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
     {
-     "codigo": "BFSUPORTE",
-     "descricao": "Válido nas compras da seleção.",
-     "titulo": "Produtos selecionados com 10% OFF usando cupom KaBuM!",
-     "verificadoHoje": false
+     "codigo": "EDIFIER5",
+     "descricao": "Válido para os produtos Edifier da seleção. Aplique o cupom no carrinho de compras.",
+     "titulo": "Garanta 5% OFF com cupom KaBuM!",
+     "verificadoHoje": true
     },
     {
-     "codigo": "BFSETUP10",
-     "descricao": "A melhor maneira de economizar em suas compras.",
-     "titulo": "Monte seu setup com 10% OFF",
-     "verificadoHoje": false
+     "codigo": "150NOPS5",
+     "descricao": "Válido para o console PlayStation 5 Slim Digital Branco com 2 jogos. Aplique o cupom no carrinho de compras.",
+     "titulo": "R$150 OFF no PS5 Slim Digital aplicando cupom KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "STREAMGG25",
+     "descricao": "Válido para os equipamentos de streaming da seleção, como interface de áudio M-Audio e Elgato Stream Deck.",
+     "titulo": "Use o cupom KaBuM! e ganhe 25% OFF em itens para streaming",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "PEGAAGORA",
+     "descricao": "Válido para os jogos da seleção. Aplique o cupom KaBuM! no carrinho de compras.",
+     "titulo": "Jogos de PS5 e Switch com 40% de desconto",
+     "verificadoHoje": true
     },
     {
      "codigo": "TEL250",
      "descricao": "Válido para os smartphones do link. Aplique o cupom no carrinho de compras.",
-     "titulo": "Smartphones com R$250 OFF",
-     "verificadoHoje": false
+     "titulo": "Ganhe R$250 OFF com cupom KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "TEL40",
+     "descricao": "Válido para os smartphones Motorola do link.",
+     "titulo": "Compre Smartphone Motorola com R$40 OFF usando cupom KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "TEL30",
+     "descricao": "Válido para os smartphones do link, como Galaxy A07 e Moto G06. Aplique o cupom no carrinho de compras.",
+     "titulo": "Suas compras com R$30 de desconto",
+     "verificadoHoje": true
     },
     {
      "codigo": "100NOPS5",
      "descricao": "Válido para o console PlayStation 5 Slim Digital Branco com 2 jogos. Aplique o cupom no carrinho de compras.",
      "titulo": "Ganhe R$100 OFF no PlayStation 5",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "RELAX5",
-     "descricao": "Válido para a Cadeira de Escritório Presidente Legacy Preta.",
-     "titulo": "Aproveite 5% de desconto usando código KaBuM!",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TEL40",
-     "descricao": "Válido para os smartphones Motorola do link.",
-     "titulo": "Compre Smartphone Motorola com R$40 OFF usando cupom KaBuM!",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TEL30",
-     "descricao": "Válido para os smartphones do link, como Galaxy A07 e Moto G06. Aplique o cupom no carrinho de compras.",
-     "titulo": "Suas compras com R$30 de desconto",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "JOGUIN",
-     "descricao": "Desconto válido para produtos selecionados.",
-     "titulo": "Cupom KaBuM! oferece 45% OFF em seleção de jogos",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-01T12:15:02.562Z"
+   "em": "2026-12-02T02:51:01.391Z"
   }
  ]
 }
