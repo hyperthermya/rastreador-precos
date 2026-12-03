@@ -214,6 +214,11 @@
    "em": "2026-11-28T07:57:10.537Z",
    "preco": 193.7,
    "fonte": "mercadolivre"
+  },
+  {
+   "em": "2026-12-03T02:31:41.211Z",
+   "preco": 139,
+   "fonte": "mercadolivre"
   }
  ],
  "ebike-cambio-traseiro-8v-gaiola-longa": [
@@ -725,6 +730,11 @@
    "em": "2026-12-02T02:51:01.391Z",
    "preco": 186.45,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-03T02:31:41.211Z",
+   "preco": 200,
+   "fonte": "zoom"
   }
  ],
  "ebike-manete-freio-hidraulico": [
@@ -763,6 +773,11 @@
   {
    "em": "2026-12-02T02:51:01.391Z",
    "preco": 28.9,
+   "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-03T02:31:41.211Z",
+   "preco": 48.52,
    "fonte": "zoom"
   }
  ],
@@ -881,6 +896,11 @@
   {
    "em": "2026-12-02T02:51:01.391Z",
    "preco": 36.29,
+   "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-03T02:31:41.211Z",
+   "preco": 36.11,
    "fonte": "zoom"
   }
  ],
@@ -1609,6 +1629,11 @@
    "em": "2026-12-01T05:51:13.426Z",
    "preco": 12.09,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-03T02:31:41.211Z",
+   "preco": 11.57,
+   "fonte": "zoom"
   }
  ],
  "estufa-eletrovalvula-12v": [
@@ -1806,6 +1831,11 @@
    "em": "2026-12-02T02:51:01.391Z",
    "preco": 49.9,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-03T02:31:41.211Z",
+   "preco": 39,
+   "fonte": "promobit"
   }
  ],
  "estufa-zmpt101b": [
