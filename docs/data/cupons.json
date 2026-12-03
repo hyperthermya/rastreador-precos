@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-03T02:31:41.211Z",
+ "geradoEm": "2026-12-03T13:15:07.219Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -8,21 +8,27 @@
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
     {
-     "codigo": "CASAELUZ",
-     "descricao": "10% OFF em compras a partir de R$199 em produtos selecionados de casa e iluminação, limitado a R$150.",
-     "titulo": "10% OFF no Mercado Livre aplicando cupom",
+     "codigo": "CASAMELI",
+     "descricao": "10% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrodomésticos, limitado a R$150.",
+     "titulo": "Garanta 10% OFF no Mercado Livre com cupom",
      "verificadoHoje": true
     },
     {
-     "codigo": "UPGRADEHOME",
+     "codigo": "CONECTAMELI",
      "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
-     "titulo": "Aproveite 8% OFF no Mercado Livre com cupom",
+     "titulo": "Economize 8% em suas compras aplicando cupom Mercado Livre",
      "verificadoHoje": true
     },
     {
      "codigo": "CHEGUEIML30",
      "descricao": "30% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Desconto imperdível de 30% utilizando cupom Mercado Livre",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "CUIDADOESSENCIAL",
+     "descricao": "10% OFF em compras a partir de R$129 em produtos selecionados de saúde, limitado a R$50.",
+     "titulo": "Itens selecionados com 10% OFF no Mercado Livre",
      "verificadoHoje": true
     },
     {
@@ -38,26 +44,20 @@
      "verificadoHoje": true
     },
     {
+     "codigo": "MUNDOINFANTIL",
+     "descricao": "12% OFF em compras a partir de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
+     "titulo": "Faça compras com cupom Mercado Livre e obtenha 12% de desconto",
+     "verificadoHoje": true
+    },
+    {
      "codigo": "MELIGARNIER",
      "descricao": "15% OFF em compras a partir de R$59 em produtos selecionados de beleza, limitado a R$30.",
      "titulo": "Beleza com 15% OFF no Mercado Livre",
      "verificadoHoje": true
-    },
-    {
-     "codigo": "MODODIVA",
-     "descricao": "10% OFF em compras a partir de R$79 em produtos selecionados de moda, limitado a R$30.",
-     "titulo": "A chance de economizar 10% em suas compras aplicando código Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "LARCOMESTILO",
-     "descricao": "8% OFF em compras a partir de R$129 em produtos selecionados de casa e decoração, limitado a R$30.",
-     "titulo": "Casa e decoração com 8% OFF no Mercado Livre",
-     "verificadoHoje": true
     }
    ],
    "ok": true,
-   "em": "2026-12-03T02:31:41.211Z"
+   "em": "2026-12-03T13:15:07.219Z"
   },
   {
    "loja": "Amazon",
@@ -65,6 +65,24 @@
    "alerta": true,
    "url": "https://www.cuponomia.com.br/desconto/amazon",
    "cupons": [
+    {
+     "codigo": "CHEGUEI20",
+     "descricao": "R$20 OFF na primeira compra.",
+     "titulo": "Amazon oferece R$20 de desconto aplicando cupom",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "10OFFAMAZON",
+     "descricao": "R$10 OFF na primeira compra.",
+     "titulo": "Cupom Amazon garante R$10 OFF",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "20OFFAPP",
+     "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
+     "titulo": "Ganhe R$20 OFF com cupom Amazon",
+     "verificadoHoje": true
+    },
     {
      "codigo": "PRIMEIRA20BF",
      "descricao": "R$20 OFF na primeira compra.",
@@ -94,28 +112,10 @@
      "descricao": "25% de desconto em produtos selecionados de Kérastase & L’Oréal.",
      "titulo": "Aplique cupom Amazon e tenha 25% de desconto",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "BF26OFF10",
-     "descricao": "10% de economia em produtos selecionados de cuidado de salão.",
-     "titulo": "Ganhe 10% OFF com cupom Amazon",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "SAMSUNG250",
-     "descricao": "Aproveite R$250 de desconto em produtos Samsung selecionados.",
-     "titulo": "Super promo Amazon com R$250 OFF aplicando cupom",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "MONDELEZ",
-     "descricao": "20% de desconto em Mondelez.",
-     "titulo": "Hora do desconto Amazon: 20% OFF com cupom",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-03T02:31:41.211Z"
+   "em": "2026-12-03T13:15:07.219Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-03T02:31:41.211Z"
+   "em": "2026-12-03T13:15:07.219Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-03T02:31:41.211Z"
+   "em": "2026-12-03T13:15:07.219Z"
   },
   {
    "loja": "KaBuM",
@@ -240,56 +240,56 @@
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
     {
-     "codigo": "150NOPS5",
-     "descricao": "Válido para o console PlayStation 5 Slim Digital Branco com 2 jogos. Aplique o cupom no carrinho de compras.",
-     "titulo": "R$150 OFF no PS5 Slim Digital aplicando cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "STREAMGG25",
-     "descricao": "Válido para os equipamentos de streaming da seleção, como interface de áudio M-Audio e Elgato Stream Deck.",
-     "titulo": "Use o cupom KaBuM! e ganhe 25% OFF em itens para streaming",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "EDIFIER5",
-     "descricao": "Válido para os produtos Edifier da seleção. Aplique o cupom no carrinho de compras.",
-     "titulo": "Garanta 5% OFF com cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "KORUJAO",
-     "descricao": "Válido para seleção de produtos do link.",
-     "titulo": "Korujão: Produtos com 10% OFF aplicando código KaBuM!",
-     "verificadoHoje": false
-    },
-    {
      "codigo": "ESQUENTA",
      "descricao": "Válido para os produtos da seleção, como periféricos, monitores e hardware. Aplique o cupom no carrinho de compras.",
      "titulo": "Esquenta 12.12 KaBuM!: Ganhe 5% OFF em produtos selecionados",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "TOMA10",
      "descricao": "Válido para os dispositivos Amazon da seleção, como Echo e Kindle. Aplique o cupom KaBuM! no carrinho de compras.",
      "titulo": "Garanta 10% de desconto em suas compras no site",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "JBL25",
      "descricao": "Válido para os produtos JBL da seleção. Aplique o cupom no carrinho de compras.",
      "titulo": "Fones e caixas de som JBL com 25% de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "SENSASEIS",
      "descricao": "Válido para os produtos de áudio da seleção. Aplique o cupom no carrinho de compras.",
      "titulo": "Seleção de produtos com 6% OFF usando cupom KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "150NOPS5",
+     "descricao": "Válido para o console PlayStation 5 Slim Digital Branco com 2 jogos. Aplique o cupom no carrinho de compras.",
+     "titulo": "R$150 OFF no PS5 Slim Digital aplicando cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "STREAMGG25",
+     "descricao": "Válido para os equipamentos de streaming da seleção, como interface de áudio M-Audio e Elgato Stream Deck.",
+     "titulo": "Use o cupom KaBuM! e ganhe 25% OFF em itens para streaming",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "PLAY100",
+     "descricao": "Válido para o console PlayStation 5 Slim Digital Branco com 2 jogos. Aplique o cupom no carrinho de compras.",
+     "titulo": "PS5 com R$100 de desconto",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "SSDGTA10",
+     "descricao": "Válido para o SSD ADATA Legend 860 1TB do link.",
+     "titulo": "Aplique o código KaBuM! e leve o SSD Adata com 10% OFF",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-03T02:31:41.211Z"
+   "em": "2026-12-03T13:15:07.219Z"
   }
  ]
 }
