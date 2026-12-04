@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-04T04:27:54.051Z",
+ "geradoEm": "2026-12-04T08:20:52.431Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-04T04:27:54.051Z"
+   "em": "2026-12-04T08:20:52.431Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-04T04:27:54.051Z"
+   "em": "2026-12-04T08:20:52.431Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-04T04:27:54.051Z"
+   "em": "2026-12-04T08:20:52.431Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-04T04:27:54.051Z"
+   "em": "2026-12-04T08:20:52.431Z"
   },
   {
    "loja": "KaBuM",
@@ -243,25 +243,13 @@
      "codigo": "ESQUENTA",
      "descricao": "Válido para os produtos da seleção, como periféricos, monitores e hardware. Aplique o cupom no carrinho de compras.",
      "titulo": "Esquenta 12.12 KaBuM!: Ganhe 5% OFF em produtos selecionados",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "JBL25",
      "descricao": "Válido para os produtos JBL da seleção. Aplique o cupom no carrinho de compras.",
      "titulo": "Fones e caixas de som JBL com 25% de desconto",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "SENSASEIS",
-     "descricao": "Válido para os produtos de áudio da seleção. Aplique o cupom no carrinho de compras.",
-     "titulo": "Seleção de produtos com 6% OFF usando cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "TOMA10",
-     "descricao": "Válido para os dispositivos Amazon da seleção, como Echo e Kindle. Aplique o cupom KaBuM! no carrinho de compras.",
-     "titulo": "Garanta 10% de desconto em suas compras no site",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MODOFERIAS",
@@ -286,10 +274,22 @@
      "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
      "titulo": "Ganhe R$1.000 OFF no iPhone 18 Pro",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "MAC5OFF",
+     "descricao": "Válido para os produtos do link.",
+     "titulo": "Compre MacBook com 5% OFF usando código KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "IDEA5",
+     "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
+     "titulo": "Tablet Lenovo com 5% OFF",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-04T04:27:54.051Z"
+   "em": "2026-12-04T08:20:52.431Z"
   }
  ]
 }
