@@ -789,6 +789,11 @@
    "em": "2026-12-03T02:31:41.211Z",
    "preco": 48.52,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-04T14:58:10.906Z",
+   "preco": 28.9,
+   "fonte": "buscape"
   }
  ],
  "ebike-descontaminante-ferroso": [
@@ -938,6 +943,11 @@
   {
    "em": "2026-12-04T04:27:54.051Z",
    "preco": 90.16,
+   "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-04T14:58:10.906Z",
+   "preco": 78.96,
    "fonte": "zoom"
   }
  ],
@@ -1596,6 +1606,11 @@
    "em": "2026-12-02T02:51:01.391Z",
    "preco": 16.41,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-04T14:58:10.906Z",
+   "preco": 6.3,
+   "fonte": "promobit"
   }
  ],
  "estufa-moc3063": [
@@ -2045,6 +2060,11 @@
    "em": "2026-12-02T02:51:01.391Z",
    "preco": 20.34,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-04T14:58:10.906Z",
+   "preco": 6.3,
+   "fonte": "promobit"
   }
  ],
  "estufa-aht20-bmp280": [
@@ -2331,6 +2351,11 @@
    "em": "2026-12-02T02:51:01.391Z",
    "preco": 18.9,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-04T14:58:10.906Z",
+   "preco": 6.3,
+   "fonte": "promobit"
   }
  ],
  "estufa-fugu2-indutor-100uh": [
