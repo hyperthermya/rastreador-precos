@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-03T13:15:07.219Z",
+ "geradoEm": "2026-12-04T04:27:54.051Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,53 +11,53 @@
      "codigo": "CASAMELI",
      "descricao": "10% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrodomésticos, limitado a R$150.",
      "titulo": "Garanta 10% OFF no Mercado Livre com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CONECTAMELI",
      "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
      "titulo": "Economize 8% em suas compras aplicando cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "DESCONTODOML22",
+     "descricao": "22% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Ganhe 22% OFF com cupom Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "OFFPRAVC30",
+     "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Aproveite 30% OFF com código Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "PEGAESSA30",
+     "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Mercado Livre oferece 30% de desconto com cupom",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "SOECONOMIA25",
+     "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Economize 25% no Mercado Livre aplicando cupom",
+     "verificadoHoje": false
     },
     {
      "codigo": "CHEGUEIML30",
      "descricao": "30% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
      "titulo": "Desconto imperdível de 30% utilizando cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CUIDADOESSENCIAL",
      "descricao": "10% OFF em compras a partir de R$129 em produtos selecionados de saúde, limitado a R$50.",
      "titulo": "Itens selecionados com 10% OFF no Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "MELIELSEVE",
-     "descricao": "15% OFF em compras a partir de R$69 em produtos selecionados de beleza, limitado a R$30.",
-     "titulo": "Aproveite 15% OFF em beleza no Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "OBRAPRO",
-     "descricao": "10% OFF em compras a partir de R$129 em produtos selecionados de casa e construção, limitado a R$40.",
-     "titulo": "Momento Mercado Livre: 10% OFF com cupom",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "MUNDOINFANTIL",
-     "descricao": "12% OFF em compras a partir de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
-     "titulo": "Faça compras com cupom Mercado Livre e obtenha 12% de desconto",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "MELIGARNIER",
-     "descricao": "15% OFF em compras a partir de R$59 em produtos selecionados de beleza, limitado a R$30.",
-     "titulo": "Beleza com 15% OFF no Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-03T13:15:07.219Z"
+   "em": "2026-12-04T04:27:54.051Z"
   },
   {
    "loja": "Amazon",
@@ -69,19 +69,19 @@
      "codigo": "CHEGUEI20",
      "descricao": "R$20 OFF na primeira compra.",
      "titulo": "Amazon oferece R$20 de desconto aplicando cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "10OFFAMAZON",
      "descricao": "R$10 OFF na primeira compra.",
      "titulo": "Cupom Amazon garante R$10 OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PRIMEIRA20BF",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-03T13:15:07.219Z"
+   "em": "2026-12-04T04:27:54.051Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-03T13:15:07.219Z"
+   "em": "2026-12-04T04:27:54.051Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-03T13:15:07.219Z"
+   "em": "2026-12-04T04:27:54.051Z"
   },
   {
    "loja": "KaBuM",
@@ -243,12 +243,6 @@
      "codigo": "ESQUENTA",
      "descricao": "Válido para os produtos da seleção, como periféricos, monitores e hardware. Aplique o cupom no carrinho de compras.",
      "titulo": "Esquenta 12.12 KaBuM!: Ganhe 5% OFF em produtos selecionados",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "TOMA10",
-     "descricao": "Válido para os dispositivos Amazon da seleção, como Echo e Kindle. Aplique o cupom KaBuM! no carrinho de compras.",
-     "titulo": "Garanta 10% de desconto em suas compras no site",
      "verificadoHoje": true
     },
     {
@@ -264,32 +258,38 @@
      "verificadoHoje": true
     },
     {
-     "codigo": "150NOPS5",
-     "descricao": "Válido para o console PlayStation 5 Slim Digital Branco com 2 jogos. Aplique o cupom no carrinho de compras.",
-     "titulo": "R$150 OFF no PS5 Slim Digital aplicando cupom KaBuM!",
+     "codigo": "TOMA10",
+     "descricao": "Válido para os dispositivos Amazon da seleção, como Echo e Kindle. Aplique o cupom KaBuM! no carrinho de compras.",
+     "titulo": "Garanta 10% de desconto em suas compras no site",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "MODOFERIAS",
+     "descricao": "Válido para caixas de som e fones de ouvido selecionados no link.",
+     "titulo": "Ganhe 10% OFF usando o código KaBuM!",
      "verificadoHoje": false
     },
     {
-     "codigo": "STREAMGG25",
-     "descricao": "Válido para os equipamentos de streaming da seleção, como interface de áudio M-Audio e Elgato Stream Deck.",
-     "titulo": "Use o cupom KaBuM! e ganhe 25% OFF em itens para streaming",
+     "codigo": "AIPAD10",
+     "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
+     "titulo": "iPad com 10% de desconto aplicando cupom KaBuM!",
      "verificadoHoje": false
     },
     {
-     "codigo": "PLAY100",
-     "descricao": "Válido para o console PlayStation 5 Slim Digital Branco com 2 jogos. Aplique o cupom no carrinho de compras.",
-     "titulo": "PS5 com R$100 de desconto",
+     "codigo": "CASATECH15",
+     "descricao": "Válido para robôs aspiradores e ar-condicionado portátil selecionados no link. Aplique o cupom no carrinho de compras.",
+     "titulo": "Garanta 15% OFF em suas compras no site",
      "verificadoHoje": false
     },
     {
-     "codigo": "SSDGTA10",
-     "descricao": "Válido para o SSD ADATA Legend 860 1TB do link.",
-     "titulo": "Aplique o código KaBuM! e leve o SSD Adata com 10% OFF",
+     "codigo": "MORDIDA1000",
+     "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
+     "titulo": "Ganhe R$1.000 OFF no iPhone 18 Pro",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-03T13:15:07.219Z"
+   "em": "2026-12-04T04:27:54.051Z"
   }
  ]
 }
