@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-04T14:58:10.906Z",
+ "geradoEm": "2026-12-04T17:15:32.477Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-04T14:58:10.906Z"
+   "em": "2026-12-04T17:15:32.477Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-04T14:58:10.906Z"
+   "em": "2026-12-04T17:15:32.477Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-04T14:58:10.906Z"
+   "em": "2026-12-04T17:15:32.477Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-04T14:58:10.906Z"
+   "em": "2026-12-04T17:15:32.477Z"
   },
   {
    "loja": "KaBuM",
@@ -249,12 +249,6 @@
      "codigo": "JBL25",
      "descricao": "Válido para os produtos JBL da seleção. Aplique o cupom no carrinho de compras.",
      "titulo": "Fones e caixas de som JBL com 25% de desconto",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "MODOFERIAS",
-     "descricao": "Válido para caixas de som e fones de ouvido selecionados no link.",
-     "titulo": "Ganhe 10% OFF usando o código KaBuM!",
      "verificadoHoje": true
     },
     {
@@ -276,6 +270,12 @@
      "verificadoHoje": true
     },
     {
+     "codigo": "CINEKABUM",
+     "descricao": "Válido para os produtos do link.",
+     "titulo": "Use o código KaBuM! e garanta Smart TV com 5% OFF",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "MAC5OFF",
      "descricao": "Válido para os produtos do link.",
      "titulo": "Compre MacBook com 5% OFF usando código KaBuM!",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-04T14:58:10.906Z"
+   "em": "2026-12-04T17:15:32.477Z"
   }
  ]
 }
