@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-05T07:57:16.073Z",
+ "geradoEm": "2026-12-05T16:51:07.397Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -17,6 +17,18 @@
      "codigo": "VOLTAAQUI25",
      "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Desconto de 25% utilizando cupom Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "LARCONECTADO",
+     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$100.",
+     "titulo": "Garanta 8% OFF no Mercado Livre com cupom",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "OFERTAMELI",
+     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
+     "titulo": "Aproveite 8% OFF no Mercado Livre com cupom",
      "verificadoHoje": false
     },
     {
@@ -42,22 +54,10 @@
      "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Aproveite 30% OFF no Mercado Livre com cupom",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "DESCONTODOML22",
-     "descricao": "22% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
-     "titulo": "Ganhe 22% OFF com cupom Mercado Livre",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "OFFPRAVC30",
-     "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
-     "titulo": "Aproveite 30% OFF com código Mercado Livre",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-05T07:57:16.073Z"
+   "em": "2026-12-05T16:51:07.397Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-05T07:57:16.073Z"
+   "em": "2026-12-05T16:51:07.397Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-05T07:57:16.073Z"
+   "em": "2026-12-05T16:51:07.397Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-05T07:57:16.073Z"
+   "em": "2026-12-05T16:51:07.397Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-05T07:57:16.073Z"
+   "em": "2026-12-05T16:51:07.397Z"
   }
  ]
 }
