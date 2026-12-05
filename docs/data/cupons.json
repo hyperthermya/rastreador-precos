@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-05T00:01:29.329Z",
+ "geradoEm": "2026-12-05T07:46:04.912Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -8,56 +8,56 @@
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
     {
+     "codigo": "LEVEAGORA15",
+     "descricao": "15% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Garanta 15% OFF no Mercado Livre com cupom",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "VOLTAAQUI25",
+     "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Desconto de 25% utilizando cupom Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "SUPERPROMO35",
      "descricao": "35% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Mercado Livre oferece 35% de desconto com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ECONOMIZEI22",
      "descricao": "22% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "22% OFF em suas compras no Mercado Livre com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "OFERTAS35",
      "descricao": "35% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Economize 35% no Mercado Livre aplicando cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PEGUEISEU30",
      "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Aproveite 30% OFF no Mercado Livre com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "DESCONTODOML22",
      "descricao": "22% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Ganhe 22% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "OFFPRAVC30",
      "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Aproveite 30% OFF com código Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "PEGAESSA30",
-     "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
-     "titulo": "Mercado Livre oferece 30% de desconto com cupom",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "SOECONOMIA25",
-     "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
-     "titulo": "Economize 25% no Mercado Livre aplicando cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-05T00:01:29.329Z"
+   "em": "2026-12-05T07:46:04.912Z"
   },
   {
    "loja": "Amazon",
@@ -69,13 +69,13 @@
      "codigo": "15OFFELETRO",
      "descricao": "15% de desconto em produtos selecionados. Exclusivo para membros Prime.",
      "titulo": "Garanta 15% OFF com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CHEGUEI20",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-05T00:01:29.329Z"
+   "em": "2026-12-05T07:46:04.912Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-05T00:01:29.329Z"
+   "em": "2026-12-05T07:46:04.912Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-05T00:01:29.329Z"
+   "em": "2026-12-05T07:46:04.912Z"
   },
   {
    "loja": "KaBuM",
@@ -243,31 +243,31 @@
      "codigo": "ESQUENTA",
      "descricao": "Válido para os produtos da seleção, como periféricos, monitores e hardware. Aplique o cupom no carrinho de compras.",
      "titulo": "Esquenta 12.12 KaBuM!: Ganhe 5% OFF em produtos selecionados",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "JBL25",
      "descricao": "Válido para os produtos JBL da seleção. Aplique o cupom no carrinho de compras.",
      "titulo": "Fones e caixas de som JBL com 25% de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "AIPAD10",
      "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
      "titulo": "iPad com 10% de desconto aplicando cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CASATECH15",
      "descricao": "Válido para robôs aspiradores e ar-condicionado portátil selecionados no link. Aplique o cupom no carrinho de compras.",
      "titulo": "Garanta 15% OFF em suas compras no site",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MORDIDA1000",
      "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
      "titulo": "Ganhe R$1.000 OFF no iPhone 18 Pro",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CINEKABUM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-05T00:01:29.329Z"
+   "em": "2026-12-05T07:46:04.912Z"
   }
  ]
 }
