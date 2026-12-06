@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-06T03:44:08.113Z",
+ "geradoEm": "2026-12-06T07:43:32.666Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -7,6 +7,24 @@
    "alerta": true,
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
+    {
+     "codigo": "GARANTIDO25",
+     "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Aplique cupom Mercado Livre e tenha 25% de desconto",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "OFERTAJA15",
+     "descricao": "15% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "15% OFF no Mercado Livre aplicando cupom",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "VALEAGORA15",
+     "descricao": "15% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Cupom Mercado Livre garante 15% OFF",
+     "verificadoHoje": false
+    },
     {
      "codigo": "LEVEAGORA15",
      "descricao": "15% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
@@ -36,28 +54,10 @@
      "descricao": "35% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Mercado Livre oferece 35% de desconto com cupom",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "ECONOMIZEI22",
-     "descricao": "22% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
-     "titulo": "22% OFF em suas compras no Mercado Livre com cupom",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "OFERTAS35",
-     "descricao": "35% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
-     "titulo": "Economize 35% no Mercado Livre aplicando cupom",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "PEGUEISEU30",
-     "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
-     "titulo": "Aproveite 30% OFF no Mercado Livre com cupom",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-06T03:44:08.113Z"
+   "em": "2026-12-06T07:43:32.666Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-06T03:44:08.113Z"
+   "em": "2026-12-06T07:43:32.666Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-06T03:44:08.113Z"
+   "em": "2026-12-06T07:43:32.666Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-06T03:44:08.113Z"
+   "em": "2026-12-06T07:43:32.666Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-06T03:44:08.113Z"
+   "em": "2026-12-06T07:43:32.666Z"
   }
  ]
 }
