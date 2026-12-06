@@ -520,6 +520,11 @@
    "em": "2026-12-06T00:12:00.322Z",
    "preco": 131.96,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-06T17:57:24.781Z",
+   "preco": 126.48,
+   "fonte": "zoom"
   }
  ],
  "ebike-bolsa-alforge-estanque": [
@@ -1961,6 +1966,11 @@
    "em": "2026-12-06T07:43:32.666Z",
    "preco": 17.76,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-06T17:57:24.781Z",
+   "preco": 49.9,
+   "fonte": "zoom"
   }
  ],
  "estufa-zmpt101b": [
@@ -2170,6 +2180,11 @@
    "em": "2026-12-06T07:43:32.666Z",
    "preco": 17.76,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-06T17:57:24.781Z",
+   "preco": 20.34,
+   "fonte": "zoom"
   }
  ],
  "estufa-aht20-bmp280": [
@@ -2339,6 +2354,11 @@
    "em": "2026-12-06T07:43:32.666Z",
    "preco": 17.76,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-06T17:57:24.781Z",
+   "preco": 30.63,
+   "fonte": "zoom"
   }
  ],
  "estufa-74hc595": [
@@ -2501,6 +2521,11 @@
    "em": "2026-12-06T07:43:32.666Z",
    "preco": 17.76,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-06T17:57:24.781Z",
+   "preco": 18.9,
+   "fonte": "zoom"
   }
  ],
  "estufa-fugu2-indutor-100uh": [
