@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-06T12:40:13.103Z",
+ "geradoEm": "2026-12-06T17:57:24.781Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -7,6 +7,18 @@
    "alerta": true,
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
+    {
+     "codigo": "PROMOTECH",
+     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$100.",
+     "titulo": "Mercado Livre concede 8% OFF com cupom",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "OFFSEMPREML",
+     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
+     "titulo": "Economize 8% no Mercado Livre aplicando cupom",
+     "verificadoHoje": false
+    },
     {
      "codigo": "GARANTIDO25",
      "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
@@ -42,22 +54,10 @@
      "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$100.",
      "titulo": "Garanta 8% OFF no Mercado Livre com cupom",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "OFERTAMELI",
-     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
-     "titulo": "Aproveite 8% OFF no Mercado Livre com cupom",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "SUPERPROMO35",
-     "descricao": "35% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
-     "titulo": "Mercado Livre oferece 35% de desconto com cupom",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-06T12:40:13.103Z"
+   "em": "2026-12-06T17:57:24.781Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-06T12:40:13.103Z"
+   "em": "2026-12-06T17:57:24.781Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-06T12:40:13.103Z"
+   "em": "2026-12-06T17:57:24.781Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-06T12:40:13.103Z"
+   "em": "2026-12-06T17:57:24.781Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-06T12:40:13.103Z"
+   "em": "2026-12-06T17:57:24.781Z"
   }
  ]
 }
