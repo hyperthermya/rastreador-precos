@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-07T11:55:19.092Z",
+ "geradoEm": "2026-12-07T13:41:51.000Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -8,56 +8,56 @@
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
     {
-     "codigo": "PROMOTECH",
-     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$100.",
-     "titulo": "Mercado Livre concede 8% OFF com cupom",
-     "verificadoHoje": false
+     "codigo": "MAISOFERTAS20",
+     "descricao": "20% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Cupom Mercado Livre oferece 20% OFF",
+     "verificadoHoje": true
     },
     {
-     "codigo": "OFFSEMPREML",
-     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
-     "titulo": "Economize 8% no Mercado Livre aplicando cupom",
-     "verificadoHoje": false
+     "codigo": "ECONOMIACOMMELI",
+     "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Aplique cupom Mercado Livre e obtenha 25% de desconto",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "CUPOMRELAMPAGO",
+     "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Use cupom Mercado Livre em suas compras e ganhe 30% OFF",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "OFERTANACOMPRA",
+     "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Garanta 30% de desconto com cupom Mercado Livre",
+     "verificadoHoje": true
     },
     {
      "codigo": "GARANTIDO25",
      "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Aplique cupom Mercado Livre e tenha 25% de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "OFERTAJA15",
      "descricao": "15% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "15% OFF no Mercado Livre aplicando cupom",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "VALEAGORA15",
      "descricao": "15% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Cupom Mercado Livre garante 15% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LEVEAGORA15",
      "descricao": "15% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Garanta 15% OFF no Mercado Livre com cupom",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "VOLTAAQUI25",
-     "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
-     "titulo": "Desconto de 25% utilizando cupom Mercado Livre",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "LARCONECTADO",
-     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$100.",
-     "titulo": "Garanta 8% OFF no Mercado Livre com cupom",
-     "verificadoHoje": false
+     "verificadoHoje": true
     }
    ],
    "ok": true,
-   "em": "2026-12-07T11:55:19.092Z"
+   "em": "2026-12-07T13:41:51.000Z"
   },
   {
    "loja": "Amazon",
@@ -66,56 +66,56 @@
    "url": "https://www.cuponomia.com.br/desconto/amazon",
    "cupons": [
     {
-     "codigo": "15OFFELETRO",
-     "descricao": "15% de desconto em produtos selecionados. Exclusivo para membros Prime.",
-     "titulo": "Garanta 15% OFF com cupom Amazon",
-     "verificadoHoje": false
+     "codigo": "TECH",
+     "descricao": "10% de desconto em Acessórios Tech.",
+     "titulo": "Amazon concede 10% OFF com código promocional",
+     "verificadoHoje": true
     },
     {
-     "codigo": "20OFFAPP",
-     "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
-     "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": false
+     "codigo": "CAMERAS",
+     "descricao": "25% de desconto em Câmeras e Foto.",
+     "titulo": "Aplique cupom Amazon e obtenha 25% de desconto",
+     "verificadoHoje": true
     },
     {
-     "codigo": "CHEGUEI20",
-     "descricao": "R$20 OFF na primeira compra.",
-     "titulo": "Amazon oferece R$20 de desconto aplicando cupom",
-     "verificadoHoje": false
+     "codigo": "DISCOSVINIL",
+     "descricao": "15% de desconto em Discos de Vinil.",
+     "titulo": "Use cupom Amazon em suas compras e ganhe 15% OFF",
+     "verificadoHoje": true
     },
     {
-     "codigo": "10OFFAMAZON",
-     "descricao": "R$10 OFF na primeira compra.",
-     "titulo": "Cupom Amazon garante R$10 OFF",
-     "verificadoHoje": false
+     "codigo": "INSTRUMENTOS",
+     "descricao": "20% de desconto em Itens Musicais.",
+     "titulo": "20% de desconto com cupom Amazon",
+     "verificadoHoje": true
     },
     {
-     "codigo": "PRIMEIRA20BF",
-     "descricao": "R$20 OFF na primeira compra.",
-     "titulo": "Amazon oferece R$20 OFF com cupom",
-     "verificadoHoje": false
+     "codigo": "NADAR20",
+     "descricao": "20% de desconto em Natação.",
+     "titulo": "Garanta 20% OFF com cupom Amazon",
+     "verificadoHoje": true
     },
     {
-     "codigo": "BLACK150",
-     "descricao": "Válido para compras acima de R$1.499.",
-     "titulo": "Ganhe R$150 OFF em suas compras aplicando código Amazon",
-     "verificadoHoje": false
+     "codigo": "TENIS20",
+     "descricao": "20% de desconto em Raquetes de Tênis.",
+     "titulo": "Economize 20% aplicando cupom Amazon",
+     "verificadoHoje": true
     },
     {
-     "codigo": "NIVEA20",
-     "descricao": "Desconto válido para produtos selecionados.",
-     "titulo": "Compre com cupom Amazon e obtenha 20% OFF em seus pedidos",
-     "verificadoHoje": false
+     "codigo": "ESPORTES",
+     "descricao": "25% de desconto em Artigos Esportivos.",
+     "titulo": "Ganhe 25% OFF com cupom Amazon",
+     "verificadoHoje": true
     },
     {
-     "codigo": "NOVODOT",
-     "descricao": "Válido para item selecionado.",
-     "titulo": "Aproveite o novo Echo Dot com 20% de desconto aplicando cupom Amazon",
-     "verificadoHoje": false
+     "codigo": "MODAPRIMEFEM",
+     "descricao": "20% de desconto em Moda Feminina.",
+     "titulo": "Aproveite 20% de desconto usando cupom Amazon",
+     "verificadoHoje": true
     }
    ],
    "ok": true,
-   "em": "2026-12-07T11:55:19.092Z"
+   "em": "2026-12-07T13:41:51.000Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T11:55:19.092Z"
+   "em": "2026-12-07T13:41:51.000Z"
   },
   {
    "loja": "Magalu",
@@ -181,6 +181,12 @@
    "alerta": false,
    "url": "https://www.cuponomia.com.br/desconto/magazine-luiza",
    "cupons": [
+    {
+     "codigo": "MAGALU200",
+     "descricao": "Válido apenas nas compras acima de R$2.000.",
+     "titulo": "Cupom Magalu oferece R$200 OFF em suas compras",
+     "verificadoHoje": true
+    },
     {
      "codigo": "LU100",
      "descricao": "Economize R$100 ao usar o código promocional no carrinho de compras.",
@@ -191,6 +197,12 @@
      "codigo": "LU50",
      "descricao": "R$50 OFF para itens selecionados vendidos pelo Magalu.",
      "titulo": "R$50 OFF utilizando cupom Magalu",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "LU400",
+     "descricao": "Aproveite desconto de R$400 para ofertas selecionadas.",
+     "titulo": "Magalu concede R$400 OFF com cupom",
      "verificadoHoje": false
     },
     {
@@ -216,22 +228,10 @@
      "descricao": "Válido apenas nas compras acima de R$1.000.",
      "titulo": "Código Magalu concede R$100 OFF",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "MAGALU200",
-     "descricao": "Válido apenas nas compras acima de R$2.000.",
-     "titulo": "Aproveite R$200 OFF em suas compras",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "MAGALU350",
-     "descricao": "Válido apenas nas compras acima de R$4.000.",
-     "titulo": "Cupom Magalu concede R$350 OFF",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-07T11:55:19.092Z"
+   "em": "2026-12-07T13:41:51.000Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T11:55:19.092Z"
+   "em": "2026-12-07T13:41:51.000Z"
   }
  ]
 }
