@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-07T02:22:46.877Z",
+ "geradoEm": "2026-12-07T11:55:19.092Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T02:22:46.877Z"
+   "em": "2026-12-07T11:55:19.092Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T02:22:46.877Z"
+   "em": "2026-12-07T11:55:19.092Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T02:22:46.877Z"
+   "em": "2026-12-07T11:55:19.092Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T02:22:46.877Z"
+   "em": "2026-12-07T11:55:19.092Z"
   },
   {
    "loja": "KaBuM",
@@ -240,34 +240,34 @@
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
     {
-     "codigo": "ESQUENTA",
-     "descricao": "Válido para os produtos da seleção, como periféricos, monitores e hardware. Aplique o cupom no carrinho de compras.",
-     "titulo": "Esquenta 12.12 KaBuM!: Ganhe 5% OFF em produtos selecionados",
-     "verificadoHoje": false
-    },
-    {
      "codigo": "JBL25",
      "descricao": "Válido para os produtos JBL da seleção. Aplique o cupom no carrinho de compras.",
      "titulo": "Fones e caixas de som JBL com 25% de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "MODOFERIAS",
+     "descricao": "Válido para caixas de som e fones de ouvido selecionados no link.",
+     "titulo": "Ganhe até 10% OFF usando o código KaBuM!",
+     "verificadoHoje": true
     },
     {
      "codigo": "AIPAD10",
      "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
-     "titulo": "iPad com 10% de desconto aplicando cupom KaBuM!",
-     "verificadoHoje": false
+     "titulo": "iPad com até 10% de desconto aplicando cupom KaBuM!",
+     "verificadoHoje": true
     },
     {
      "codigo": "CASATECH15",
      "descricao": "Válido para robôs aspiradores e ar-condicionado portátil selecionados no link. Aplique o cupom no carrinho de compras.",
      "titulo": "Garanta 15% OFF em suas compras no site",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MORDIDA1000",
      "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
      "titulo": "Ganhe R$1.000 OFF no iPhone 18 Pro",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "CINEKABUM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T02:22:46.877Z"
+   "em": "2026-12-07T11:55:19.092Z"
   }
  ]
 }
