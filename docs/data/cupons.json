@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-07T13:41:51.000Z",
+ "geradoEm": "2026-12-08T01:26:50.854Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T13:41:51.000Z"
+   "em": "2026-12-08T01:26:50.854Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T13:41:51.000Z"
+   "em": "2026-12-08T01:26:50.854Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T13:41:51.000Z"
+   "em": "2026-12-08T01:26:50.854Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-07T13:41:51.000Z"
+   "em": "2026-12-08T01:26:50.854Z"
   },
   {
    "loja": "KaBuM",
@@ -276,20 +276,20 @@
      "verificadoHoje": false
     },
     {
-     "codigo": "MAC5OFF",
-     "descricao": "Válido para os produtos do link.",
-     "titulo": "Compre MacBook com 5% OFF usando código KaBuM!",
+     "codigo": "TOMA5GAMER",
+     "descricao": "Válido para cadeiras gamer Webshop Stillus selecionadas.",
+     "titulo": "Cadeira Gamer com 5% OFF usando o cupom KaBuM!",
      "verificadoHoje": false
     },
     {
-     "codigo": "IDEA5",
-     "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
-     "titulo": "Tablet Lenovo com 5% OFF",
+     "codigo": "ZAFADINHO10",
+     "descricao": "Válido para placas de vídeo selecionadas. Aplique o cupom no carrinho de compras.",
+     "titulo": "Economize 10% em placas de vídeo",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-07T13:41:51.000Z"
+   "em": "2026-12-08T01:26:50.854Z"
   }
  ]
 }
