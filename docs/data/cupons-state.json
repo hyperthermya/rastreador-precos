@@ -6,11 +6,11 @@
   },
   "magazine-luiza:LU200": {
    "loja": "Magalu",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "magazine-luiza:LU100": {
    "loja": "Magalu",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "casas-bahia:OFFHOJENOML": {
    "loja": "Casas Bahia",
@@ -31,10 +31,6 @@
   "casas-bahia:OFFNOML": {
    "loja": "Casas Bahia",
    "em": "2026-11-26T14:12:37.268Z"
-  },
-  "mercado-livre:QUEROOFERTA": {
-   "loja": "Mercado Livre",
-   "em": "2026-11-23T13:00:10.812Z"
   },
   "kabum:CASANINJA10": {
    "loja": "KaBuM",
@@ -76,10 +72,6 @@
    "loja": "Mercado Livre",
    "em": "2026-11-24T08:44:07.538Z"
   },
-  "mercado-livre:OFERTAJA30": {
-   "loja": "Mercado Livre",
-   "em": "2026-11-23T13:00:10.812Z"
-  },
   "amazon:MALAPRIME": {
    "loja": "Amazon",
    "em": "2026-11-26T04:16:03.875Z"
@@ -102,11 +94,11 @@
   },
   "magazine-luiza:LU50": {
    "loja": "Magalu",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "magazine-luiza:LU350": {
    "loja": "Magalu",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "magazine-luiza:300ELETRO": {
    "loja": "Magalu",
@@ -132,10 +124,6 @@
    "loja": "KaBuM",
    "em": "2026-11-25T12:59:34.439Z"
   },
-  "kabum:VALEZIN": {
-   "loja": "KaBuM",
-   "em": "2026-11-23T13:00:10.812Z"
-  },
   "amazon:BF30": {
    "loja": "Amazon",
    "em": "2026-11-26T04:16:03.875Z"
@@ -144,30 +132,6 @@
    "loja": "Amazon",
    "em": "2026-11-24T13:52:05.075Z"
   },
-  "amazon:BF15PETS": {
-   "loja": "Amazon",
-   "em": "2026-11-23T13:00:10.812Z"
-  },
-  "amazon:BABY10": {
-   "loja": "Amazon",
-   "em": "2026-11-23T13:00:10.812Z"
-  },
-  "amazon:ESPORTEPRIME": {
-   "loja": "Amazon",
-   "em": "2026-11-23T13:00:10.812Z"
-  },
-  "amazon:ESPORTE10": {
-   "loja": "Amazon",
-   "em": "2026-11-23T13:00:10.812Z"
-  },
-  "amazon:PESCA20": {
-   "loja": "Amazon",
-   "em": "2026-11-23T13:00:10.812Z"
-  },
-  "mercado-livre:NTK12P": {
-   "loja": "Mercado Livre",
-   "em": "2026-11-23T13:00:10.812Z"
-  },
   "kabum:200OFFSCANNER": {
    "loja": "KaBuM",
    "em": "2026-11-25T22:23:45.722Z"
@@ -175,14 +139,6 @@
   "mercado-livre:OFFSEMPREML": {
    "loja": "Mercado Livre",
    "em": "2026-12-07T11:55:19.092Z"
-  },
-  "kabum:GELOU15": {
-   "loja": "KaBuM",
-   "em": "2026-11-23T13:00:10.812Z"
-  },
-  "mercado-livre:BARATOAGORA": {
-   "loja": "Mercado Livre",
-   "em": "2026-11-23T13:00:10.812Z"
   },
   "kabum:TV200": {
    "loja": "KaBuM",
@@ -670,15 +626,15 @@
   },
   "casas-bahia:MELINABLACK": {
    "loja": "Casas Bahia",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "casas-bahia:OFERTABLACK": {
    "loja": "Casas Bahia",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "casas-bahia:ACABANDO": {
    "loja": "Casas Bahia",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "casas-bahia:MEUDESCONTOBLACK": {
    "loja": "Casas Bahia",
@@ -698,11 +654,11 @@
   },
   "magazine-luiza:MAGALU100": {
    "loja": "Magalu",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "magazine-luiza:MAGALU200": {
    "loja": "Magalu",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "magazine-luiza:MAGALU350": {
    "loja": "Magalu",
@@ -710,7 +666,7 @@
   },
   "magazine-luiza:MAGALU300": {
    "loja": "Magalu",
-   "em": "2026-11-30T13:53:29.678Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "kabum:DISCONELES": {
    "loja": "KaBuM",
@@ -738,7 +694,7 @@
   },
   "casas-bahia:MAISBLACK": {
    "loja": "Casas Bahia",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:QUEROPROMOS22": {
    "loja": "Mercado Livre",
@@ -862,11 +818,11 @@
   },
   "casas-bahia:HOMETECH": {
    "loja": "Casas Bahia",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "casas-bahia:CASAINTELIGENTE": {
    "loja": "Casas Bahia",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "kabum:EDIFIER5": {
    "loja": "KaBuM",
@@ -922,11 +878,11 @@
   },
   "casas-bahia:TECHMELI": {
    "loja": "Casas Bahia",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "casas-bahia:UPGRADEHOME": {
    "loja": "Casas Bahia",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "kabum:ESQUENTA": {
    "loja": "KaBuM",
@@ -938,7 +894,7 @@
   },
   "kabum:JBL25": {
    "loja": "KaBuM",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "kabum:SENSASEIS": {
    "loja": "KaBuM",
@@ -986,7 +942,7 @@
   },
   "amazon:20OFFAPP": {
    "loja": "Amazon",
-   "em": "2026-12-07T11:55:19.092Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "kabum:MODOFERIAS": {
    "loja": "KaBuM",
@@ -994,15 +950,15 @@
   },
   "kabum:AIPAD10": {
    "loja": "KaBuM",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "kabum:CASATECH15": {
    "loja": "KaBuM",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "kabum:MORDIDA1000": {
    "loja": "KaBuM",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:DESCONTODOML22": {
    "loja": "Mercado Livre",
@@ -1022,7 +978,7 @@
   },
   "kabum:MAC5OFF": {
    "loja": "KaBuM",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "kabum:IDEA5": {
    "loja": "KaBuM",
@@ -1086,15 +1042,15 @@
   },
   "magazine-luiza:LU400": {
    "loja": "Magalu",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:MAISOFERTAS20": {
    "loja": "Mercado Livre",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:ECONOMIACOMMELI": {
    "loja": "Mercado Livre",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:CUPOMRELAMPAGO": {
    "loja": "Mercado Livre",
@@ -1106,7 +1062,7 @@
   },
   "amazon:TECH": {
    "loja": "Amazon",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "amazon:CAMERAS": {
    "loja": "Amazon",
@@ -1118,15 +1074,15 @@
   },
   "amazon:INSTRUMENTOS": {
    "loja": "Amazon",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "amazon:NADAR20": {
    "loja": "Amazon",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "amazon:TENIS20": {
    "loja": "Amazon",
-   "em": "2026-12-08T04:27:31.952Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "amazon:ESPORTES": {
    "loja": "Amazon",
@@ -1138,47 +1094,51 @@
   },
   "kabum:TOMA5GAMER": {
    "loja": "KaBuM",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "kabum:ZAFADINHO10": {
    "loja": "KaBuM",
-   "em": "2026-12-08T01:26:50.854Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:OFFPRATECHCASA": {
    "loja": "Mercado Livre",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:OFERTAS": {
    "loja": "Mercado Livre",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:PRECOESPECIAL": {
    "loja": "Mercado Livre",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:OFERTAEXCLUSIVAML": {
    "loja": "Mercado Livre",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:CUPOMPARAVOCE": {
    "loja": "Mercado Livre",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "mercado-livre:MELIPROMOJA": {
    "loja": "Mercado Livre",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "amazon:ELETRONATAL": {
    "loja": "Amazon",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "amazon:CASANATAL40": {
    "loja": "Amazon",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   "amazon:CURTENATAL": {
    "loja": "Amazon",
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
+  },
+  "kabum:GARANTEJA": {
+   "loja": "KaBuM",
+   "em": "2026-12-08T18:40:36.825Z"
   }
  }
 }

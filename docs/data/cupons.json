@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-08T12:15:54.492Z",
+ "geradoEm": "2026-12-08T18:40:36.825Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   {
    "loja": "Amazon",
@@ -66,56 +66,56 @@
    "url": "https://www.cuponomia.com.br/desconto/amazon",
    "cupons": [
     {
-     "codigo": "TECH",
-     "descricao": "10% de desconto em Acessórios Tech.",
-     "titulo": "Amazon concede 10% OFF com código promocional",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "CAMERAS",
-     "descricao": "25% de desconto em Câmeras e Foto.",
-     "titulo": "Aplique cupom Amazon e obtenha 25% de desconto",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "DISCOSVINIL",
-     "descricao": "15% de desconto em Discos de Vinil.",
-     "titulo": "Use cupom Amazon em suas compras e ganhe 15% OFF",
+     "codigo": "20OFFAPP",
+     "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
+     "titulo": "Ganhe R$20 OFF com cupom Amazon",
      "verificadoHoje": true
     },
     {
      "codigo": "ELETRONATAL",
      "descricao": "20% de desconto em Eletrônicos e Eletros.",
      "titulo": "Amazon oferece 20% OFF com cupom",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "CASANATAL40",
-     "descricao": "40% de desconto em Casa e Entretenimento.",
-     "titulo": "Aplique cupom Amazon e obtenha 40% de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "CURTENATAL",
      "descricao": "40% de desconto em Beleza e Mercado.",
      "titulo": "Use cupom Amazon em suas compras e ganhe 40% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "CASANATAL40",
+     "descricao": "40% de desconto em Casa e Entretenimento.",
+     "titulo": "Aplique cupom Amazon e obtenha 40% de desconto",
+     "verificadoHoje": true
     },
     {
      "codigo": "INSTRUMENTOS",
      "descricao": "20% de desconto em Itens Musicais.",
      "titulo": "20% de desconto com cupom Amazon",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "NADAR20",
      "descricao": "20% de desconto em Natação.",
      "titulo": "Garanta 20% OFF com cupom Amazon",
-     "verificadoHoje": false
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "TECH",
+     "descricao": "10% de desconto em Acessórios Tech.",
+     "titulo": "Amazon concede 10% OFF com código promocional",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "TENIS20",
+     "descricao": "20% de desconto em Raquetes de Tênis.",
+     "titulo": "Economize 20% aplicando cupom Amazon",
+     "verificadoHoje": true
     }
    ],
    "ok": true,
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   {
    "loja": "Magalu",
@@ -185,6 +185,24 @@
      "codigo": "MAGALU200",
      "descricao": "Válido apenas nas compras acima de R$2.000.",
      "titulo": "Cupom Magalu oferece R$200 OFF em suas compras",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "MAGALU300",
+     "descricao": "Válido apenas nas compras acima de R$3.500.",
+     "titulo": "Use voucher Magalu e ganhe R$300 OFF",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "LU200",
+     "descricao": "Válido apenas nas compras acima de R$2.300.",
+     "titulo": "Economize R$200 com voucher Magalu",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "MAGALU100",
+     "descricao": "Válido apenas nas compras acima de R$1.000.",
+     "titulo": "Código Magalu concede R$100 OFF",
      "verificadoHoje": true
     },
     {
@@ -210,28 +228,10 @@
      "descricao": "Válido apenas para ofertas selecionadas.",
      "titulo": "Cupom Magalu garante R$350 OFF",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "LU300",
-     "descricao": "Aplique o cupom de desconto no carrinho de compras.",
-     "titulo": "R$300 OFF em suas compras",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "LU200",
-     "descricao": "Válido apenas nas compras acima de R$2.300.",
-     "titulo": "Economize R$200 com voucher Magalu",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "MAGALU100",
-     "descricao": "Válido apenas nas compras acima de R$1.000.",
-     "titulo": "Código Magalu concede R$100 OFF",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   },
   {
    "loja": "KaBuM",
@@ -243,53 +243,53 @@
      "codigo": "JBL25",
      "descricao": "Válido para os produtos JBL da seleção. Aplique o cupom no carrinho de compras.",
      "titulo": "Fones e caixas de som JBL com 25% de desconto",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "MODOFERIAS",
-     "descricao": "Válido para caixas de som e fones de ouvido selecionados no link.",
-     "titulo": "Ganhe até 10% OFF usando o código KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "AIPAD10",
      "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
      "titulo": "iPad com até 10% de desconto aplicando cupom KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "CASATECH15",
      "descricao": "Válido para robôs aspiradores e ar-condicionado portátil selecionados no link. Aplique o cupom no carrinho de compras.",
      "titulo": "Garanta 15% OFF em suas compras no site",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MORDIDA1000",
      "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
      "titulo": "Ganhe R$1.000 OFF no iPhone 18 Pro",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "CINEKABUM",
-     "descricao": "Válido para os produtos do link.",
-     "titulo": "Use o código KaBuM! e garanta Smart TV com 5% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "TOMA5GAMER",
      "descricao": "Válido para cadeiras gamer Webshop Stillus selecionadas.",
      "titulo": "Cadeira Gamer com 5% OFF usando o cupom KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "ZAFADINHO10",
+     "descricao": "Válido para placas de vídeo selecionadas. Aplique o cupom no carrinho de compras.",
+     "titulo": "Economize 10% em placas de vídeo",
+     "verificadoHoje": true
     },
     {
      "codigo": "MAC5OFF",
      "descricao": "Válido para os produtos do link.",
      "titulo": "Compre MacBook com 5% OFF usando código KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "GARANTEJA",
+     "descricao": "Válido para jogos de PS5 selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Cupom KaBuM! garante 50% OFF em jogos de PS5",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-08T12:15:54.492Z"
+   "em": "2026-12-08T18:40:36.825Z"
   }
  ]
 }
