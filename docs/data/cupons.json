@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-08T18:40:36.825Z",
+ "geradoEm": "2026-12-08T23:42:26.985Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-08T18:40:36.825Z"
+   "em": "2026-12-08T23:42:26.985Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-08T18:40:36.825Z"
+   "em": "2026-12-08T23:42:26.985Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-08T18:40:36.825Z"
+   "em": "2026-12-08T23:42:26.985Z"
   },
   {
    "loja": "Magalu",
@@ -206,6 +206,12 @@
      "verificadoHoje": true
     },
     {
+     "codigo": "SUPLELU15",
+     "descricao": "Válido apenas para ofertas selecionadas.",
+     "titulo": "Cupom de desconto Magalu oferece 15% em suas compras",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "LU100",
      "descricao": "Economize R$100 ao usar o código promocional no carrinho de compras.",
      "titulo": "Economize R$100 com cupom Magalu",
@@ -218,20 +224,14 @@
      "verificadoHoje": false
     },
     {
-     "codigo": "LU400",
-     "descricao": "Aproveite desconto de R$400 para ofertas selecionadas.",
-     "titulo": "Magalu concede R$400 OFF com cupom",
-     "verificadoHoje": false
-    },
-    {
      "codigo": "LU350",
      "descricao": "Válido apenas para ofertas selecionadas.",
-     "titulo": "Cupom Magalu garante R$350 OFF",
+     "titulo": "Cupom Magalu garante R$50 OFF",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-08T18:40:36.825Z"
+   "em": "2026-12-08T23:42:26.985Z"
   },
   {
    "loja": "KaBuM",
@@ -282,14 +282,14 @@
      "verificadoHoje": true
     },
     {
-     "codigo": "GARANTEJA",
-     "descricao": "Válido para jogos de PS5 selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Cupom KaBuM! garante 50% OFF em jogos de PS5",
+     "codigo": "5OFFMAGALU",
+     "descricao": "Válido para notebooks e impressoras selecionados.",
+     "titulo": "Aproveite 5% OFF com cupom KaBuM!",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-08T18:40:36.825Z"
+   "em": "2026-12-08T23:42:26.985Z"
   }
  ]
 }
