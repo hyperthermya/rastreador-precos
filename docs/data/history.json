@@ -201,6 +201,11 @@
    "em": "2026-12-07T13:41:51.000Z",
    "preco": 7350,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-09T21:14:13.507Z",
+   "preco": 7353,
+   "fonte": "zoom"
   }
  ],
  "fonte-ajustavel-0-600v-2000w": [
@@ -1761,6 +1766,11 @@
    "em": "2026-12-09T05:52:29.365Z",
    "preco": 12,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-09T21:14:13.507Z",
+   "preco": 16.41,
+   "fonte": "zoom"
   }
  ],
  "estufa-moc3063": [
@@ -2086,6 +2096,11 @@
    "em": "2026-12-09T05:52:29.365Z",
    "preco": 12,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-09T21:14:13.507Z",
+   "preco": 49.9,
+   "fonte": "zoom"
   }
  ],
  "estufa-zmpt101b": [
@@ -2305,6 +2320,11 @@
    "em": "2026-12-09T05:52:29.365Z",
    "preco": 12,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-09T21:14:13.507Z",
+   "preco": 20.34,
+   "fonte": "zoom"
   }
  ],
  "estufa-aht20-bmp280": [
@@ -2671,6 +2691,11 @@
    "em": "2026-12-09T05:52:29.365Z",
    "preco": 12,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-09T21:14:13.507Z",
+   "preco": 18.9,
+   "fonte": "zoom"
   }
  ],
  "estufa-fugu2-indutor-100uh": [
