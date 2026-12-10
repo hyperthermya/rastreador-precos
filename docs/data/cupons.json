@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-10T09:46:46.688Z",
+ "geradoEm": "2026-12-10T11:26:34.564Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,53 +11,53 @@
      "codigo": "HORADABRINCADEIRA",
      "descricao": "12% OFF em compras acima de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
      "titulo": "Aproveite cupom Mercado Livre para ganhar 12% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "TOYSPLUS10",
      "descricao": "15% OFF em compras acima de R$79 em produtos selecionados de brinquedos e bebês, limitado a R$100.",
      "titulo": "Use cupom Mercado Livre e tenha desconto de 15%",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "AQUITEMPROMO",
-     "descricao": "10% OFF em compras a partir de R$199 em produtos selecionados de Tecnologia e Eletrodomésticos, limitado a R$150.",
-     "titulo": "Sua chance de conseguir 10% OFF com cupom Mercado Livre",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "AQUINOMELI",
-     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados Tecnologia e Eletrodomésticos, limitado a R$100.",
-     "titulo": "A chance de economizar 8% em compras no Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "PRECOESPECIAL",
      "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Mercado Livre concede desconto de 30% com cupom",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "OFERTAEXCLUSIVAML",
      "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Economize 25% em seus pedidos aplicando cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "CUPOMPARAVOCE",
      "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Utilize cupom Mercado Livre e ganhe 30% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MELIPROMOJA",
      "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Temporada de descontos: Economize 25% com cupom Mercado Livre",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "MAISOFERTAS20",
+     "descricao": "20% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Cupom Mercado Livre oferece 20% OFF",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "ECONOMIACOMMELI",
+     "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+     "titulo": "Aplique cupom Mercado Livre e obtenha 25% de desconto",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-10T09:46:46.688Z"
+   "em": "2026-12-10T11:26:34.564Z"
   },
   {
    "loja": "Amazon",
@@ -69,31 +69,31 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "ELETRONATAL",
      "descricao": "20% de desconto em Eletrônicos e Eletros.",
      "titulo": "Amazon oferece 20% OFF com cupom",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "CURTENATAL",
      "descricao": "40% de desconto em Beleza e Mercado.",
      "titulo": "Use cupom Amazon em suas compras e ganhe 40% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "CASANATAL40",
      "descricao": "40% de desconto em Casa e Entretenimento.",
      "titulo": "Aplique cupom Amazon e obtenha 40% de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "INSTRUMENTOS",
      "descricao": "20% de desconto em Itens Musicais.",
      "titulo": "20% de desconto com cupom Amazon",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "NADAR20",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-10T09:46:46.688Z"
+   "em": "2026-12-10T11:26:34.564Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-10T09:46:46.688Z"
+   "em": "2026-12-10T11:26:34.564Z"
   },
   {
    "loja": "Magalu",
@@ -185,19 +185,19 @@
      "codigo": "MAGALU200",
      "descricao": "Válido apenas nas compras acima de R$2.000.",
      "titulo": "Cupom Magalu oferece R$200 OFF em suas compras",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MAGALU300",
      "descricao": "Válido apenas nas compras acima de R$3.500.",
      "titulo": "Use voucher Magalu e ganhe R$300 OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LU200",
      "descricao": "Válido apenas nas compras acima de R$2.300.",
      "titulo": "Economize R$200 com voucher Magalu",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "SUPLELU15",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-10T09:46:46.688Z"
+   "em": "2026-12-10T11:26:34.564Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-10T09:46:46.688Z"
+   "em": "2026-12-10T11:26:34.564Z"
   }
  ]
 }
