@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-09T23:20:09.449Z",
+ "geradoEm": "2026-12-10T09:46:46.688Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,53 +11,53 @@
      "codigo": "HORADABRINCADEIRA",
      "descricao": "12% OFF em compras acima de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
      "titulo": "Aproveite cupom Mercado Livre para ganhar 12% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "TOYSPLUS10",
      "descricao": "15% OFF em compras acima de R$79 em produtos selecionados de brinquedos e bebês, limitado a R$100.",
      "titulo": "Use cupom Mercado Livre e tenha desconto de 15%",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "AQUITEMPROMO",
      "descricao": "10% OFF em compras a partir de R$199 em produtos selecionados de Tecnologia e Eletrodomésticos, limitado a R$150.",
      "titulo": "Sua chance de conseguir 10% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "AQUINOMELI",
      "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados Tecnologia e Eletrodomésticos, limitado a R$100.",
      "titulo": "A chance de economizar 8% em compras no Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PRECOESPECIAL",
      "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Mercado Livre concede desconto de 30% com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "OFERTAEXCLUSIVAML",
      "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Economize 25% em seus pedidos aplicando cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CUPOMPARAVOCE",
      "descricao": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Utilize cupom Mercado Livre e ganhe 30% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MELIPROMOJA",
      "descricao": "25% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
      "titulo": "Temporada de descontos: Economize 25% com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-09T23:20:09.449Z"
+   "em": "2026-12-10T09:46:46.688Z"
   },
   {
    "loja": "Amazon",
@@ -69,31 +69,31 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ELETRONATAL",
      "descricao": "20% de desconto em Eletrônicos e Eletros.",
      "titulo": "Amazon oferece 20% OFF com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CURTENATAL",
      "descricao": "40% de desconto em Beleza e Mercado.",
      "titulo": "Use cupom Amazon em suas compras e ganhe 40% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CASANATAL40",
      "descricao": "40% de desconto em Casa e Entretenimento.",
      "titulo": "Aplique cupom Amazon e obtenha 40% de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "INSTRUMENTOS",
      "descricao": "20% de desconto em Itens Musicais.",
      "titulo": "20% de desconto com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "NADAR20",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-09T23:20:09.449Z"
+   "em": "2026-12-10T09:46:46.688Z"
   },
   {
    "loja": "Casas Bahia",
@@ -127,7 +127,7 @@
      "codigo": "AQUITEMPROMO",
      "descricao": "10% OFF em compras a partir de R$199 em produtos selecionados de Tecnologia e Eletrodomésticos, limitado a R$150.",
      "titulo": "Sua chance de conseguir 10% OFF com cupom Casas Bahia",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "TECHMELI",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-09T23:20:09.449Z"
+   "em": "2026-12-10T09:46:46.688Z"
   },
   {
    "loja": "Magalu",
@@ -185,25 +185,25 @@
      "codigo": "MAGALU200",
      "descricao": "Válido apenas nas compras acima de R$2.000.",
      "titulo": "Cupom Magalu oferece R$200 OFF em suas compras",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAGALU300",
      "descricao": "Válido apenas nas compras acima de R$3.500.",
      "titulo": "Use voucher Magalu e ganhe R$300 OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU200",
      "descricao": "Válido apenas nas compras acima de R$2.300.",
      "titulo": "Economize R$200 com voucher Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "SUPLELU15",
      "descricao": "Válido apenas para ofertas selecionadas.",
      "titulo": "Cupom de desconto Magalu oferece 15% em suas compras",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAGALU100",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-09T23:20:09.449Z"
+   "em": "2026-12-10T09:46:46.688Z"
   },
   {
    "loja": "KaBuM",
@@ -240,56 +240,56 @@
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
     {
+     "codigo": "KORUJAO",
+     "descricao": "Válido para seleção de produtos do link.",
+     "titulo": "Korujão: Produtos com 10% OFF aplicando código KaBuM!",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "ESQUENTA",
      "descricao": "Válido para os produtos da seleção, como periféricos, monitores e hardware. Aplique o cupom no carrinho de compras.",
      "titulo": "Esquenta 12.12 KaBuM!: Ganhe 5% OFF em produtos selecionados",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "JBL25",
      "descricao": "Válido para os produtos JBL da seleção. Aplique o cupom no carrinho de compras.",
      "titulo": "Fones e caixas de som JBL com 25% de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "5OFFMAGALU",
      "descricao": "Válido para notebooks e impressoras selecionados.",
      "titulo": "Aproveite 5% OFF com cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
-     "codigo": "GARANTEJA",
-     "descricao": "Válido para jogos de PS5 selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Cupom KaBuM! garante 50% OFF em jogos de PS5",
-     "verificadoHoje": true
+     "codigo": "ARNOPRECINHO",
+     "descricao": "Válido para ar-condicionados portáteis KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Economize 12% no ar-condicionado portátil KaBuM! smart",
+     "verificadoHoje": false
     },
     {
-     "codigo": "TOMA5GAMER",
-     "descricao": "Válido para cadeiras gamer Webshop Stillus selecionadas.",
-     "titulo": "Cadeira Gamer com 5% OFF usando o cupom KaBuM!",
-     "verificadoHoje": true
+     "codigo": "AIPAD10",
+     "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
+     "titulo": "iPad com até 10% de desconto aplicando cupom KaBuM!",
+     "verificadoHoje": false
     },
     {
-     "codigo": "NINJANELES",
-     "descricao": "Válido para jogos selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Use o código KaBuM! e aproveite 30% OFF em games",
-     "verificadoHoje": true
+     "codigo": "CASATECH15",
+     "descricao": "Válido para robôs aspiradores e ar-condicionado portátil selecionados no link. Aplique o cupom no carrinho de compras.",
+     "titulo": "Garanta 15% OFF em suas compras no site",
+     "verificadoHoje": false
     },
     {
-     "codigo": "SONY5",
-     "descricao": "Válido para o Headset Gamer Sony PlayStation Pulse Elite sem fio. Aplique o cupom no carrinho de compras.",
-     "titulo": "Ganhe 5% OFF no headset PlayStation Pulse Elite",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "OFFICE5",
-     "descricao": "Válido para cadeiras de escritório selecionadas. Aplique o cupom no carrinho de compras.",
-     "titulo": "Aplique o cupom e ganhe 5% OFF em cadeiras de escritório",
-     "verificadoHoje": true
+     "codigo": "MORDIDA1000",
+     "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
+     "titulo": "Ganhe R$1.000 OFF no iPhone 18 Pro",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-09T23:20:09.449Z"
+   "em": "2026-12-10T09:46:46.688Z"
   }
  ]
 }
