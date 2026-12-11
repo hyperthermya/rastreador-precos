@@ -1,8 +1,9 @@
 {
- "geradoEm": "2026-12-09T00:55:29.251Z",
+ "geradoEm": "2026-12-11T07:15:35.924Z",
  "produtos": {
   "bicicleta-eletrica-dobravel-500w-48v-lithium": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -10,40 +11,46 @@
      "loja": "AliExpress",
      "titulo": "Bicicleta Elétrica Masculina de Montanha com Suspensão Total e Pneus Largos, Motor Duplo de Alta Potência 48V 1000W",
      "preco": 6174.99,
-     "url": "https://pt.aliexpress.com/item/1005011897342904.html"
+     "url": "https://pt.aliexpress.com/item/1005011897342904.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Bicicleta elétrica HDJ E Bike G60 para adultos, 1000W, 48V, 20Ah, modelo de montanha para uso fora de estrada, com pneus largos de 60cm.",
      "preco": 6192.72,
-     "url": "https://pt.aliexpress.com/item/1005012748818431.html"
+     "url": "https://pt.aliexpress.com/item/1005012748818431.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Bicicleta Elétrica Ouxi V8 Ultra 1000w Bateria De Lítio",
      "preco": 7083.08,
-     "url": "https://pt.aliexpress.com/item/1005013242763908.html"
+     "url": "https://pt.aliexpress.com/item/1005013242763908.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Bicicleta Elétrica Ouxi Q8 1000w 48v Lítio 60km",
      "preco": 7622.23,
-     "url": "https://pt.aliexpress.com/item/1005013729427576.html"
+     "url": "https://pt.aliexpress.com/item/1005013729427576.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Bicicleta Elétrica Ouxi Q8 1000w 48v Lítio 60km",
      "preco": 7662.03,
-     "url": "https://pt.aliexpress.com/item/1005013253496443.html"
+     "url": "https://pt.aliexpress.com/item/1005013253496443.html",
+     "desatualizado": true
     }
    ]
   },
   "ebike-motor-tongsheng-tsdz8-750w": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -51,31 +58,36 @@
      "loja": "AliExpress",
      "titulo": "Motor Elétrico de Bicicleta Tongsheng TSDZ2B TSDZ8 Brushless 48V 750Watt 500W com Sensor de Torque, Kit de Conversão DIY para E-Bike",
      "preco": 2079.84,
-     "url": "https://pt.aliexpress.com/item/1005005572453746.html"
+     "url": "https://pt.aliexpress.com/item/1005005572453746.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Tongsheng TSDZ2B TSDZ8 Kit de conversão DIY para bicicleta elétrica com motor central sem escovas 48V 750W 500W e sensor de torque",
      "preco": 2304.52,
-     "url": "https://pt.aliexpress.com/item/1005013759398339.html"
+     "url": "https://pt.aliexpress.com/item/1005013759398339.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Tongsheng tsdz8 48v 750w kit de conversão de bicicleta elétrica sensor de torque motor de montagem média embreagem dupla diy ebike kit de acionamento sem escova",
      "preco": 3196.8,
-     "url": "https://pt.aliexpress.com/item/1005005572496470.html"
+     "url": "https://pt.aliexpress.com/item/1005005572496470.html",
+     "desatualizado": true
     }
    ]
   },
   "ebike-cassete-sunshine-8v": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-cambio-traseiro-8v-gaiola-longa": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-11-27T22:53:54.602Z",
    "ofertas": [
     {
@@ -105,37 +117,44 @@
    ]
   },
   "ebike-suspensao-absolute-nero-32": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-caixa-direcao-absolute-megaover": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-guidao-rise": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-selim-absolute-vazado-gel": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-bolsa-alforge-estanque": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-torquimetro-2-20nm": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-freio-shimano-mt200": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -143,40 +162,46 @@
      "loja": "AliExpress",
      "titulo": "Manetes de Freio Hidráulico SHIMANO MT200 - Conjunto Completo de Manetes Esquerdo e Direito para Sistemas de Freio a Disco de Bicicleta de Montanha",
      "preco": 100.7,
-     "url": "https://pt.aliexpress.com/item/1005011547144940.html"
+     "url": "https://pt.aliexpress.com/item/1005011547144940.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Freio a Disco Hidráulico Shimano MT200 Pré-Fluido, Manete e Pinça de Freio para Bicicleta MTB, Dianteiro/Traseiro, Esquerdo/Direito Opcional",
      "preco": 101.61,
-     "url": "https://pt.aliexpress.com/item/1005013107275806.html"
+     "url": "https://pt.aliexpress.com/item/1005013107275806.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "SHIMANO MT200, freio a disco hidráulico para o lado esquerdo, BL-MT200, manete de freio esquerdo, BR-MT200, 800/900/1700 mm, 2 pistões, para MTB, original.",
      "preco": 102.3,
-     "url": "https://pt.aliexpress.com/item/1005013298110604.html"
+     "url": "https://pt.aliexpress.com/item/1005013298110604.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Conjunto de freios a disco hidráulicos Shimano MT200 UR300 para guidão reto, alavanca de freio hidráulico com montagem no poste + pinça para guidão reto, para bicicleta de estrada.",
      "preco": 103.99,
-     "url": "https://pt.aliexpress.com/item/1005013270206601.html"
+     "url": "https://pt.aliexpress.com/item/1005013270206601.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Alavanca de Freio Hidráulico Shimano MT200 para Bicicleta MTB, Peças de Reposição para Freio",
      "preco": 108.19,
-     "url": "https://pt.aliexpress.com/item/1005012578496291.html"
+     "url": "https://pt.aliexpress.com/item/1005012578496291.html",
+     "desatualizado": true
     }
    ]
   },
   "ebike-rotores-203mm": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -184,43 +209,50 @@
      "loja": "AliExpress",
      "titulo": "Rotor de disco de freio Center Lock para bicicleta de estrada e montanha 160/180/203 mm, rotor superleve, acessórios universais para freio a disco de bicicleta",
      "preco": 42.69,
-     "url": "https://pt.aliexpress.com/item/1005013754690147.html"
+     "url": "https://pt.aliexpress.com/item/1005013754690147.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "IIIPRO Centerlock Rotors 140/160/180/203mm Discos de freio de bicicleta MTB Road Bike Disc Brake Rotor Center Lock Discos de freios hidráulicos",
      "preco": 43.49,
-     "url": "https://pt.aliexpress.com/item/1005006727214371.html"
+     "url": "https://pt.aliexpress.com/item/1005006727214371.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "2 peças bucklos freio a disco de bicicleta 160/180/203 rotores flutuantes de aço inoxidável rotor de freio de mountain bike rotores mtb parte 1 peça",
      "preco": 45.49,
-     "url": "https://pt.aliexpress.com/item/1005005209022863.html"
+     "url": "https://pt.aliexpress.com/item/1005005209022863.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Ztto rotor de freio de bicicleta, trava central, montagem em cubo, 140 160 180 203mm, disco de aço de alta resistência 1.8mm para bicicleta de estrada mtb",
      "preco": 52.39,
-     "url": "https://pt.aliexpress.com/item/1005005989668059.html"
+     "url": "https://pt.aliexpress.com/item/1005005989668059.html",
+     "desatualizado": true
     }
    ]
   },
   "ebike-sensores-e-brake": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-trava-u-lock": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-gps-rastreamento-48v": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -228,24 +260,28 @@
      "loja": "AliExpress",
      "titulo": "Mini Rastreador GPS Anti-perda para Android Google Find My, Localizador de Longa Distância com Voz para Malas e Chaves (Airtags)",
      "preco": 70.49,
-     "url": "https://pt.aliexpress.com/item/1005012576343186.html"
+     "url": "https://pt.aliexpress.com/item/1005012576343186.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Rastreador GPS Para Carro Fácil De Instalar E Usar Com Monitoramento Por Celular Aparelho De Navegação Automóvel",
      "preco": 80,
-     "url": "https://pt.aliexpress.com/item/1005012972571066.html"
+     "url": "https://pt.aliexpress.com/item/1005012972571066.html",
+     "desatualizado": true
     }
    ]
   },
   "ebike-capa-de-chuva": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-capacete-ciclismo-viseira": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -253,55 +289,64 @@
      "loja": "AliExpress",
      "titulo": "PJT Capacete de bicicleta leve e respirável com óculos de atração magnética Lente Capacete de bicicleta com comutação gratuita Capacete de ciclismo adulto",
      "preco": 61.05,
-     "url": "https://pt.aliexpress.com/item/1005009651705961.html"
+     "url": "https://pt.aliexpress.com/item/1005009651705961.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Capacetes universais para motocicletas, viseiras duplas, modulares, flip up, rosto inteiro, moto, corrida, motocross",
      "preco": 101.77,
-     "url": "https://pt.aliexpress.com/item/1005010486189325.html"
+     "url": "https://pt.aliexpress.com/item/1005010486189325.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Capacete de motocicleta vintage, capacete de rosto aberto, meio capacete, motocicleta, alemanha, capacete de segurança, retrô, scooter, meio capacete",
      "preco": 122.69,
-     "url": "https://pt.aliexpress.com/item/1005008429994435.html"
+     "url": "https://pt.aliexpress.com/item/1005008429994435.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Capacete de motocicleta meio aberto, estilo retrô vintage, capacete de moto com viseira, óculos uv, motocross",
      "preco": 136.9,
-     "url": "https://pt.aliexpress.com/item/1005005925598329.html"
+     "url": "https://pt.aliexpress.com/item/1005005925598329.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Original ls2 ff358 capacete da motocicleta certificação afiada moto capacetes ls2 casco ls2 capacete cor lente para ff358 para honda",
      "preco": 143.59,
-     "url": "https://pt.aliexpress.com/item/1005007790071505.html"
+     "url": "https://pt.aliexpress.com/item/1005007790071505.html",
+     "desatualizado": true
     }
    ]
   },
   "ebike-aros-vzan-aro26-36furos": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-cubo-absolute-brutus-dj": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-cubo-traseiro-36-furos-hg": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-raios-inox-niples-latao": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -309,19 +354,22 @@
      "loja": "AliExpress",
      "titulo": "12 raios de bicicleta com niples para rodas de 26/27,5/29 polegadas, para bicicletas de montanha (MTB) e de estrada, raios de bicicleta em aço inoxidável de alta resistência, modelo AM.",
      "preco": 73.79,
-     "url": "https://pt.aliexpress.com/item/1005013475820517.html"
+     "url": "https://pt.aliexpress.com/item/1005013475820517.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Tanke 36 pçs raios de bicicleta fio com mamilos 304 aço inoxidável alta resistência raio para 26/27.5/29 Polegada roda mtb bicicleta estrada",
      "preco": 82.39,
-     "url": "https://pt.aliexpress.com/item/1005009902586824.html"
+     "url": "https://pt.aliexpress.com/item/1005009902586824.html",
+     "desatualizado": true
     }
    ]
   },
   "ebike-pneus-175-semislick": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -329,22 +377,26 @@
      "loja": "AliExpress",
      "titulo": "Kenda pneu de bicicleta 26/27.5/29x2.1 AM pneus de mountain bike MTB ultraleve pequeno bloco oito K1047 fio talão",
      "preco": 102.29,
-     "url": "https://pt.aliexpress.com/item/1005010321069053.html"
+     "url": "https://pt.aliexpress.com/item/1005010321069053.html",
+     "desatualizado": true
     }
    ]
   },
   "ebike-antifurto-eixo-onipax": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-sinalizacao-full-range-12-80v": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "estufa-mcp23017": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -352,40 +404,46 @@
      "loja": "AliExpress",
      "titulo": "1-10 pces mcp23017/23s17 módulo de interface serial iic i2c spi bidirecional 16 bits i/o expansor pinos 10mhz módulo de interface serial",
      "preco": 8.99,
-     "url": "https://pt.aliexpress.com/item/1005006642757928.html"
+     "url": "https://pt.aliexpress.com/item/1005006642757928.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "1-10 pces mcp23017 16bit i/o placa de expansão módulo pino pcb iic i2c interface para conversor gipo 25ma1 para arduino",
      "preco": 9.44,
-     "url": "https://pt.aliexpress.com/item/1005005569708469.html"
+     "url": "https://pt.aliexpress.com/item/1005005569708469.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "MCP23017 I2C Módulo de Interface Serial MCP23017 IIC I2C SPI MCP23S17 Expansor de E/S Bidirecional de 16 Bits Pinos Módulo de Interface Serial de 10Mhz",
      "preco": 10.12,
-     "url": "https://pt.aliexpress.com/item/1005013161919671.html"
+     "url": "https://pt.aliexpress.com/item/1005013161919671.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo Expansor de E/S Bidirecional Liludin MCP23017 I2C IIC SPI de 16 Bits, Placa de Expansão de E/S de 10MHz, Módulo de Interface Serial",
      "preco": 10.23,
-     "url": "https://pt.aliexpress.com/item/1005010345046000.html"
+     "url": "https://pt.aliexpress.com/item/1005010345046000.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo de Interface Serial TZT MCP23017 IIC I2C SPI MCP23S17 Expansor de E/S Bidirecional de 16 Bits Pinos Módulo de Interface Serial 10Mhz",
      "preco": 10.69,
-     "url": "https://pt.aliexpress.com/item/1005013275478913.html"
+     "url": "https://pt.aliexpress.com/item/1005013275478913.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-ads1115": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -393,40 +451,46 @@
      "loja": "AliExpress",
      "titulo": "BS Brand, 1 unidade, módulo ADC I2C de 16 bits e 4 canais, modelo ADS1115 ADS1015, com amplificador de ganho programável (PGA), para Arduino e Raspberry Pi.",
      "preco": 8.48,
-     "url": "https://pt.aliexpress.com/item/1005013001156752.html"
+     "url": "https://pt.aliexpress.com/item/1005013001156752.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo ADC I2C de 16 bits ADS1115 ADS1015 de 4 canais com amplificador Pro Gain de 2,0 V a 5,5 V para Arduino RPi",
      "preco": 10.59,
-     "url": "https://pt.aliexpress.com/item/1005013636467272.html"
+     "url": "https://pt.aliexpress.com/item/1005013636467272.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "ADS1115 16 ADC I2C Módulo de bits Módulo ADC ADS1115 de 16 bits I2C versão padrão de 4 canais e versão PGA para Arduino ESP32 Raspberry Pi",
      "preco": 10.62,
-     "url": "https://pt.aliexpress.com/item/1005010741371495.html"
+     "url": "https://pt.aliexpress.com/item/1005010741371495.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "ADS1115 16 ADC I2C Módulo ADC I2C Snvi ADS1115 ADS1015 Conversor Analógico para Digital de 16 Bits 12 Bits 4 Canais Placa PGA ADC para Arduino Raspberry Pi",
      "preco": 12,
-     "url": "https://pt.aliexpress.com/item/1005009093528022.html"
+     "url": "https://pt.aliexpress.com/item/1005009093528022.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo ADC de 16 bits I2C ADS1015 ADS1115 de 4 canais com amplificador de ganho programável de 2.0V a 5.5V para RPi",
      "preco": 12.34,
-     "url": "https://pt.aliexpress.com/item/32672594709.html"
+     "url": "https://pt.aliexpress.com/item/32672594709.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-bh1750": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -434,40 +498,46 @@
      "loja": "AliExpress",
      "titulo": "Conjunto de Módulos de Sensor Digital de Intensidade de Luz GY-30/GY-302 BH1750, Solução de Detecção de Iluminação de Alta Precisão e Baixo Consumo",
      "preco": 4.54,
-     "url": "https://pt.aliexpress.com/item/1005013640075287.html"
+     "url": "https://pt.aliexpress.com/item/1005013640075287.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo Sensor de Intensidade de Luz e Iluminância Stlxy GY-302 BH1750 3.3-5V Placa de Detecção Digital I2C para Arduino",
      "preco": 4.91,
-     "url": "https://pt.aliexpress.com/item/1005013554594027.html"
+     "url": "https://pt.aliexpress.com/item/1005013554594027.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Kit de Módulo Sensor de Intensidade de Luz BH1750 GY-30 GY-302, Ampla Compatibilidade de Tensão para Projetos DIY com Raspberry Pi",
      "preco": 5.42,
-     "url": "https://pt.aliexpress.com/item/1005013648569277.html"
+     "url": "https://pt.aliexpress.com/item/1005013648569277.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "BH1750FVI Módulo Sensor de Luz BH1750 Chip Módulo de Luz de Intensidade de Luz Bola de Luz Digital para Arduino DIY KIT DC 5V",
      "preco": 5.61,
-     "url": "https://pt.aliexpress.com/item/1005010321762796.html"
+     "url": "https://pt.aliexpress.com/item/1005010321762796.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo de Iluminação de Intensidade Luminosa para Arduino GY-302, BH1750, BH1750FVI, DC 3V-5V, Módulo Sensor GY302",
      "preco": 6.99,
-     "url": "https://pt.aliexpress.com/item/1005010707054088.html"
+     "url": "https://pt.aliexpress.com/item/1005010707054088.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-ds18b20": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -475,40 +545,46 @@
      "loja": "AliExpress",
      "titulo": "Kit de módulo sensor de temperatura ds18b20, à prova d'água, 100cm, cabo de sensor digital, adaptador de terminal de sonda de aço inoxidável para arduino",
      "preco": 3.36,
-     "url": "https://pt.aliexpress.com/item/4000068914916.html"
+     "url": "https://pt.aliexpress.com/item/4000068914916.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Tzt ds1820 pacote de aço inoxidável à prova dwaterproof água ds18b20 sonda temperatura sensor 18b20 1m/2m // 3m para arduino",
      "preco": 3.37,
-     "url": "https://pt.aliexpress.com/item/1005008330097440.html"
+     "url": "https://pt.aliexpress.com/item/1005008330097440.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Kit de módulo sensor de temperatura ds18b20, à prova d'água, 100cm, cabo de sensor digital, adaptador de terminal de sonda de aço inoxidável para arduino",
      "preco": 3.68,
-     "url": "https://pt.aliexpress.com/item/1005008740050261.html"
+     "url": "https://pt.aliexpress.com/item/1005008740050261.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Ds18b20 sensor temperatura 1 peça ds1820 embalagem de aço inoxidável à prova d' água ds18b20 sensor de temperatura 18 b20 para arduino",
      "preco": 3.99,
-     "url": "https://pt.aliexpress.com/item/4000029189405.html"
+     "url": "https://pt.aliexpress.com/item/4000029189405.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Ds18b20 sensor temperatura 1 peça ds1820 pacote de aço inoxidável à prova d'água ds18b20 sonda de temperatura sensor de temperatura 18b20 para arduino",
      "preco": 4.05,
-     "url": "https://pt.aliexpress.com/item/1005009039520593.html"
+     "url": "https://pt.aliexpress.com/item/1005009039520593.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-jsn-sr04t": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -516,40 +592,46 @@
      "loja": "AliExpress",
      "titulo": "Módulo ultrassônico impermeável para Arduino, Transdutor Integrado de Medição de Distância, Water Proof, JSN-SR04T, AJ-SR04M",
      "preco": 9.46,
-     "url": "https://pt.aliexpress.com/item/1005006824515011.html"
+     "url": "https://pt.aliexpress.com/item/1005006824515011.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo ultrassônico impermeável para Arduino, Transdutor Integrado de Medição de Distância, Water Proof, JSN-SR04T, AJ-SR04M",
      "preco": 11.15,
-     "url": "https://pt.aliexpress.com/item/1005005532602945.html"
+     "url": "https://pt.aliexpress.com/item/1005005532602945.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo Ultrassônico à Prova d'Água JSN-SR04T V3.3 Sensor Transdutor Integrado de Medição de Distância à Prova d'Água para Arduino",
      "preco": 13.9,
-     "url": "https://pt.aliexpress.com/item/1005006732653067.html"
+     "url": "https://pt.aliexpress.com/item/1005006732653067.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo de sensor ultrassônico à prova d'água JSN-SR04T 3.0 JSN-SR04T-V3.3 JSN SR04T Transdutor de medição de distância para kit Arduino",
      "preco": 15.95,
-     "url": "https://pt.aliexpress.com/item/4000057298353.html"
+     "url": "https://pt.aliexpress.com/item/4000057298353.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo ultrassônico à prova d'água JSN-SR04T-3.0 JSN-SR04T sensor transdutor de medição de distância para arduino kit eletrônico diy",
      "preco": 15.99,
-     "url": "https://pt.aliexpress.com/item/1005003474731837.html"
+     "url": "https://pt.aliexpress.com/item/1005003474731837.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-bpw34": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -557,40 +639,46 @@
      "loja": "AliExpress",
      "titulo": "5 Pçs/lote novo original BPW34 BPW34S Fotodiodo DIP-2 SMD-2 PIN circuito integrado de fotocélula de silício",
      "preco": 10.73,
-     "url": "https://pt.aliexpress.com/item/1005008109548530.html"
+     "url": "https://pt.aliexpress.com/item/1005008109548530.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "5 peças fotodiodo bpw34s bpw34 montagem em superfície/plugagem direta SMD-2/DIP-2 pino de silicone fotodiodo tubo receptor infravermelho",
      "preco": 11.27,
-     "url": "https://pt.aliexpress.com/item/1005009811272193.html"
+     "url": "https://pt.aliexpress.com/item/1005009811272193.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "5PCS Fotodiodo BPW34",
      "preco": 12.34,
-     "url": "https://pt.aliexpress.com/item/1005003658789412.html"
+     "url": "https://pt.aliexpress.com/item/1005003658789412.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "5pcs Fotodiodo BPW34 DIP-2 novo original",
      "preco": 13.46,
-     "url": "https://pt.aliexpress.com/item/1005006202905439.html"
+     "url": "https://pt.aliexpress.com/item/1005006202905439.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "5 peças BPW34S SMD BPW34 DIP-2 Fotodiodo de Silício PIN em SMT/DIP e como Gullwing Invertido BPW34 BPW 34S Original",
      "preco": 14.5,
-     "url": "https://pt.aliexpress.com/item/1005011649698352.html"
+     "url": "https://pt.aliexpress.com/item/1005011649698352.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-as7341": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -598,40 +686,46 @@
      "loja": "AliExpress",
      "titulo": "Módulo de Sensores de Espectro Visível GREATZT AS7341 AS734x, Temperatura de Cor, Iluminância, Detecção de Cor de Alta Precisão para Arduino",
      "preco": 20.44,
-     "url": "https://pt.aliexpress.com/item/1005013275456969.html"
+     "url": "https://pt.aliexpress.com/item/1005013275456969.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "As7341 as734x sensores espectrais visíveis módulo de temperatura de cor iluminância detecção de cor de alta precisão para arduino",
      "preco": 22.69,
-     "url": "https://pt.aliexpress.com/item/1005010665535753.html"
+     "url": "https://pt.aliexpress.com/item/1005010665535753.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "As7341 as734x sensores espectrais visíveis módulo de temperatura de cor iluminância detecção de cor de alta precisão para arduino",
      "preco": 22.69,
-     "url": "https://pt.aliexpress.com/item/1005008791295252.html"
+     "url": "https://pt.aliexpress.com/item/1005008791295252.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "As7341 as734x sensores espectrais visíveis módulo de temperatura de cor iluminância detecção de cor de alta precisão para arduino",
      "preco": 23.62,
-     "url": "https://pt.aliexpress.com/item/1005010594119810.html"
+     "url": "https://pt.aliexpress.com/item/1005010594119810.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "GY-AS7262 AS7263 AS7341 AS7331 AS7343 Módulo sensor espectrômetro infravermelho visível 3-5V Pequeno volume",
      "preco": 33.18,
-     "url": "https://pt.aliexpress.com/item/1005007669742412.html"
+     "url": "https://pt.aliexpress.com/item/1005007669742412.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-ds3231": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -639,40 +733,46 @@
      "loja": "AliExpress",
      "titulo": "Módulo ds3231 at24c32 iic ds1302 módulo de relógio de precisão ds1307 módulo de memória mini módulo em tempo real 3.3v/5v para raspberry pi",
      "preco": 3.49,
-     "url": "https://pt.aliexpress.com/item/1005008143482596.html"
+     "url": "https://pt.aliexpress.com/item/1005008143482596.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "1 peça PCF8563 DS3231 PCF8523 AT24C32 DS1302 DS2121SN IIC Precision RTC Módulo de Memória de Relógio em Tempo Real",
      "preco": 8.89,
-     "url": "https://pt.aliexpress.com/item/1005005373030987.html"
+     "url": "https://pt.aliexpress.com/item/1005005373030987.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo de relógio Real Time Precision RTC para Arduino, DS1302, DS1307, PCF8563, DS3231, AT24C32, I2C, I2C, IIC Memória 3.3V-5V, DS3231SN",
      "preco": 8.99,
-     "url": "https://pt.aliexpress.com/item/1005006206756732.html"
+     "url": "https://pt.aliexpress.com/item/1005006206756732.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo PCF8563T PCF8563, Módulo de Relógio em Tempo Real (RTC), Desempenho Superior ao DS3231 AT24C32",
      "preco": 9.16,
-     "url": "https://pt.aliexpress.com/item/1005006102342437.html"
+     "url": "https://pt.aliexpress.com/item/1005006102342437.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "1 peça ds1302/ds1307/pcf8563/ds3231 at24c32 i2c memória iic 3.3v-5v precisão em tempo real relógio rtc módulo i2c ds3231sn para arduino",
      "preco": 9.72,
-     "url": "https://pt.aliexpress.com/item/1005003950171553.html"
+     "url": "https://pt.aliexpress.com/item/1005003950171553.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-cd74hc4067": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -680,40 +780,46 @@
      "loja": "AliExpress",
      "titulo": "Módulo de Placa de Conexão Multiplexadora Analógica Digital de 16 Canais GREATZT CD74HC4067 para Arduino",
      "preco": 3.05,
-     "url": "https://pt.aliexpress.com/item/1005012077953453.html"
+     "url": "https://pt.aliexpress.com/item/1005012077953453.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Placa de retificação digital analógica wavatacado, módulo eletrônico inteligente cdhd 4067 16 canais",
      "preco": 3.05,
-     "url": "https://pt.aliexpress.com/item/32848578672.html"
+     "url": "https://pt.aliexpress.com/item/32848578672.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "TZT 1/3PCS CD74HC4067 Módulo de Placa de Expansão Multiplexador Analógico Digital de 16 Canais para Arduino",
      "preco": 3.06,
-     "url": "https://pt.aliexpress.com/item/32428098670.html"
+     "url": "https://pt.aliexpress.com/item/32428098670.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "74hc4067 cd74hc4067 16-channel analógico digital multiplexer breakout board módulo para arduino diy",
      "preco": 3.42,
-     "url": "https://pt.aliexpress.com/item/1005004605660584.html"
+     "url": "https://pt.aliexpress.com/item/1005004605660584.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "1 unidade/lote 74HC4067 CD74HC4067 Módulo breakout de multiplexador analógico-digital de 16 canais para Arduino DIY",
      "preco": 4.3,
-     "url": "https://pt.aliexpress.com/item/1005013775326296.html"
+     "url": "https://pt.aliexpress.com/item/1005013775326296.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-moc3063": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -721,40 +827,46 @@
      "loja": "AliExpress",
      "titulo": "5 ~ 20 PCS MOC3063 DIP-6 MOC3063M Optoisoladores de Zero-Cross de 6 Pinos com Saída de Driver Triac Chip IC",
      "preco": 5.05,
-     "url": "https://pt.aliexpress.com/item/1005011540423134.html"
+     "url": "https://pt.aliexpress.com/item/1005011540423134.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "MOC3063 SOP-6 optoacoplador 10PCS MOC3021SR2M MOC3021 MOC3022 MOC3023 MOC3052 MOC3061 MOC3062 MOC3063 SOP-6 optoacoplador novo original",
      "preco": 7.79,
-     "url": "https://pt.aliexpress.com/item/1005006143632978.html"
+     "url": "https://pt.aliexpress.com/item/1005006143632978.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "10 PCS MOC3063 DIP-6 MOC3063M Chip IC de Saída do Driver de Triac com Optoisoladores de Cruzamento Zero DIP de 6 Pinos",
      "preco": 8.6,
-     "url": "https://pt.aliexpress.com/item/1005013564679088.html"
+     "url": "https://pt.aliexpress.com/item/1005013564679088.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "10 peças moc3020 moc3021 moc3022 moc3023 moc3041 moc3043 moc3052 moc3061 moc3062 moc3063 dip6 dip optoacoplador novo e ic",
      "preco": 12.59,
-     "url": "https://pt.aliexpress.com/item/1005009515565209.html"
+     "url": "https://pt.aliexpress.com/item/1005009515565209.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Fotoacoplador com Driver Dual-in-line, MoC3063, DIP6, 6 pinos, DIP, Zero-cross, Optoisoladores, Triac, Saída, 5pcs",
      "preco": 14.32,
-     "url": "https://pt.aliexpress.com/item/1005007209126028.html"
+     "url": "https://pt.aliexpress.com/item/1005007209126028.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-bta16": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -762,40 +874,46 @@
      "loja": "AliExpress",
      "titulo": "1-20PCS IRF840 F840 TL783C TL783 LM317T LM317 BTB16-600B BTB16 BTA16-600C BTA16 1M0565R 1M0565 TO-220",
      "preco": 6.79,
-     "url": "https://pt.aliexpress.com/item/1005012478858083.html"
+     "url": "https://pt.aliexpress.com/item/1005012478858083.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "10 unidades novas BTA06 BTA08 BTA10 BTA12 BTA16 BTA20 BTA24 -600B -800B Triac, tiristor TO-220, tiristor triodo bidirecional",
      "preco": 8.79,
-     "url": "https://pt.aliexpress.com/item/1005013683844721.html"
+     "url": "https://pt.aliexpress.com/item/1005013683844721.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "GREATZT 10/30pcs BTA16-600B TO-220 BTA16-600 TO220 16-600B BTA16 600V 16A TRIACS novos e originais",
      "preco": 9.72,
-     "url": "https://pt.aliexpress.com/item/1005004673834868.html"
+     "url": "https://pt.aliexpress.com/item/1005004673834868.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Frete grátis 10 unidades de tiristor bidirecional BTA16-600 BTA16 TO-220 16Amp 600Volt BTA16-600B Triacs",
      "preco": 10.61,
-     "url": "https://pt.aliexpress.com/item/1005013459926198.html"
+     "url": "https://pt.aliexpress.com/item/1005013459926198.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "5pcs BTA16-600B BTA16-600 BTA16 Triacs 16 Amp 600 Volts TO-220 novo original",
      "preco": 11.59,
-     "url": "https://pt.aliexpress.com/item/1005006139608871.html"
+     "url": "https://pt.aliexpress.com/item/1005006139608871.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-irlz44n": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -803,40 +921,46 @@
      "loja": "AliExpress",
      "titulo": "10PCS IRLZ44N TO-220 IRLZ44 TO220 IRLZ44NPBF IRLZ24N IRLZ34N IRLZ46N IRLZ48N IRFZ24N IRFZ34N IRFZ44N IRFZ46N IRFZ48N IRFZ44",
      "preco": 6.99,
-     "url": "https://pt.aliexpress.com/item/1005011850790053.html"
+     "url": "https://pt.aliexpress.com/item/1005011850790053.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "(10 peças) Novos IRLZ44N IRLZ24N IRLZ34N IRLZ46N IRLZ48N IRFZ24N IRFZ34N IRFZ44N IRFZ46N IRFZ48N TO-220 Em Estoque",
      "preco": 6.99,
-     "url": "https://pt.aliexpress.com/item/1005012527252127.html"
+     "url": "https://pt.aliexpress.com/item/1005012527252127.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "10pcs IRLZ44N IRLZ34N IRF3205 IRF4905 IRF740 IRF9540N IRF840 IRFZ44N IRF530N IRF640N IRLB3034 IRFB4110 IRF1404 IRF540N TO220",
      "preco": 6.99,
-     "url": "https://pt.aliexpress.com/item/1005007856924855.html"
+     "url": "https://pt.aliexpress.com/item/1005007856924855.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "(10 peças) IRLZ44N IRLZ44 TO-220 TO220 Chipset IRLZ44NPBF",
      "preco": 8.79,
-     "url": "https://pt.aliexpress.com/item/1005011662214929.html"
+     "url": "https://pt.aliexpress.com/item/1005011662214929.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "(10 peças) 100% Novo IRLZ44N IRLZ24N IRLZ34N IRLZ46N IRLZ48N IRFZ24N IRFZ34N IRFZ44N IRFZ46N IRFZ48N TO-220 Chipset",
      "preco": 9.53,
-     "url": "https://pt.aliexpress.com/item/1005004533156263.html"
+     "url": "https://pt.aliexpress.com/item/1005004533156263.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-sensor-umidade-solo": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -844,40 +968,46 @@
      "loja": "AliExpress",
      "titulo": "Sensor de humidade do solo capacitivo, resistente à corrosão, para Arduino, detecção de humidade, rega de jardins, projetos de bricolage.",
      "preco": 4.24,
-     "url": "https://pt.aliexpress.com/item/1005013172690871.html"
+     "url": "https://pt.aliexpress.com/item/1005013172690871.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "1/5/10pcs Sensor capacitivo de umidade do solo resistente à corrosão para Arduino Detecção de umidade Jardim rega DIY",
      "preco": 8.35,
-     "url": "https://pt.aliexpress.com/item/1005005202930632.html"
+     "url": "https://pt.aliexpress.com/item/1005005202930632.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Sensor capacitivo/umidade solo 1/5/10 pces sensor de umidade capacitivo/umidade do solo display digital módulo de controle relé rega automática para arduino",
      "preco": 8.59,
-     "url": "https://pt.aliexpress.com/item/1005007209786167.html"
+     "url": "https://pt.aliexpress.com/item/1005007209786167.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Sensor Não Fácil Corrodar Módulo Sensor de Umidade do Solo Capacitivo, Não Fácil de Corrodar Fio, Resistente à Corrosão, Gravidade para Arduino, 3.3 a 5.5V, 1 a 10Pcs",
      "preco": 9.99,
-     "url": "https://pt.aliexpress.com/item/1005007090783808.html"
+     "url": "https://pt.aliexpress.com/item/1005007090783808.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Sensor capacitivo ampla tensão 3.3v 1-10 pces módulo capacitivo do sensor de umidade do solo ampla tensão 3.3v resistente à corrosão com gravidade para arduino sensor de umidade do solo",
      "preco": 11.3,
-     "url": "https://pt.aliexpress.com/item/1005009698447590.html"
+     "url": "https://pt.aliexpress.com/item/1005009698447590.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-eletrovalvula-12v": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -885,40 +1015,46 @@
      "loja": "AliExpress",
      "titulo": "1pc dc 12v normalmente fechado mini válvula solenóide-válvula de ventilação de ar de água, cor da fita aleatória (azul/amarelo)",
      "preco": 17.72,
-     "url": "https://pt.aliexpress.com/item/1005010080902589.html"
+     "url": "https://pt.aliexpress.com/item/1005010080902589.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Válvula Solenoide de Água DC 12V 20V 24V com Controle Elétrico de Fluxo Unidirecional para Dispensador de Chá e Sistema de Irrigação",
      "preco": 22.16,
-     "url": "https://pt.aliexpress.com/item/1005013605314572.html"
+     "url": "https://pt.aliexpress.com/item/1005013605314572.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Micro mini válvula solenóide, normalmente fechada, controle elétrico, água, exaustão, bidirecional, DC 3.7V, 6V, 12V",
      "preco": 22.3,
-     "url": "https://pt.aliexpress.com/item/1005007337028241.html"
+     "url": "https://pt.aliexpress.com/item/1005007337028241.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Válvula solenóide pressurizada normalmente fechada, dc 12 24 ac 220v, válvula de entrada 12mm para dispensador de água, purificador de água de plástico",
      "preco": 22.57,
-     "url": "https://pt.aliexpress.com/item/1005007266897970.html"
+     "url": "https://pt.aliexpress.com/item/1005007266897970.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Válvula solenóide entrada Válvula solenóide de entrada de rosca de 3/4 \\",
      "preco": 22.69,
-     "url": "https://pt.aliexpress.com/item/1005007580963166.html"
+     "url": "https://pt.aliexpress.com/item/1005007580963166.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-zmpt101b": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -926,40 +1062,46 @@
      "loja": "AliExpress",
      "titulo": "Precisão Fase Transformador De Tensão, Sensor De Tensão De Saída, Sensor De Corrente, ZMCT102, ZMCT103, ZMPT101B, ZMPT107, ZMCT118F, A",
      "preco": 5.14,
-     "url": "https://pt.aliexpress.com/item/1005013663724452.html"
+     "url": "https://pt.aliexpress.com/item/1005013663724452.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo Transformador de Tensão Monofásico, Corrente de Saída AC, Sensor de Tensão para Arduino, Mega ZMPT101B, 2mA, ZMCT103C, 5A",
      "preco": 5.23,
-     "url": "https://pt.aliexpress.com/item/1005001593859151.html"
+     "url": "https://pt.aliexpress.com/item/1005001593859151.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo transformador de tensão monofásico, AC Active Output Voltage Sensor Module, ZMPT101B",
      "preco": 5.69,
-     "url": "https://pt.aliexpress.com/item/1005006254696019.html"
+     "url": "https://pt.aliexpress.com/item/1005006254696019.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo de Placa de Transformador de Sensor de Corrente AC de Alta Precisão ZMPT101B ZMPT101 Tensão Monofásica 2mA para Arduino",
      "preco": 5.79,
-     "url": "https://pt.aliexpress.com/item/4001045353443.html"
+     "url": "https://pt.aliexpress.com/item/4001045353443.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "1 unidade Módulo Transformador de Tensão Monofásico Ativo Sensor de Tensão de Saída CA para Arduino Mega ZMPT101B 2mA",
      "preco": 5.99,
-     "url": "https://pt.aliexpress.com/item/1005013775352662.html"
+     "url": "https://pt.aliexpress.com/item/1005013775352662.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-sct013": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -967,40 +1109,46 @@
      "loja": "AliExpress",
      "titulo": "Módulo sensor de corrente hall 5a 20a 30a módulo acs712 para arduino acs712tecl- 5a/20a/30a",
      "preco": 7.79,
-     "url": "https://pt.aliexpress.com/item/32649777364.html"
+     "url": "https://pt.aliexpress.com/item/32649777364.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo transformador de tensão monofásico ativo, saída ac, sensor de tensão de corrente para arduino mega zmpt101b 2ma zmct103c 5a",
      "preco": 10.03,
-     "url": "https://pt.aliexpress.com/item/1005007016879249.html"
+     "url": "https://pt.aliexpress.com/item/1005007016879249.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Analógico Electricidade Medidor para Arduino, AC Sensor Atual, Transformador Atual, TA12-100, 5A",
      "preco": 15.15,
-     "url": "https://pt.aliexpress.com/item/1005005622377793.html"
+     "url": "https://pt.aliexpress.com/item/1005005622377793.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo ativo do transformador da tensão da fase monofásica de zmpt101 2ma amplificador mútuo da indutância do sensor da tensão da saída ca para arduino",
      "preco": 16.89,
-     "url": "https://pt.aliexpress.com/item/1005005204640736.html"
+     "url": "https://pt.aliexpress.com/item/1005005204640736.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Sct013 sensor de corrente ca, transformador de corrente, alta qualidade, 5a, 10a, 15a, 20a, 30a, 50a, 60a",
      "preco": 19.51,
-     "url": "https://pt.aliexpress.com/item/32232184819.html"
+     "url": "https://pt.aliexpress.com/item/32232184819.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-aht20-bmp280": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1008,40 +1156,46 @@
      "loja": "AliExpress",
      "titulo": "Módulo de sensor digital integrado AHT20+BMP280, sensor de alta precisão para medição de temperatura, humidade e pressão barométrica, para Arduino.",
      "preco": 4.17,
-     "url": "https://pt.aliexpress.com/item/1005013354465469.html"
+     "url": "https://pt.aliexpress.com/item/1005013354465469.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "TZT 1/3PCS Módulo de detecção de temperatura, umidade e pressão de ar de alta precisão AHT20 + BMP280",
      "preco": 4.37,
-     "url": "https://pt.aliexpress.com/item/1005010041710367.html"
+     "url": "https://pt.aliexpress.com/item/1005010041710367.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Sensor de monitorização meteorológica para montagem própria, módulo 3 em 1 com AHT20+BMP280 para medição de temperatura, humidade e pressão atmosférica.",
      "preco": 5.04,
-     "url": "https://pt.aliexpress.com/item/1005012903049352.html"
+     "url": "https://pt.aliexpress.com/item/1005012903049352.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo de pressão de ar e umidade de temperatura AHT20 + BMP280 Sensor digital de alta precisão de temperatura, umidade e pressão de ar",
      "preco": 5.11,
-     "url": "https://pt.aliexpress.com/item/1005008486998173.html"
+     "url": "https://pt.aliexpress.com/item/1005008486998173.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo de pressão de ar e umidade de temperatura AHT20 + BMP280 Sensor digital de alta precisão de temperatura, umidade e pressão de ar",
      "preco": 5.49,
-     "url": "https://pt.aliexpress.com/item/1005005962473258.html"
+     "url": "https://pt.aliexpress.com/item/1005005962473258.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-esp32s3-n16r8": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1049,40 +1203,46 @@
      "loja": "AliExpress",
      "titulo": "Esp32 s3 placa de desenvolvimento 44pin kit adaptador expansão esp32s3 2.4g wifi bt módulo mcu ESP32-S3-WROOM1 n16r8 tipo-c ESP32-S3",
      "preco": 18.65,
-     "url": "https://pt.aliexpress.com/item/1005010211964709.html"
+     "url": "https://pt.aliexpress.com/item/1005010211964709.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "ESP32-S3-WROOM-1 N16R8 módulo MCU WiFi e Bluetooth dual-core Módulo sem fio da Internet das Coisas",
      "preco": 19.07,
-     "url": "https://pt.aliexpress.com/item/1005009314619102.html"
+     "url": "https://pt.aliexpress.com/item/1005009314619102.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Placas de desenvolvimento esp32 s3 com kit adaptador de expansão 2.4g wifi módulo bt ESP32-S3-WROOM-1 n8r2 n16r8 44pin tipo-c ESP32-S3",
      "preco": 19.99,
-     "url": "https://pt.aliexpress.com/item/1005008088485410.html"
+     "url": "https://pt.aliexpress.com/item/1005008088485410.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "ESP32-S3-WROOM-1 N16 N16R2 N16R8 ESP32-S3 WiFi Bluetooth compatível BLE 5.0 16MB Flash 2MB 8MB PS-RAM Módulo sem fio dual-core",
      "preco": 20.32,
-     "url": "https://pt.aliexpress.com/item/1005008754233124.html"
+     "url": "https://pt.aliexpress.com/item/1005008754233124.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Placa de desenvolvimento esp32 s3 com kit adaptador de expansão 2.4g wifi bt módulo mcu ESP32-S3WROOM1 n16r8 44pin tipo-c ESP32-S3",
      "preco": 20.95,
-     "url": "https://pt.aliexpress.com/item/1005010572641891.html"
+     "url": "https://pt.aliexpress.com/item/1005010572641891.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-74hc595": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1090,40 +1250,46 @@
      "loja": "AliExpress",
      "titulo": "10PCS SN74HC132N 74HC138 74HC139 74HC145 74HC148 74HC153 74HC161 74HC163 74HC165 74HC192 74HC194 74HC393 74HC373 SN74HC595N DIP",
      "preco": 3.12,
-     "url": "https://pt.aliexpress.com/item/1005004271687973.html"
+     "url": "https://pt.aliexpress.com/item/1005004271687973.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "10 peças 74hc595 dip 74hc595n dip16 sn74hc595n dip-16 novo e original chipset ic",
      "preco": 3.24,
-     "url": "https://pt.aliexpress.com/item/1005002852895130.html"
+     "url": "https://pt.aliexpress.com/item/1005002852895130.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "10 peças novo e original 74hc595 74hc595n sn74hc595 dip-16 sn74hc595n",
      "preco": 5.24,
-     "url": "https://pt.aliexpress.com/item/1005009722899026.html"
+     "url": "https://pt.aliexpress.com/item/1005009722899026.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "10PCS SMD IC Chip 74HC165D 74HC165 SN74HC165DR SN74HC165 SOP-16 74HC595 74HC595D 74HC138D 74HC139D 74HC164D 74HC257D 74HC390D",
      "preco": 5.89,
-     "url": "https://pt.aliexpress.com/item/1005009730803162.html"
+     "url": "https://pt.aliexpress.com/item/1005009730803162.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "10pcs 74HC595D 74HC595 SOP16 chip de registro serial de 8 bits",
      "preco": 5.99,
-     "url": "https://pt.aliexpress.com/item/1005012953983924.html"
+     "url": "https://pt.aliexpress.com/item/1005012953983924.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-ina226": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1131,40 +1297,46 @@
      "loja": "AliExpress",
      "titulo": "5/10pcs INA226 INA231 Módulo Sensor de Monitoramento de Corrente/Potência Bidirecional com Interface IIC I2C CJMCU-226",
      "preco": 6.99,
-     "url": "https://pt.aliexpress.com/item/1005012644306540.html"
+     "url": "https://pt.aliexpress.com/item/1005012644306540.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo sensor de monitorização de corrente e potência bidirecional com interface IIC I2C, modelo INA226.",
      "preco": 7.07,
-     "url": "https://pt.aliexpress.com/item/1005013597881046.html"
+     "url": "https://pt.aliexpress.com/item/1005013597881046.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo Sensor de Monitoramento de Corrente e Tensão INA226 CJMCU-226 com Interface IIC I2C, Placa de Breakout Bidirecional Zero-Drift para Arduino",
      "preco": 7.52,
-     "url": "https://pt.aliexpress.com/item/1005012864031579.html"
+     "url": "https://pt.aliexpress.com/item/1005012864031579.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Ina226 ina231 iic i2c interface bidirecional módulo sensor de monitoramento de corrente/potência para arduino",
      "preco": 9.89,
-     "url": "https://pt.aliexpress.com/item/4000570136463.html"
+     "url": "https://pt.aliexpress.com/item/4000570136463.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Ina226 ina231 CJMCU-226 iic i2c interface bidirecional módulo sensor de monitoramento de corrente/potência para arduino",
      "preco": 11.17,
-     "url": "https://pt.aliexpress.com/item/1005007287668207.html"
+     "url": "https://pt.aliexpress.com/item/1005007287668207.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-fugu2-indutor-100uh": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1172,33 +1344,38 @@
      "loja": "AliExpress",
      "titulo": "5 peças 12*12*7mm indutância de potência cd127r indutor blindado smd indutor de potência 4.7uh 6.8uh 10uh 15uh 22uh 33uh 47uh 68uh 100uh",
      "preco": 6.99,
-     "url": "https://pt.aliexpress.com/item/1005001699203887.html"
+     "url": "https://pt.aliexpress.com/item/1005001699203887.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "10pcs 6x6 SMD Poder Indutor 5D28 1uH 2.2uH 3.3uH 4.7uH 6.8uH 10uH 15uH 22uH 33uH 47uH 68uH 100uH 220uH 470uH Alta Corrente",
      "preco": 12.15,
-     "url": "https://pt.aliexpress.com/item/1005003400830870.html"
+     "url": "https://pt.aliexpress.com/item/1005003400830870.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "2.2uH 3.3uH 4.7uH 10uH 22uH 47uH 68uH 100uH 220uH 1mH 4.7mH 10mH 100mH Kit sortido de indutor de potência de anel colorido de estrangulamento de núcleo toróide",
      "preco": 23.15,
-     "url": "https://pt.aliexpress.com/item/1005009956423245.html"
+     "url": "https://pt.aliexpress.com/item/1005009956423245.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "10 peças fio indutor de núcleo toróide enrolado em vento mah--10uh 22uh 33uh 47uh 68uh 100uh 220uh 330uh 470uh",
      "preco": 28.85,
-     "url": "https://pt.aliexpress.com/item/1005002679520277.html"
+     "url": "https://pt.aliexpress.com/item/1005002679520277.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-fugu2-shunt-10mohm": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1206,26 +1383,30 @@
      "loja": "AliExpress",
      "titulo": "Shunt Resistor 100% NOVO LRMAP2512-R01FT4 2512 SMD Resistor de Detecção de Corrente em Liga 10mΩ ±1% 3W ±50ppm Resistor Shunt de Baixa FEM Termoelétrica",
      "preco": 19.3,
-     "url": "https://pt.aliexpress.com/item/1005013426291424.html"
+     "url": "https://pt.aliexpress.com/item/1005013426291424.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Kit de resistor smd 720 para unidades., 36 valor, 20 peças = 1206 peças, 1/4w, 0.25w, 5%, 1 ohm ~ 10 mohms, componente diy. 1r, 3.3r, 5.1r, 1k, 10k, 100k, 1m, 10 m.",
      "preco": 20.07,
-     "url": "https://pt.aliexpress.com/item/4000061650918.html"
+     "url": "https://pt.aliexpress.com/item/4000061650918.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Resistor 1W EE Resistor axial de filme metálico de precisão 0.25W 0.5W 1W 2W, 1Ohm 2Ohm 5Ohm 10Ohm 20Ohm 30Ohm 50Ohm 100Ohm 200Ohm 300Ohm 500Ohm 1kOhm 2kOhm 5kOhm 10kOhm 20kOhm 50kOhm 100kOhm 500kOhm 1MOhm 10MOhm, 0.1% Baixo TCR",
      "preco": 21.16,
-     "url": "https://pt.aliexpress.com/item/1005013471365085.html"
+     "url": "https://pt.aliexpress.com/item/1005013471365085.html",
+     "desatualizado": true
     }
    ]
   },
   "estufa-painel-solar-80w": {
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum produto encontrado no JSON embutido da página",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1233,35 +1414,40 @@
      "loja": "AliExpress",
      "titulo": "Painel solar ETFE de 2W e 5V, 120x120mm, com célula de silício monocristalino, para carregador de bateria de 3,7V, ideal para projetos DIY, para uso em acampamentos e como módulo de energia portátil.",
      "preco": 61.49,
-     "url": "https://pt.aliexpress.com/item/1005013620566491.html"
+     "url": "https://pt.aliexpress.com/item/1005013620566491.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Painel solar monocristalino de 30w, dobrável, com alça, saída usb dupla, carregamento rápido para acampamento ao ar livre, caminhadas, fonte de alimentação",
      "preco": 62.69,
-     "url": "https://pt.aliexpress.com/item/1005012697061098.html"
+     "url": "https://pt.aliexpress.com/item/1005012697061098.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Sistema Solar Portátil de 7W com Painel Solar de Silício Monocristalino, Módulo DIY para Camping e Caminhadas ao Ar Livre com Suporte de Parede Ajustável",
      "preco": 64.39,
-     "url": "https://pt.aliexpress.com/item/1005013046215574.html"
+     "url": "https://pt.aliexpress.com/item/1005013046215574.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Módulo de painel solar monocristalino flexível para caravanas, embarcações e barcos, carregamento de bateria 18V/12V, sistema de energia off-grid com backup",
      "preco": 65.49,
-     "url": "https://pt.aliexpress.com/item/1005013699806491.html"
+     "url": "https://pt.aliexpress.com/item/1005013699806491.html",
+     "desatualizado": true
     },
     {
      "fonte": "aliexpress",
      "loja": "AliExpress",
      "titulo": "Painel Solar Flexível 5W 6W 30W com Célula Monocristalina para Carregamento de Baterias de RV e Barco 18V 12V, Equipamento e Ferramentas de Energia Portáteis",
      "preco": 65.99,
-     "url": "https://pt.aliexpress.com/item/1005013710080668.html"
+     "url": "https://pt.aliexpress.com/item/1005013710080668.html",
+     "desatualizado": true
     }
    ]
   }
