@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-11T21:28:22.594Z",
+ "geradoEm": "2026-12-11T23:40:10.744Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-11T21:28:22.594Z"
+   "em": "2026-12-11T23:40:10.744Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-11T21:28:22.594Z"
+   "em": "2026-12-11T23:40:10.744Z"
   },
   {
    "loja": "Casas Bahia",
@@ -136,6 +136,30 @@
      "verificadoHoje": true
     },
     {
+     "codigo": "VANTAGEMHOJE",
+     "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
+     "titulo": "Aplique cupom Casas Bahia e obtenha 8% de desconto",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "MELIHOJE",
+     "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
+     "titulo": "A chance de economizar 8% em compras nas Casas Bahia",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "OFERTAHOJE",
+     "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$200.",
+     "titulo": "Sua chance de conseguir 10% OFF",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "MELHORESPRECOS",
+     "descricao": "R$300 OFF em compras acima de R$2.699 em produtos selecionados de tecnologia e eletrônicos.",
+     "titulo": "Faça compras com cupom de desconto Casas Bahia e economize R$300",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "OFFHOJE",
      "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de tecnologia e eletrodomésticos, limitado a R$150.",
      "titulo": "Cupom Casas Bahia oferece 10% OFF",
@@ -146,34 +170,10 @@
      "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
      "titulo": "Garanta 8% OFF com cupom Casas Bahia",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "AQUITEMPROMO",
-     "descricao": "10% OFF em compras a partir de R$199 em produtos selecionados de Tecnologia e Eletrodomésticos, limitado a R$150.",
-     "titulo": "Sua chance de conseguir 10% OFF com cupom Casas Bahia",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TECHMELI",
-     "descricao": "R$250 OFF em compras a partir de R$2.299 em produtos selecionados de tecnologia e eletrodomésticos.",
-     "titulo": "Ganhe R$250 OFF com cupom Casas Bahia",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "UPGRADEHOME",
-     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
-     "titulo": "Aproveite 8% OFF nas Casas Bahia com cupom",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "HOMETECH",
-     "descricao": "Válido em itens de tecnologia e eletrodomésticos, em compras acima de R$199. Desconto máximo de R$150.",
-     "titulo": "Aproveite 10% OFF com cupom Casas Bahia",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-11T21:28:22.594Z"
+   "em": "2026-12-11T23:40:10.744Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-11T21:28:22.594Z"
+   "em": "2026-12-11T23:40:10.744Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-11T21:28:22.594Z"
+   "em": "2026-12-11T23:40:10.744Z"
   }
  ]
 }
