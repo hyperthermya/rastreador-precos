@@ -211,6 +211,11 @@
    "em": "2026-12-11T23:40:10.744Z",
    "preco": 8540.5,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-12T14:53:30.381Z",
+   "preco": 7353,
+   "fonte": "zoom"
   }
  ],
  "fonte-ajustavel-0-600v-2000w": [
@@ -2156,6 +2161,11 @@
    "em": "2026-12-11T23:40:10.744Z",
    "preco": 22,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-12T14:53:30.381Z",
+   "preco": 49.9,
+   "fonte": "zoom"
   }
  ],
  "estufa-zmpt101b": [
@@ -2579,6 +2589,11 @@
    "em": "2026-12-11T23:40:10.744Z",
    "preco": 22,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-12T14:53:30.381Z",
+   "preco": 30.63,
+   "fonte": "zoom"
   }
  ],
  "estufa-74hc595": [
@@ -2761,6 +2776,11 @@
    "em": "2026-12-11T23:40:10.744Z",
    "preco": 2,
    "fonte": "promobit"
+  },
+  {
+   "em": "2026-12-12T14:53:30.381Z",
+   "preco": 18.9,
+   "fonte": "zoom"
   }
  ],
  "estufa-fugu2-indutor-100uh": [
