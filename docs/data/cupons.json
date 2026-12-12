@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-11T23:40:10.744Z",
+ "geradoEm": "2026-12-12T11:25:33.472Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -8,56 +8,56 @@
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
     {
-     "codigo": "MELHORESPRECOS",
-     "descricao": "R$300 OFF em compras acima de R$2.699 em produtos selecionados de tecnologia e eletrônicos.",
-     "titulo": "Faça compras com cupom de desconto Mercado Livre e economize R$300",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "CHEGUEIML30",
-     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Desconto imperdível de 30% utilizando cupom Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "MAISOFERTAS35",
-     "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Cupom Mercado Livre oferece 35% OFF em suas compras",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "MELIGARANTE35",
-     "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Confira desconto imperdível de 35% com voucher Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "SELECAODEOFERTAS",
-     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Suas compras com 30% OFF aplicando cupom Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "10OFFPERFUMES",
-     "descricao": "10% OFF em compras a partir de R$110 em perfumes selecionados, limitado a R$50.",
+     "codigo": "FERRAMENTAS",
+     "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de construção e ferramentas, limitado a R$25.",
      "titulo": "Compre com código promocional Mercado Livre e economize 10%",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
-     "codigo": "EUCERINVIP10",
-     "descricao": "10% OFF em compras a partir de R$9 em produtos selecionados da Eucerin, limitado a R$100.",
-     "titulo": "Garanta economia de 10% em suas compras no Mercado Livre",
-     "verificadoHoje": true
+     "codigo": "MODANOMELI",
+     "descricao": "10% OFF em compras acima de R$149 em produtos selecionados de moda, limitado a R$30.",
+     "titulo": "Faça compras com cupom de desconto Mercado Livre e economize 10%",
+     "verificadoHoje": false
     },
     {
-     "codigo": "PERFUMES10OFF",
-     "descricao": "10% OFF em compras a partir de R$120 em perfumes selecionados, limitado a R$50.",
-     "titulo": "Em ritmo de desconto: Economize 10% em seu pedido com cupom Mercado Livre",
-     "verificadoHoje": true
+     "codigo": "LARDECORADO",
+     "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de casa e decoração, limitado a R$20.",
+     "titulo": "Economize 8% em seus pedidos aplicando cupom Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "SEMPREOFF",
+     "descricao": "15% OFF em compras acima de R$149 em todo o site, limitado a R$150.",
+     "titulo": "15% a menos usando cupom promocional Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "PISTAEMDIA",
+     "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de autopeças, limitado a R$20.",
+     "titulo": "Em ritmo de desconto: Economize 8% em seu pedido com cupom Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "20AVENE",
+     "descricao": "20% OFF em produtos selecionados da Avène, limitado a R$145.",
+     "titulo": "Cupom de desconto Mercado Livre oferece 20% em suas compras",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "BELEZA15",
+     "descricao": "15% OFF em produtos selecionados de beleza, limitado a R$145.",
+     "titulo": "Use cupom Mercado Livre e tenha desconto de 15%",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "DARROW20",
+     "descricao": "20% OFF em produtos selecionados da Darrow, limitado a R$145.",
+     "titulo": "Aproveite para economizar 20% com cupom Mercado Livre",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-11T23:40:10.744Z"
+   "em": "2026-12-12T11:25:33.472Z"
   },
   {
    "loja": "Amazon",
@@ -69,7 +69,7 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ELETRONATAL",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-11T23:40:10.744Z"
+   "em": "2026-12-12T11:25:33.472Z"
   },
   {
    "loja": "Casas Bahia",
@@ -123,18 +123,6 @@
    "alerta": false,
    "url": "https://www.cuponomia.com.br/desconto/casas-bahia",
    "cupons": [
-    {
-     "codigo": "APROVEITAHJ",
-     "descricao": "10% OFF em compras acima de R$199, limitado a R$100.",
-     "titulo": "Os melhores itens do site com 10% OFF aplicando cupom Casas Bahia",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "TECHMELIHJ",
-     "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$200.",
-     "titulo": "A chance de economizar 10% em compras nas Casas Bahia com cupom",
-     "verificadoHoje": true
-    },
     {
      "codigo": "VANTAGEMHOJE",
      "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
@@ -160,6 +148,18 @@
      "verificadoHoje": false
     },
     {
+     "codigo": "APROVEITAHJ",
+     "descricao": "10% OFF em compras acima de R$199, limitado a R$100.",
+     "titulo": "Os melhores itens do site com 10% OFF aplicando cupom Casas Bahia",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "TECHMELIHJ",
+     "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$200.",
+     "titulo": "A chance de economizar 10% em compras nas Casas Bahia com cupom",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "OFFHOJE",
      "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de tecnologia e eletrodomésticos, limitado a R$150.",
      "titulo": "Cupom Casas Bahia oferece 10% OFF",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-11T23:40:10.744Z"
+   "em": "2026-12-12T11:25:33.472Z"
   },
   {
    "loja": "Magalu",
@@ -185,43 +185,43 @@
      "codigo": "MAGALU200",
      "descricao": "Válido apenas nas compras acima de R$2.000.",
      "titulo": "Cupom Magalu oferece R$200 OFF em suas compras",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "TOMA350",
      "descricao": "R$350 OFF para itens selecionados vendidos pelo Magalu.",
      "titulo": "Aproveite R$350 OFF com cupom Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "TOMA250",
      "descricao": "R$250 OFF para itens selecionados vendidos pelo Magalu.",
      "titulo": "Cupom Magalu concede desconto de R$250",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "TOMA200",
      "descricao": "R$200 OFF para itens selecionados vendidos pelo Magalu.",
      "titulo": "Faça compras com cupom Magalu e ganhe R$200 OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "TOMA150",
      "descricao": "R$150 OFF para itens selecionados vendidos pelo Magalu.",
      "titulo": "R$150 a menos usando cupom Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "TOMA100",
      "descricao": "R$100 OFF para itens selecionados vendidos pelo Magalu.",
      "titulo": "Garanta economia de R$100 em suas compras com cupom Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAGALU300",
      "descricao": "Válido apenas nas compras acima de R$3.500.",
      "titulo": "Use voucher Magalu e ganhe R$300 OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU200",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-11T23:40:10.744Z"
+   "em": "2026-12-12T11:25:33.472Z"
   },
   {
    "loja": "KaBuM",
@@ -243,53 +243,53 @@
      "codigo": "12DO12",
      "descricao": "Válido para periféricos e acessórios selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "12.12 KaBuM!: Economize 12% em suas compras aplicando o cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "12DO12AMD",
+     "descricao": "Válido para processadores AMD selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Garanta 12% OFF em processadores AMD",
+     "verificadoHoje": false
     },
     {
      "codigo": "JBL25",
      "descricao": "Válido para os produtos JBL da seleção. Aplique o cupom no carrinho de compras.",
      "titulo": "Fones e caixas de som JBL com 25% de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ACER12DO12",
      "descricao": "Válido para o Notebook Acer Aspire Go 15 com Intel Core 5 e 16GB de RAM. Aplique o cupom no carrinho de compras.",
      "titulo": "Aproveite 12% de desconto no notebook Acer Aspire Go 15",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "10ZINHO",
      "descricao": "Válido para monitores gamer selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Monitores gamer com 10% de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "MAGALUKBM",
+     "descricao": "Válido para notebooks e monitores selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Ganhe 7% OFF em notebooks e monitores selecionados",
+     "verificadoHoje": false
     },
     {
      "codigo": "CASATECH20",
      "descricao": "Válido para robôs aspiradores KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! garante 20% OFF em robôs aspiradores",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
-     "codigo": "GAMEACER10",
-     "descricao": "Válido para o Notebook Gamer Acer Nitro V15 com RTX 4050. Aplique o cupom no carrinho de compras.",
-     "titulo": "Notebook Gamer Acer Nitro V15 com 10% OFF aplicando cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "PLAYER2",
-     "descricao": "Válido para controles e acessórios gamer selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Controles e acessórios gamer com 40% de desconto aplicando cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "5OFFMAGALU",
-     "descricao": "Válido para notebooks e impressoras selecionados.",
-     "titulo": "Aproveite 5% OFF com cupom KaBuM!",
-     "verificadoHoje": true
+     "codigo": "MENOS10",
+     "descricao": "Válido para monitores selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Aproveite 10% OFF em monitores com cupom KaBuM!",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-11T23:40:10.744Z"
+   "em": "2026-12-12T11:25:33.472Z"
   }
  ]
 }
