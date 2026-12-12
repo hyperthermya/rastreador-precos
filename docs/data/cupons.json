@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-12T11:25:33.472Z",
+ "geradoEm": "2026-12-12T14:53:30.381Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -7,6 +7,24 @@
    "alerta": true,
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
+    {
+     "codigo": "MODA1212",
+     "descricao": "Ganhe 15% OFF em compras a partir de R$59, com desconto máximo de R$15. Válido apenas em itens selecionados de moda.",
+     "titulo": "Cupom Mercado Livre concede 15% de desconto",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "OFFAQUIHOJE",
+     "descricao": "10% OFF em compras acima de R$199 em todo o site, limitado a R$200.",
+     "titulo": "Aproveite 10% OFF com o cupom Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "OFERTAHOJE",
+     "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$200.",
+     "titulo": "Sua chance de conseguir 10% OFF",
+     "verificadoHoje": false
+    },
     {
      "codigo": "FERRAMENTAS",
      "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de construção e ferramentas, limitado a R$25.",
@@ -36,28 +54,10 @@
      "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de autopeças, limitado a R$20.",
      "titulo": "Em ritmo de desconto: Economize 8% em seu pedido com cupom Mercado Livre",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "20AVENE",
-     "descricao": "20% OFF em produtos selecionados da Avène, limitado a R$145.",
-     "titulo": "Cupom de desconto Mercado Livre oferece 20% em suas compras",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "BELEZA15",
-     "descricao": "15% OFF em produtos selecionados de beleza, limitado a R$145.",
-     "titulo": "Use cupom Mercado Livre e tenha desconto de 15%",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "DARROW20",
-     "descricao": "20% OFF em produtos selecionados da Darrow, limitado a R$145.",
-     "titulo": "Aproveite para economizar 20% com cupom Mercado Livre",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-12T11:25:33.472Z"
+   "em": "2026-12-12T14:53:30.381Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-12T11:25:33.472Z"
+   "em": "2026-12-12T14:53:30.381Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-12T11:25:33.472Z"
+   "em": "2026-12-12T14:53:30.381Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-12T11:25:33.472Z"
+   "em": "2026-12-12T14:53:30.381Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-12T11:25:33.472Z"
+   "em": "2026-12-12T14:53:30.381Z"
   }
  ]
 }
