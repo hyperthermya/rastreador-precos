@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-13T03:08:38.180Z",
+ "geradoEm": "2026-12-13T05:59:04.190Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -7,12 +7,6 @@
    "alerta": true,
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
-    {
-     "codigo": "MODA1212",
-     "descricao": "Ganhe 15% OFF em compras a partir de R$59, com desconto máximo de R$15. Válido apenas em itens selecionados de moda.",
-     "titulo": "Cupom Mercado Livre concede 15% de desconto",
-     "verificadoHoje": true
-    },
     {
      "codigo": "MELHORESOFERTAS",
      "descricao": "12% OFF em compras acima de R$129 em todo o site, limitado a R$80.",
@@ -23,6 +17,12 @@
      "codigo": "GARANTENOML",
      "descricao": "20% OFF em compras acima de R$129 em todo o site, limitado a R$60.",
      "titulo": "Aproveite desconto imperdível de 20%",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "MODA1212",
+     "descricao": "Ganhe 15% OFF em compras a partir de R$59, com desconto máximo de R$15. Válido apenas em itens selecionados de moda.",
+     "titulo": "Cupom Mercado Livre concede 15% de desconto",
      "verificadoHoje": false
     },
     {
@@ -38,26 +38,26 @@
      "verificadoHoje": false
     },
     {
-     "codigo": "MELIHOJE",
-     "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
-     "titulo": "A chance de economizar 8% em compras no Mercado Livre",
+     "codigo": "CONSTRUPROMO",
+     "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de construção, limitado a R$20.",
+     "titulo": "Hora do desconto: Aproveite suas compras com 10% OFF",
      "verificadoHoje": false
     },
     {
-     "codigo": "TECHPRACASA",
-     "descricao": "R$300 OFF em compras acima de R$2.799 em produtos selecionados de tecnologia e eletrônicos.",
-     "titulo": "Garanta economia de R$300 em suas compras",
+     "codigo": "PROMOPRACASAHJ",
+     "descricao": "8% OFF em compras acima de R$159 em produtos selecionados de casa e decoração, limitado a R$20.",
+     "titulo": "Os melhores itens do site com 8% OFF aplicando cupom Mercado Livre",
      "verificadoHoje": false
     },
     {
-     "codigo": "FERRAMENTAS",
-     "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de construção e ferramentas, limitado a R$25.",
-     "titulo": "Compre com código promocional Mercado Livre e economize 10%",
+     "codigo": "OFERTINHASML",
+     "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de autopeças, limitado a R$20.",
+     "titulo": "Show de descontos: Aproveite cupom Mercado Livre para ganhar 8% OFF",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-13T03:08:38.180Z"
+   "em": "2026-12-13T05:59:04.190Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-13T03:08:38.180Z"
+   "em": "2026-12-13T05:59:04.190Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-13T03:08:38.180Z"
+   "em": "2026-12-13T05:59:04.190Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-13T03:08:38.180Z"
+   "em": "2026-12-13T05:59:04.190Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-13T03:08:38.180Z"
+   "em": "2026-12-13T05:59:04.190Z"
   }
  ]
 }
