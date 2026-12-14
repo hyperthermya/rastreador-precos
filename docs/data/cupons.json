@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-13T21:50:05.670Z",
+ "geradoEm": "2026-12-14T07:13:12.927Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-13T21:50:05.670Z"
+   "em": "2026-12-14T07:13:12.927Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-13T21:50:05.670Z"
+   "em": "2026-12-14T07:13:12.927Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-13T21:50:05.670Z"
+   "em": "2026-12-14T07:13:12.927Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-13T21:50:05.670Z"
+   "em": "2026-12-14T07:13:12.927Z"
   },
   {
    "loja": "KaBuM",
@@ -243,12 +243,6 @@
      "codigo": "12DO12",
      "descricao": "Válido para periféricos e acessórios selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "12.12 KaBuM!: Economize 12% em suas compras aplicando o cupom",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "12DO12AMD",
-     "descricao": "Válido para processadores AMD selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Garanta 12% OFF em processadores AMD",
      "verificadoHoje": false
     },
     {
@@ -270,12 +264,6 @@
      "verificadoHoje": false
     },
     {
-     "codigo": "MAGALUKBM",
-     "descricao": "Válido para notebooks e monitores selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Ganhe 7% OFF em notebooks e monitores selecionados",
-     "verificadoHoje": false
-    },
-    {
      "codigo": "CASATECH20",
      "descricao": "Válido para robôs aspiradores KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! garante 20% OFF em robôs aspiradores",
@@ -286,10 +274,22 @@
      "descricao": "Válido para monitores selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Aproveite 10% OFF em monitores com cupom KaBuM!",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "GAMEACER10",
+     "descricao": "Válido para o Notebook Gamer Acer Nitro V15 com RTX 4050. Aplique o cupom no carrinho de compras.",
+     "titulo": "Notebook Gamer Acer Nitro V15 com 10% OFF aplicando cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "PLAYER2",
+     "descricao": "Válido para controles e acessórios gamer selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Controles e acessórios gamer com 40% de desconto aplicando cupom KaBuM!",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-13T21:50:05.670Z"
+   "em": "2026-12-14T07:13:12.927Z"
   }
  ]
 }
