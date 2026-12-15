@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-15T03:44:30.031Z",
+ "geradoEm": "2026-12-15T12:03:46.272Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -8,15 +8,9 @@
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
     {
-     "codigo": "CORREAQUI",
-     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tech, limitado a R$100.",
-     "titulo": "8% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "VALEHOJEMELI",
-     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tech e home eletronics, limitado a R$100.",
-     "titulo": "Cupom Mercado Livre concede 8% OFF",
+     "codigo": "PARABABYS",
+     "descricao": "12% OFF em compras acima de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
+     "titulo": "Use cupom Mercado Livre em suas compras e ganhe 12% OFF",
      "verificadoHoje": true
     },
     {
@@ -26,21 +20,9 @@
      "verificadoHoje": true
     },
     {
-     "codigo": "PARABABYS",
-     "descricao": "12% OFF em compras acima de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
-     "titulo": "Use cupom Mercado Livre em suas compras e ganhe 12% OFF",
-     "verificadoHoje": true
-    },
-    {
      "codigo": "20AVENE",
      "descricao": "20% OFF em produtos selecionados da Avène, limitado a R$145.",
      "titulo": "Cupom de desconto Mercado Livre oferece 20% em suas compras",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "BELEZA15",
-     "descricao": "15% OFF em produtos selecionados de beleza, limitado a R$145.",
-     "titulo": "Use cupom Mercado Livre e tenha desconto de 15%",
      "verificadoHoje": true
     },
     {
@@ -54,10 +36,28 @@
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Desconto imperdível de 30% utilizando cupom Mercado Livre",
      "verificadoHoje": true
+    },
+    {
+     "codigo": "MAISOFERTAS35",
+     "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Cupom Mercado Livre oferece 35% OFF em suas compras",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "MELIGARANTE35",
+     "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Confira desconto imperdível de 35% com voucher Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "SELECAODEOFERTAS",
+     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Suas compras com 30% OFF aplicando cupom Mercado Livre",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-15T03:44:30.031Z"
+   "em": "2026-12-15T12:03:46.272Z"
   },
   {
    "loja": "Amazon",
@@ -69,7 +69,7 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "ELETRONATAL",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-15T03:44:30.031Z"
+   "em": "2026-12-15T12:03:46.272Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-15T03:44:30.031Z"
+   "em": "2026-12-15T12:03:46.272Z"
   },
   {
    "loja": "Magalu",
@@ -191,19 +191,19 @@
      "codigo": "MAGALU300",
      "descricao": "Válido apenas nas compras acima de R$3.500.",
      "titulo": "Use cupom Magalu e ganhe R$300 OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU200",
      "descricao": "Válido apenas nas compras acima de R$2.300.",
      "titulo": "Economize R$200 com voucher Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAGALU100",
      "descricao": "Válido apenas nas compras acima de R$1.000.",
      "titulo": "Código Magalu concede R$100 OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "TOMA350",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-15T03:44:30.031Z"
+   "em": "2026-12-15T12:03:46.272Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-15T03:44:30.031Z"
+   "em": "2026-12-15T12:03:46.272Z"
   }
  ]
 }
