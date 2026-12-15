@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-15T12:03:46.272Z",
+ "geradoEm": "2026-12-15T23:53:01.178Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -7,6 +7,18 @@
    "alerta": true,
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
+    {
+     "codigo": "VEMAGORA",
+     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos para casa, limitado a R$100.",
+     "titulo": "8% OFF aplicando cupom Mercado Livre",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "VALEPROMOS",
+     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
+     "titulo": "Mercado Livre oferece 8% OFF com cupom",
+     "verificadoHoje": true
+    },
     {
      "codigo": "PARABABYS",
      "descricao": "12% OFF em compras acima de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
@@ -42,22 +54,10 @@
      "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Cupom Mercado Livre oferece 35% OFF em suas compras",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "MELIGARANTE35",
-     "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Confira desconto imperdível de 35% com voucher Mercado Livre",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "SELECAODEOFERTAS",
-     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Suas compras com 30% OFF aplicando cupom Mercado Livre",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-15T12:03:46.272Z"
+   "em": "2026-12-15T23:53:01.178Z"
   },
   {
    "loja": "Amazon",
@@ -69,6 +69,24 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "BRINK20",
+     "descricao": "20% de desconto em Brinquedos. Consulte as condições da promoção no site.",
+     "titulo": "Cupom Amazon garante 20% de desconto",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "COLLECT20",
+     "descricao": "20% de desconto em Colecionáveis. Consulte as condições da promoção no site.",
+     "titulo": "Sua chance de conseguir 20% OFF com cupom Amazon",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "COZINHANATAL",
+     "descricao": "10% de desconto em itens presenteáveis de cozinha.",
+     "titulo": "Garanta 10% de desconto com cupom Amazon",
      "verificadoHoje": true
     },
     {
@@ -94,28 +112,10 @@
      "descricao": "20% de desconto em Itens Musicais.",
      "titulo": "20% de desconto com cupom Amazon",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "NADAR20",
-     "descricao": "20% de desconto em Natação.",
-     "titulo": "Garanta 20% OFF com cupom Amazon",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TECH",
-     "descricao": "10% de desconto em Acessórios Tech.",
-     "titulo": "Amazon concede 10% OFF com código promocional",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TENIS20",
-     "descricao": "20% de desconto em Raquetes de Tênis.",
-     "titulo": "Economize 20% aplicando cupom Amazon",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-15T12:03:46.272Z"
+   "em": "2026-12-15T23:53:01.178Z"
   },
   {
    "loja": "Casas Bahia",
@@ -123,6 +123,18 @@
    "alerta": false,
    "url": "https://www.cuponomia.com.br/desconto/casas-bahia",
    "cupons": [
+    {
+     "codigo": "VEMAGORA",
+     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos para casa, limitado a R$100.",
+     "titulo": "8% OFF aplicando cupom Casas Bahia",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "VALEPROMOS",
+     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
+     "titulo": "Casas Bahia oferece 8% OFF com cupom",
+     "verificadoHoje": true
+    },
     {
      "codigo": "VANTAGEMHOJE",
      "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
@@ -158,22 +170,10 @@
      "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$200.",
      "titulo": "A chance de economizar 10% em compras nas Casas Bahia com cupom",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "OFFHOJE",
-     "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de tecnologia e eletrodomésticos, limitado a R$150.",
-     "titulo": "Cupom Casas Bahia oferece 10% OFF",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "HORADAPROMO",
-     "descricao": "8% OFF em compras acima de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
-     "titulo": "Garanta 8% OFF com cupom Casas Bahia",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-15T12:03:46.272Z"
+   "em": "2026-12-15T23:53:01.178Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-15T12:03:46.272Z"
+   "em": "2026-12-15T23:53:01.178Z"
   },
   {
    "loja": "KaBuM",
@@ -243,53 +243,53 @@
      "codigo": "AMDNATALINO",
      "descricao": "Válido para produtos AMD selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Aplique cupom KaBuM! e obtenha 12% de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "INTELNOEL",
      "descricao": "Válido para processadores Intel selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Garanta 12% de desconto com cupom KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MAGA5OFF",
      "descricao": "Válido para smartphones selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Aproveite para economizar 5% com cupom KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "CASATECH20",
      "descricao": "Válido para robôs aspiradores KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! garante 20% OFF em robôs aspiradores",
-     "verificadoHoje": false
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "ACHADINHO",
+     "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Desconto imperdível de 7% com cupom KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "JBL25OFF",
+     "descricao": "Válido para produtos JBL selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 25%",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "MAGAPLAY",
+     "descricao": "Válido para o headset sem fio PlayStation Pulse Elite. Aplique o cupom no carrinho de compras.",
+     "titulo": "Compre com código promocional KaBuM! e economize 7%",
+     "verificadoHoje": true
     },
     {
      "codigo": "GABINETE15",
      "descricao": "Válido para gabinetes selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! oferece 15% OFF",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "ACHADINHO",
-     "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Desconto imperdível de 7% com cupom KaBuM!",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "JBL25OFF",
-     "descricao": "Válido para produtos JBL selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 25%",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "MAGAPLAY",
-     "descricao": "Válido para o headset sem fio PlayStation Pulse Elite. Aplique o cupom no carrinho de compras.",
-     "titulo": "Compre com código promocional KaBuM! e economize 7%",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-15T12:03:46.272Z"
+   "em": "2026-12-15T23:53:01.178Z"
   }
  ]
 }
