@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-14T14:22:08.142Z",
+ "geradoEm": "2026-12-15T03:44:30.031Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-14T14:22:08.142Z"
+   "em": "2026-12-15T03:44:30.031Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-14T14:22:08.142Z"
+   "em": "2026-12-15T03:44:30.031Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-14T14:22:08.142Z"
+   "em": "2026-12-15T03:44:30.031Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-14T14:22:08.142Z"
+   "em": "2026-12-15T03:44:30.031Z"
   },
   {
    "loja": "KaBuM",
@@ -240,56 +240,56 @@
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
     {
-     "codigo": "12DO12",
-     "descricao": "Válido para periféricos e acessórios selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "12.12 KaBuM!: Economize 12% em suas compras aplicando o cupom",
-     "verificadoHoje": true
+     "codigo": "AMDNATALINO",
+     "descricao": "Válido para produtos AMD selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Aplique cupom KaBuM! e obtenha 12% de desconto",
+     "verificadoHoje": false
     },
     {
-     "codigo": "JBL25",
-     "descricao": "Válido para os produtos JBL da seleção. Aplique o cupom no carrinho de compras.",
-     "titulo": "Fones e caixas de som JBL com 25% de desconto",
-     "verificadoHoje": true
+     "codigo": "INTELNOEL",
+     "descricao": "Válido para processadores Intel selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Garanta 12% de desconto com cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "MAGA5OFF",
+     "descricao": "Válido para smartphones selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Aproveite para economizar 5% com cupom KaBuM!",
+     "verificadoHoje": false
     },
     {
      "codigo": "CASATECH20",
      "descricao": "Válido para robôs aspiradores KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! garante 20% OFF em robôs aspiradores",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "PLAYER2",
-     "descricao": "Válido para controles e acessórios gamer selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Controles e acessórios gamer com 40% de desconto aplicando cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "5OFFMAGALU",
-     "descricao": "Válido para notebooks e impressoras selecionados.",
-     "titulo": "Aproveite 5% OFF com cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "AIPAD10",
-     "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
-     "titulo": "iPad com até 10% de desconto aplicando cupom KaBuM!",
      "verificadoHoje": false
     },
     {
-     "codigo": "MORDIDA1000",
-     "descricao": "Válido para os produtos do link. Aplique o cupom no carrinho de compras.",
-     "titulo": "Ganhe R$1.000 OFF no iPhone 18 Pro",
+     "codigo": "GABINETE15",
+     "descricao": "Válido para gabinetes selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Cupom KaBuM! oferece 15% OFF",
      "verificadoHoje": false
     },
     {
-     "codigo": "GARANTEJA",
-     "descricao": "Válido para jogos de PS5 selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Cupom KaBuM! garante 50% OFF em jogos de PS5",
+     "codigo": "ACHADINHO",
+     "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Desconto imperdível de 7% com cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "JBL25OFF",
+     "descricao": "Válido para produtos JBL selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 25%",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "MAGAPLAY",
+     "descricao": "Válido para o headset sem fio PlayStation Pulse Elite. Aplique o cupom no carrinho de compras.",
+     "titulo": "Compre com código promocional KaBuM! e economize 7%",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-14T14:22:08.142Z"
+   "em": "2026-12-15T03:44:30.031Z"
   }
  ]
 }
