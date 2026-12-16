@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16T11:11:39.801Z",
+ "geradoEm": "2026-12-16T17:21:07.943Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,6 +11,30 @@
      "codigo": "MAISOFERTAS35",
      "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Cupom Mercado Livre oferece 35% OFF em suas compras",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "OFERTACOMDESCONTO30",
+     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "30% de desconto com cupom Mercado Livre",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "SELECAONOML30",
+     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Compre com código promocional Mercado Livre tenha 30% OFF",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "OFERTANAMAO30",
+     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Aproveite suas compras com 30% OFF com cupom Mercado Livre",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "DESCONTOEXTRA",
+     "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "25% OFF em seus pedidos aplicando cupom Mercado Livre",
      "verificadoHoje": true
     },
     {
@@ -30,34 +54,10 @@
      "descricao": "12% OFF em compras acima de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
      "titulo": "Use cupom Mercado Livre em suas compras e ganhe 12% OFF",
      "verificadoHoje": true
-    },
-    {
-     "codigo": "EQUILIBRIOML",
-     "descricao": "10% OFF em compras acima de R$129 em produtos selecionados de saúde, limitado a R$50.",
-     "titulo": "Super promo com cupom Mercado Livre: Aproveite para economizar 10%",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "SELECAODEOFERTAS",
-     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Suas compras com 30% OFF aplicando cupom Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "10OFFPERFUMES",
-     "descricao": "10% OFF em compras a partir de R$110 em perfumes selecionados, limitado a R$50.",
-     "titulo": "Compre com código promocional Mercado Livre e economize 10%",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "EUCERINVIP10",
-     "descricao": "10% OFF em compras a partir de R$9 em produtos selecionados da Eucerin, limitado a R$100.",
-     "titulo": "Garanta economia de 10% em suas compras no Mercado Livre",
-     "verificadoHoje": true
     }
    ],
    "ok": true,
-   "em": "2026-12-16T11:11:39.801Z"
+   "em": "2026-12-16T17:21:07.943Z"
   },
   {
    "loja": "Amazon",
@@ -69,19 +69,25 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "BRINK20",
      "descricao": "20% de desconto em Brinquedos. Consulte as condições da promoção no site.",
      "titulo": "Cupom Amazon garante 20% de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "COLLECT20",
      "descricao": "20% de desconto em Colecionáveis. Consulte as condições da promoção no site.",
      "titulo": "Sua chance de conseguir 20% OFF com cupom Amazon",
-     "verificadoHoje": false
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "POTTER15",
+     "descricao": "15% de desconto em produtos Harry Potter.",
+     "titulo": "Produtos Harry Potter com 15% OFF usando cupom Amazon",
+     "verificadoHoje": true
     },
     {
      "codigo": "COZINHANATAL",
@@ -106,16 +112,10 @@
      "descricao": "40% de desconto em Casa e Entretenimento.",
      "titulo": "Aplique cupom Amazon e obtenha 40% de desconto",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "INSTRUMENTOS",
-     "descricao": "20% de desconto em Itens Musicais.",
-     "titulo": "20% de desconto com cupom Amazon",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-16T11:11:39.801Z"
+   "em": "2026-12-16T17:21:07.943Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-16T11:11:39.801Z"
+   "em": "2026-12-16T17:21:07.943Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-16T11:11:39.801Z"
+   "em": "2026-12-16T17:21:07.943Z"
   },
   {
    "loja": "KaBuM",
@@ -243,24 +243,30 @@
      "codigo": "AMDNATALINO",
      "descricao": "Válido para produtos AMD selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Aplique cupom KaBuM! e obtenha 12% de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "INTELNOEL",
      "descricao": "Válido para processadores Intel selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Garanta 12% de desconto com cupom KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MAGA5OFF",
      "descricao": "Válido para smartphones selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Aproveite para economizar 5% com cupom KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "CASATECH20",
      "descricao": "Válido para robôs aspiradores KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! garante 20% OFF em robôs aspiradores",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "FLASHDENATAL",
+     "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Use cupom KaBuM! e tenha desconto de 10%",
      "verificadoHoje": false
     },
     {
@@ -280,16 +286,10 @@
      "descricao": "Válido para produtos JBL selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 25%",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "MAGAPLAY",
-     "descricao": "Válido para o headset sem fio PlayStation Pulse Elite. Aplique o cupom no carrinho de compras.",
-     "titulo": "Compre com código promocional KaBuM! e economize 7%",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-16T11:11:39.801Z"
+   "em": "2026-12-16T17:21:07.943Z"
   }
  ]
 }
