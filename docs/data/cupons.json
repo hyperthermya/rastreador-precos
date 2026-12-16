@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16T17:21:07.943Z",
+ "geradoEm": "2026-12-16T20:18:34.441Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-16T17:21:07.943Z"
+   "em": "2026-12-16T20:18:34.441Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-16T17:21:07.943Z"
+   "em": "2026-12-16T20:18:34.441Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-16T17:21:07.943Z"
+   "em": "2026-12-16T20:18:34.441Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-16T17:21:07.943Z"
+   "em": "2026-12-16T20:18:34.441Z"
   },
   {
    "loja": "KaBuM",
@@ -239,6 +239,18 @@
    "alerta": false,
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
+    {
+     "codigo": "LENOVO10",
+     "descricao": "Válido para o notebook Lenovo IdeaPad Slim 3 AMD Ryzen 7 8840HS, 8GB RAM e SSD 512GB. Aplique o cupom no carrinho de compras.",
+     "titulo": "Garanta economia de 10% com cupom KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "FLASHDENATAL",
+     "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Use cupom KaBuM! e tenha desconto de 10%",
+     "verificadoHoje": true
+    },
     {
      "codigo": "AMDNATALINO",
      "descricao": "Válido para produtos AMD selecionados. Aplique o cupom no carrinho de compras.",
@@ -264,12 +276,6 @@
      "verificadoHoje": true
     },
     {
-     "codigo": "FLASHDENATAL",
-     "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Use cupom KaBuM! e tenha desconto de 10%",
-     "verificadoHoje": false
-    },
-    {
      "codigo": "GABINETE15",
      "descricao": "Válido para gabinetes selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! oferece 15% OFF",
@@ -280,16 +286,10 @@
      "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Desconto imperdível de 7% com cupom KaBuM!",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "JBL25OFF",
-     "descricao": "Válido para produtos JBL selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 25%",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-16T17:21:07.943Z"
+   "em": "2026-12-16T20:18:34.441Z"
   }
  ]
 }
