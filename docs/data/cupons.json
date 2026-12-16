@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-15T23:53:01.178Z",
+ "geradoEm": "2026-12-16T05:59:19.706Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,43 +11,43 @@
      "codigo": "VEMAGORA",
      "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos para casa, limitado a R$100.",
      "titulo": "8% OFF aplicando cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "VALEPROMOS",
      "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
      "titulo": "Mercado Livre oferece 8% OFF com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PARABABYS",
      "descricao": "12% OFF em compras acima de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
      "titulo": "Use cupom Mercado Livre em suas compras e ganhe 12% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "EQUILIBRIOML",
      "descricao": "10% OFF em compras acima de R$129 em produtos selecionados de saúde, limitado a R$50.",
      "titulo": "Super promo com cupom Mercado Livre: Aproveite para economizar 10%",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "20AVENE",
      "descricao": "20% OFF em produtos selecionados da Avène, limitado a R$145.",
      "titulo": "Cupom de desconto Mercado Livre oferece 20% em suas compras",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "DUCRAY20",
      "descricao": "20% OFF em produtos selecionados da Ducray, limitado a R$145.",
      "titulo": "Cupom Mercado Livre concede desconto de 20%",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CHEGUEIML30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Desconto imperdível de 30% utilizando cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAISOFERTAS35",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-15T23:53:01.178Z"
+   "em": "2026-12-16T05:59:19.706Z"
   },
   {
    "loja": "Amazon",
@@ -69,25 +69,25 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "BRINK20",
      "descricao": "20% de desconto em Brinquedos. Consulte as condições da promoção no site.",
      "titulo": "Cupom Amazon garante 20% de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "COLLECT20",
      "descricao": "20% de desconto em Colecionáveis. Consulte as condições da promoção no site.",
      "titulo": "Sua chance de conseguir 20% OFF com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "COZINHANATAL",
      "descricao": "10% de desconto em itens presenteáveis de cozinha.",
      "titulo": "Garanta 10% de desconto com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ELETRONATAL",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-15T23:53:01.178Z"
+   "em": "2026-12-16T05:59:19.706Z"
   },
   {
    "loja": "Casas Bahia",
@@ -127,13 +127,13 @@
      "codigo": "VEMAGORA",
      "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos para casa, limitado a R$100.",
      "titulo": "8% OFF aplicando cupom Casas Bahia",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "VALEPROMOS",
      "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
      "titulo": "Casas Bahia oferece 8% OFF com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "VANTAGEMHOJE",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-15T23:53:01.178Z"
+   "em": "2026-12-16T05:59:19.706Z"
   },
   {
    "loja": "Magalu",
@@ -185,7 +185,7 @@
      "codigo": "MAGALU200",
      "descricao": "Válido apenas nas compras acima de R$2.000.",
      "titulo": "Cupom Magalu oferece R$200 OFF em suas compras",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAGALU300",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-15T23:53:01.178Z"
+   "em": "2026-12-16T05:59:19.706Z"
   },
   {
    "loja": "KaBuM",
@@ -243,53 +243,53 @@
      "codigo": "AMDNATALINO",
      "descricao": "Válido para produtos AMD selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Aplique cupom KaBuM! e obtenha 12% de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "INTELNOEL",
      "descricao": "Válido para processadores Intel selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Garanta 12% de desconto com cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAGA5OFF",
      "descricao": "Válido para smartphones selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Aproveite para economizar 5% com cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CASATECH20",
      "descricao": "Válido para robôs aspiradores KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! garante 20% OFF em robôs aspiradores",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "ACHADINHO",
-     "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Desconto imperdível de 7% com cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "JBL25OFF",
-     "descricao": "Válido para produtos JBL selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 25%",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "MAGAPLAY",
-     "descricao": "Válido para o headset sem fio PlayStation Pulse Elite. Aplique o cupom no carrinho de compras.",
-     "titulo": "Compre com código promocional KaBuM! e economize 7%",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "GABINETE15",
      "descricao": "Válido para gabinetes selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! oferece 15% OFF",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "ACHADINHO",
+     "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Desconto imperdível de 7% com cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "JBL25OFF",
+     "descricao": "Válido para produtos JBL selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 25%",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "MAGAPLAY",
+     "descricao": "Válido para o headset sem fio PlayStation Pulse Elite. Aplique o cupom no carrinho de compras.",
+     "titulo": "Compre com código promocional KaBuM! e economize 7%",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-15T23:53:01.178Z"
+   "em": "2026-12-16T05:59:19.706Z"
   }
  ]
 }
