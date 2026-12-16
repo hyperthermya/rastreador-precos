@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16T07:08:00.667Z",
+ "geradoEm": "2026-12-16T22:18:28.833Z",
  "produtos": {
   "bicicleta-eletrica-dobravel-500w-48v-lithium": {
    "ok": false,
@@ -50,7 +50,7 @@
   },
   "ebike-motor-tongsheng-tsdz8-750w": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -81,13 +81,13 @@
   },
   "ebike-cassete-sunshine-8v": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-cambio-traseiro-8v-gaiola-longa": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-11-27T22:53:54.602Z",
    "ofertas": [
     {
@@ -118,43 +118,43 @@
   },
   "ebike-suspensao-absolute-nero-32": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-caixa-direcao-absolute-megaover": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-guidao-rise": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-selim-absolute-vazado-gel": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-bolsa-alforge-estanque": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-torquimetro-2-20nm": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-freio-shimano-mt200": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -201,7 +201,7 @@
   },
   "ebike-rotores-203mm": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -240,19 +240,19 @@
   },
   "ebike-sensores-e-brake": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-trava-u-lock": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-gps-rastreamento-48v": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -275,13 +275,13 @@
   },
   "ebike-capa-de-chuva": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-capacete-ciclismo-viseira": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -328,25 +328,25 @@
   },
   "ebike-aros-vzan-aro26-36furos": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-cubo-absolute-brutus-dj": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-cubo-traseiro-36-furos-hg": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-raios-inox-niples-latao": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -369,7 +369,7 @@
   },
   "ebike-pneus-175-semislick": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -384,19 +384,19 @@
   },
   "ebike-antifurto-eixo-onipax": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "ebike-sinalizacao-full-range-12-80v": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": []
   },
   "estufa-mcp23017": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -443,7 +443,7 @@
   },
   "estufa-ads1115": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -490,7 +490,7 @@
   },
   "estufa-bh1750": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -537,7 +537,7 @@
   },
   "estufa-ds18b20": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -584,7 +584,7 @@
   },
   "estufa-jsn-sr04t": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -631,7 +631,7 @@
   },
   "estufa-bpw34": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -678,7 +678,7 @@
   },
   "estufa-as7341": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -725,7 +725,7 @@
   },
   "estufa-ds3231": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -772,7 +772,7 @@
   },
   "estufa-cd74hc4067": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -819,7 +819,7 @@
   },
   "estufa-moc3063": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -866,7 +866,7 @@
   },
   "estufa-bta16": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -913,7 +913,7 @@
   },
   "estufa-irlz44n": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -960,7 +960,7 @@
   },
   "estufa-sensor-umidade-solo": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1007,7 +1007,7 @@
   },
   "estufa-eletrovalvula-12v": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1054,7 +1054,7 @@
   },
   "estufa-zmpt101b": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1101,7 +1101,7 @@
   },
   "estufa-sct013": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1148,7 +1148,7 @@
   },
   "estufa-aht20-bmp280": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1195,7 +1195,7 @@
   },
   "estufa-esp32s3-n16r8": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1242,7 +1242,7 @@
   },
   "estufa-74hc595": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1289,7 +1289,7 @@
   },
   "estufa-ina226": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1336,7 +1336,7 @@
   },
   "estufa-fugu2-indutor-100uh": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1375,7 +1375,7 @@
   },
   "estufa-fugu2-shunt-10mohm": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
@@ -1406,7 +1406,7 @@
   },
   "estufa-painel-solar-80w": {
    "ok": false,
-   "erro": "nenhum produto encontrado no JSON embutido da página",
+   "erro": "página bloqueada (anti-bot) ou fora do padrão esperado",
    "em": "2026-12-09T00:55:29.251Z",
    "ofertas": [
     {
