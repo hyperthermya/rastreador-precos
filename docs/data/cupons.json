@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16T05:59:19.706Z",
+ "geradoEm": "2026-12-16T11:11:39.801Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -8,56 +8,56 @@
    "url": "https://www.cuponomia.com.br/desconto/mercado-livre",
    "cupons": [
     {
-     "codigo": "VEMAGORA",
-     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos para casa, limitado a R$100.",
-     "titulo": "8% OFF aplicando cupom Mercado Livre",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "VALEPROMOS",
-     "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia, limitado a R$100.",
-     "titulo": "Mercado Livre oferece 8% OFF com cupom",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "PARABABYS",
-     "descricao": "12% OFF em compras acima de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
-     "titulo": "Use cupom Mercado Livre em suas compras e ganhe 12% OFF",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "EQUILIBRIOML",
-     "descricao": "10% OFF em compras acima de R$129 em produtos selecionados de saúde, limitado a R$50.",
-     "titulo": "Super promo com cupom Mercado Livre: Aproveite para economizar 10%",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "20AVENE",
-     "descricao": "20% OFF em produtos selecionados da Avène, limitado a R$145.",
-     "titulo": "Cupom de desconto Mercado Livre oferece 20% em suas compras",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "DUCRAY20",
-     "descricao": "20% OFF em produtos selecionados da Ducray, limitado a R$145.",
-     "titulo": "Cupom Mercado Livre concede desconto de 20%",
-     "verificadoHoje": false
+     "codigo": "MAISOFERTAS35",
+     "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Cupom Mercado Livre oferece 35% OFF em suas compras",
+     "verificadoHoje": true
     },
     {
      "codigo": "CHEGUEIML30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Desconto imperdível de 30% utilizando cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
-     "codigo": "MAISOFERTAS35",
+     "codigo": "MELIGARANTE35",
      "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Cupom Mercado Livre oferece 35% OFF em suas compras",
-     "verificadoHoje": false
+     "titulo": "Confira desconto imperdível de 35% com voucher Mercado Livre",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "PARABABYS",
+     "descricao": "12% OFF em compras acima de R$129 em produtos selecionados de brinquedos e bebês, limitado a R$50.",
+     "titulo": "Use cupom Mercado Livre em suas compras e ganhe 12% OFF",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "EQUILIBRIOML",
+     "descricao": "10% OFF em compras acima de R$129 em produtos selecionados de saúde, limitado a R$50.",
+     "titulo": "Super promo com cupom Mercado Livre: Aproveite para economizar 10%",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "SELECAODEOFERTAS",
+     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Suas compras com 30% OFF aplicando cupom Mercado Livre",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "10OFFPERFUMES",
+     "descricao": "10% OFF em compras a partir de R$110 em perfumes selecionados, limitado a R$50.",
+     "titulo": "Compre com código promocional Mercado Livre e economize 10%",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "EUCERINVIP10",
+     "descricao": "10% OFF em compras a partir de R$9 em produtos selecionados da Eucerin, limitado a R$100.",
+     "titulo": "Garanta economia de 10% em suas compras no Mercado Livre",
+     "verificadoHoje": true
     }
    ],
    "ok": true,
-   "em": "2026-12-16T05:59:19.706Z"
+   "em": "2026-12-16T11:11:39.801Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-16T05:59:19.706Z"
+   "em": "2026-12-16T11:11:39.801Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-16T05:59:19.706Z"
+   "em": "2026-12-16T11:11:39.801Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-16T05:59:19.706Z"
+   "em": "2026-12-16T11:11:39.801Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-16T05:59:19.706Z"
+   "em": "2026-12-16T11:11:39.801Z"
   }
  ]
 }
