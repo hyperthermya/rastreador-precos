@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-17T14:54:17.100Z",
+ "geradoEm": "2026-12-17T19:32:26.483Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-17T14:54:17.100Z"
+   "em": "2026-12-17T19:32:26.483Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-17T14:54:17.100Z"
+   "em": "2026-12-17T19:32:26.483Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-17T14:54:17.100Z"
+   "em": "2026-12-17T19:32:26.483Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-17T14:54:17.100Z"
+   "em": "2026-12-17T19:32:26.483Z"
   },
   {
    "loja": "KaBuM",
@@ -258,38 +258,38 @@
      "verificadoHoje": true
     },
     {
-     "codigo": "MAGA5OFF",
-     "descricao": "Válido para smartphones selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Aproveite para economizar 5% com cupom KaBuM!",
+     "codigo": "ARIEL10",
+     "descricao": "Válido para fontes selecionadas. Aplique o cupom no carrinho de compras.",
+     "titulo": "Cupom KaBuM! concede desconto de 10%",
      "verificadoHoje": false
     },
     {
-     "codigo": "CASATECH20",
-     "descricao": "Válido para robôs aspiradores KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Cupom KaBuM! garante 20% OFF em robôs aspiradores",
+     "codigo": "FRIOZINHO",
+     "descricao": "Válido para ar-condicionado portátil KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Economize 15% com cupom KaBuM!",
      "verificadoHoje": false
     },
     {
-     "codigo": "GABINETE15",
-     "descricao": "Válido para gabinetes selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Cupom KaBuM! oferece 15% OFF",
+     "codigo": "AJAZZ5",
+     "descricao": "Válido para teclados Ajazz selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Use cupom KaBuM! em suas compras e ganhe 5% OFF",
      "verificadoHoje": false
     },
     {
-     "codigo": "ACHADINHO",
-     "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Desconto imperdível de 7% com cupom KaBuM!",
+     "codigo": "TAIMPEDIDO",
+     "descricao": "Válido para o jogo EA Sports FC 26 para PS5. Aplique o cupom no carrinho de compras.",
+     "titulo": "Sua chance de conseguir 45% OFF com cupom KaBuM!",
      "verificadoHoje": false
     },
     {
-     "codigo": "JBL25OFF",
-     "descricao": "Válido para produtos JBL selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 25%",
+     "codigo": "TIOLOGAN",
+     "descricao": "Válido para o jogo Marvel's Wolverine para PS5. Aplique o cupom no carrinho de compras.",
+     "titulo": "Show de descontos: Aproveite cupom KaBuM! para ganhar 45% OFF",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-17T14:54:17.100Z"
+   "em": "2026-12-17T19:32:26.483Z"
   }
  ]
 }
