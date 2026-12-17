@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-17T00:14:54.254Z",
+ "geradoEm": "2026-12-17T01:31:34.461Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-17T00:14:54.254Z"
+   "em": "2026-12-17T01:31:34.461Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-17T00:14:54.254Z"
+   "em": "2026-12-17T01:31:34.461Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-17T00:14:54.254Z"
+   "em": "2026-12-17T01:31:34.461Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-17T00:14:54.254Z"
+   "em": "2026-12-17T01:31:34.461Z"
   },
   {
    "loja": "KaBuM",
@@ -276,20 +276,20 @@
      "verificadoHoje": true
     },
     {
+     "codigo": "KORUJAO",
+     "descricao": "Válido para seleção de produtos do link.",
+     "titulo": "Korujão: Produtos com 10% OFF aplicando código KaBuM!",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "GABINETE15",
      "descricao": "Válido para gabinetes selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! oferece 15% OFF",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "ACHADINHO",
-     "descricao": "Válido para produtos selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Desconto imperdível de 7% com cupom KaBuM!",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-17T00:14:54.254Z"
+   "em": "2026-12-17T01:31:34.461Z"
   }
  ]
 }
