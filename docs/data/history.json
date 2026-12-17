@@ -1132,6 +1132,11 @@
    "em": "2026-12-13T21:50:05.670Z",
    "preco": 35.62,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-17T00:14:54.254Z",
+   "preco": 38.31,
+   "fonte": "zoom"
   }
  ],
  "ebike-capacete-ciclismo-viseira": [
@@ -1319,6 +1324,11 @@
    "em": "2026-12-16T17:21:07.943Z",
    "preco": 19.99,
    "fonte": "buscape"
+  },
+  {
+   "em": "2026-12-17T00:14:54.254Z",
+   "preco": 20,
+   "fonte": "zoom"
   }
  ],
  "ebike-sistema-auxiliar-12v-buckboost": [
