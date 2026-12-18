@@ -311,12 +311,22 @@
    "em": "2026-12-14T14:22:08.142Z",
    "preco": 197.91,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-18T00:42:45.864Z",
+   "preco": 162.18,
+   "fonte": "mercadolivre"
   }
  ],
  "ebike-passador-shimano-8v": [
   {
    "em": "2026-09-24T17:35:50.283Z",
    "preco": 39.9,
+   "fonte": "mercadolivre"
+  },
+  {
+   "em": "2026-12-18T00:42:45.864Z",
+   "preco": 99,
    "fonte": "mercadolivre"
   }
  ],
