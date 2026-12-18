@@ -326,6 +326,11 @@
    "em": "2026-12-18T09:46:10.229Z",
    "preco": 186.92,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-18T17:44:31.337Z",
+   "preco": 167.65,
+   "fonte": "mercadolivre"
   }
  ],
  "ebike-passador-shimano-8v": [
@@ -360,6 +365,11 @@
    "em": "2026-12-04T04:27:54.051Z",
    "preco": 123.9,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-18T17:44:31.337Z",
+   "preco": 43.9,
+   "fonte": "mercadolivre"
   }
  ],
  "ebike-cambio-dianteiro-8v": [
