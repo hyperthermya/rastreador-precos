@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-18T22:07:03.248Z",
+ "geradoEm": "2026-12-19T05:23:04.358Z",
  "produtos": {
   "bicicleta-eletrica-dobravel-500w-48v-lithium": {
    "config": {
@@ -63,7 +63,7 @@
      "preco": 8540.5,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1572712096",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -71,7 +71,15 @@
      "preco": 9900,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1583239664",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
+    },
+    {
+     "fonte": "buscape",
+     "titulo": "Bicicleta Eletrica Ecobikes 1000w 48v Eco Smart Oficial",
+     "preco": 5590,
+     "loja": "Magazine Luiza",
+     "url": "https://www.buscape.com.br/lead?oid=1583803341",
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -79,44 +87,44 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "bloqueado (verificação anti-robô)",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-13T05:59:04.190Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "https://www.pelando.com.br/recentes: HTTP 403; https://www.pelando.com.br/mais-quentes: HTTP 403",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "HTTP 403",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
    "melhorOferta": {
-    "fonte": "zoom",
-    "titulo": "Bicicleta Elétrica Cicloarte 1000W - R6 MAX",
-    "preco": 8540.5,
+    "fonte": "buscape",
+    "titulo": "Bicicleta Eletrica Ecobikes 1000w 48v Eco Smart Oficial",
+    "preco": 5590,
     "loja": "Magazine Luiza",
-    "url": "https://www.zoom.com.br/lead?oid=1572712096",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "url": "https://www.buscape.com.br/lead?oid=1583803341",
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-motor-tongsheng-tsdz8-750w": {
@@ -135,36 +143,36 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
-     "ok": true,
+     "ok": false,
      "erro": "bloqueado (verificação anti-robô)",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-18T17:44:31.337Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "pelando": {
      "ok": false,
      "erro": "https://www.pelando.com.br/recentes: HTTP 403; https://www.pelando.com.br/mais-quentes: HTTP 403",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "HTTP 403",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -188,7 +196,7 @@
      "preco": 139,
      "url": "https://www.mercadolivre.com.br/cassete-k7-sunshine-8v-1140d-compativel-shimano-bike/p/MLB23655924",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "mercadolivre",
@@ -197,7 +205,7 @@
      "preco": 193.7,
      "url": "https://www.mercadolivre.com.br/cassete-sunshine-8v-1140d-padrao-shimano-sunrace-corrente/up/MLBU751210712",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     }
    ],
    "promocoes": [],
@@ -205,34 +213,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
-     "ok": true,
+     "ok": false,
      "erro": "bloqueado (verificação anti-robô)",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-18T17:44:31.337Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "https://www.pelando.com.br/recentes: HTTP 403; https://www.pelando.com.br/mais-quentes: HTTP 403",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "HTTP 403",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -243,7 +251,7 @@
     "preco": 139,
     "url": "https://www.mercadolivre.com.br/cassete-k7-sunshine-8v-1140d-compativel-shimano-bike/p/MLB23655924",
     "coletadoEm": "2026-12-18T17:44:31.337Z",
-    "desatualizado": false
+    "desatualizado": true
    }
   },
   "ebike-cambio-traseiro-8v-gaiola-longa": {
@@ -264,7 +272,7 @@
      "preco": 167.65,
      "url": "https://www.mercadolivre.com.br/cambio-traseiro-altus-rd-m310l-78v-cage-curto-mtb-shimano/p/MLB29415805?pdp_filters=shipping_cost%3Afree",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "mercadolivre",
@@ -273,7 +281,7 @@
      "preco": 177.21,
      "url": "https://www.mercadolivre.com.br/desviador-trasero-78v-acera-mtb-aluminio-b/p/MLB2100042107?pdp_filters=shipping_cost%3Afree",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "mercadolivre",
@@ -282,7 +290,7 @@
      "preco": 180,
      "url": "https://www.mercadolivre.com.br/cambio-traseiro-8v-shimano-acera-m3020-mtb-3x8v-2x8v-1140d/up/MLBU1751187087?pdp_filters=shipping_cost%3Afree",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "mercadolivre",
@@ -291,7 +299,7 @@
      "preco": 181,
      "url": "https://www.mercadolivre.com.br/cambio-traseiro-8v-shimano-acera-m3020-mtb-3x8v-2x8v-1140d/up/MLBU1441464280?pdp_filters=shipping_cost%3Afree",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "mercadolivre",
@@ -300,7 +308,7 @@
      "preco": 195,
      "url": "https://www.mercadolivre.com.br/cambio-78-velocidades-traseiro-shimano-altus-rd-m310l-preto/p/MLB29420472?pdp_filters=shipping_cost%3Afree",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "zoom",
@@ -308,7 +316,7 @@
      "preco": 186.92,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1572073836",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -316,7 +324,7 @@
      "preco": 203.92,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1424678030",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -324,7 +332,7 @@
      "preco": 241.49,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1398083312",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -332,7 +340,7 @@
      "preco": 242.78,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1422282885",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -340,45 +348,44 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
-     "ok": true,
+     "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-18T17:44:31.337Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
    "melhorOferta": {
-    "fonte": "mercadolivre",
-    "loja": "Mercado Livre",
-    "titulo": "Cambio Traseiro Altus Rd-m310l 7/8v Cage Curto Mtb Shimano",
-    "preco": 167.65,
-    "url": "https://www.mercadolivre.com.br/cambio-traseiro-altus-rd-m310l-78v-cage-curto-mtb-shimano/p/MLB29415805?pdp_filters=shipping_cost%3Afree",
-    "coletadoEm": "2026-12-18T17:44:31.337Z",
-    "desatualizado": false
+    "fonte": "zoom",
+    "titulo": "Cambio Traseiro Acera RD-M360L Sgs 7/8v  - Shimano",
+    "preco": 186.92,
+    "loja": "Magazine Luiza",
+    "url": "https://www.zoom.com.br/lead?oid=1572073836",
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-passador-shimano-8v": {
@@ -443,34 +450,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-18T00:42:45.864Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -502,7 +509,7 @@
      "preco": 43.9,
      "url": "https://www.mercadolivre.com.br/corrente-8v-tec-c8-bike-116l-compativel-kmc-shimano-sram/up/MLBU733887156?pdp_filters=shipping_cost%3Afree",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "mercadolivre",
@@ -511,7 +518,7 @@
      "preco": 51.9,
      "url": "https://www.mercadolivre.com.br/corrente-kmc-8v-116-elos-cinza-12-x-332-87-velocidades/p/MLB34238779",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "mercadolivre",
@@ -520,7 +527,7 @@
      "preco": 53.6,
      "url": "https://www.mercadolivre.com.br/corrente-kmc-z83-com-power-link-8-velocidades-original/up/MLBU1968642306",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "mercadolivre",
@@ -529,7 +536,7 @@
      "preco": 53.89,
      "url": "https://www.mercadolivre.com.br/corrente-8v-kmc-z83-cinza-116-elos-power-link-8v-3x8v-24v/up/MLBU599686866",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "mercadolivre",
@@ -538,7 +545,7 @@
      "preco": 54.29,
      "url": "https://www.mercadolivre.com.br/corrente-8v-kmc-z8-cinza-116-elos-power-link-8v-16v-24v/up/MLBU599974255",
      "coletadoEm": "2026-12-18T17:44:31.337Z",
-     "desatualizado": false
+     "desatualizado": true
     },
     {
      "fonte": "zoom",
@@ -546,7 +553,7 @@
      "preco": 123.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1571352237",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -554,45 +561,44 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
-     "ok": true,
+     "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-18T17:44:31.337Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
    "melhorOferta": {
-    "fonte": "mercadolivre",
-    "loja": "Mercado Livre",
-    "titulo": "Corrente 8v Tec C8 Bike 116l Compatível Kmc Shimano Sram",
-    "preco": 43.9,
-    "url": "https://www.mercadolivre.com.br/corrente-8v-tec-c8-bike-116l-compativel-kmc-shimano-sram/up/MLBU733887156?pdp_filters=shipping_cost%3Afree",
-    "coletadoEm": "2026-12-18T17:44:31.337Z",
-    "desatualizado": false
+    "fonte": "zoom",
+    "titulo": "Corrente Kmc X8 8v 116 Links Powerlink 24v Shimano Sram",
+    "preco": 123.9,
+    "loja": "Magazine Luiza",
+    "url": "https://www.zoom.com.br/lead?oid=1571352237",
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-pedais-plataforma-aluminio": {
@@ -657,7 +663,7 @@
      "preco": 34.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1576527122",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -665,7 +671,7 @@
      "preco": 38.49,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1418551535",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -673,7 +679,15 @@
      "preco": 55,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/pecas-bicicleta/pedal-p-bicicleta-de-aluminio-prata-rosca-grossa-9-16-bike",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
+    },
+    {
+     "fonte": "zoom",
+     "titulo": "Pedal Plataforma Absolute Brutus FLAT 9/16 Bike Bmx Mtb",
+     "preco": 56.91,
+     "loja": "Magazine Luiza",
+     "url": "https://www.zoom.com.br/lead?oid=1401457903",
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -681,15 +695,7 @@
      "preco": 58.81,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1416584242",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
-    },
-    {
-     "fonte": "zoom",
-     "titulo": "Pedal Bicicleta Mtb Plataforma Rosca Grossa 9/16 Alumínio Promend PD-M",
-     "preco": 61.8,
-     "loja": "Magazine Luiza",
-     "url": "https://www.zoom.com.br/lead?oid=1379641546",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -697,34 +703,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -734,7 +740,7 @@
     "preco": 34.99,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1576527122",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-suspensao-absolute-nero-32": {
@@ -799,36 +805,36 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -895,7 +901,7 @@
      "preco": 64.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1570172859",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -903,34 +909,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -940,7 +946,7 @@
     "preco": 64.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1570172859",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-espacadores-aheadset-aluminio": {
@@ -1005,34 +1011,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -1099,34 +1105,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -1184,7 +1190,7 @@
      "preco": 48.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1410193172",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1192,7 +1198,7 @@
      "preco": 50.18,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1577275781",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1200,7 +1206,7 @@
      "preco": 50.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1581283063",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1208,7 +1214,7 @@
      "preco": 51.85,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1577272636",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1216,7 +1222,7 @@
      "preco": 54.95,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1422033958",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -1224,34 +1230,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -1261,7 +1267,7 @@
     "preco": 48.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1410193172",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-manopla-simples": {
@@ -1326,7 +1332,7 @@
      "preco": 10.12,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1512854880",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1334,7 +1340,7 @@
      "preco": 14.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1530742148",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1342,7 +1348,7 @@
      "preco": 25.48,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1564556958",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1350,7 +1356,7 @@
      "preco": 26,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1576552938",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1358,7 +1364,7 @@
      "preco": 36.96,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1561421038",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -1366,34 +1372,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -1403,7 +1409,7 @@
     "preco": 10.12,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1512854880",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-selim-absolute-vazado-gel": {
@@ -1468,7 +1474,7 @@
      "preco": 51.44,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1392011389",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1476,7 +1482,7 @@
      "preco": 69.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1568019519",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1484,7 +1490,7 @@
      "preco": 69.99,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/selim/selim-banco-absolute-atletic-vazado-selle-royal-mtb-bike",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1492,7 +1498,7 @@
      "preco": 74.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1574315697",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1500,7 +1506,7 @@
      "preco": 76.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1582669395",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -1508,34 +1514,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -1545,7 +1551,7 @@
     "preco": 51.44,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1392011389",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-canote-offset-20-30mm": {
@@ -1610,34 +1616,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -1667,36 +1673,36 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-10T09:46:46.688Z"
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-10T09:46:46.688Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -1755,7 +1761,7 @@
      "preco": 16.14,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1491104621",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1763,7 +1769,7 @@
      "preco": 17.01,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1491104345",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1771,7 +1777,7 @@
      "preco": 21.89,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1402500097",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1779,7 +1785,7 @@
      "preco": 21.9,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/pecas-bicicleta/abracadeira-de-selim-cly-components-31-8mm-em-aluminio",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1787,7 +1793,7 @@
      "preco": 22,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1583984511",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -1795,34 +1801,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -1832,7 +1838,7 @@
     "preco": 16.14,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1491104621",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-paralamas-dianteiro-traseiro": {
@@ -1897,7 +1903,7 @@
      "preco": 29.99,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=888228866",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -1905,7 +1911,7 @@
      "preco": 103.85,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1566919747",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -1913,34 +1919,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -1950,7 +1956,7 @@
     "preco": 29.99,
     "loja": "Amazon",
     "url": "https://www.zoom.com.br/lead?oid=888228866",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-powerbank-20000mah": {
@@ -2015,7 +2021,7 @@
      "preco": 131.96,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1372803007",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -2023,7 +2029,7 @@
      "preco": 136.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1433564506",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -2031,7 +2037,7 @@
      "preco": 138.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1372095083",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -2039,7 +2045,7 @@
      "preco": 139.56,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1372891471",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -2047,7 +2053,7 @@
      "preco": 144.13,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1373151235",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -2055,34 +2061,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -2092,7 +2098,7 @@
     "preco": 131.96,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1372803007",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-bolsa-alforge-estanque": {
@@ -2148,7 +2154,7 @@
      "preco": 70.47,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1570559009",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -2156,7 +2162,7 @@
      "preco": 82.39,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1581406950",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -2164,15 +2170,15 @@
      "preco": 139.73,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1466483946",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
-     "titulo": "Bolsa Impermeável Para Bicicleta Quadro Ciclismo Celular",
-     "preco": 140.74,
+     "titulo": "Bolsa Para Bicicleta Quadro Impermeável Celular Ciclismo",
+     "preco": 140.72,
      "loja": "Magazine Luiza",
-     "url": "https://www.zoom.com.br/lead?oid=1466485343",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "url": "https://www.zoom.com.br/lead?oid=1466482695",
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -2180,7 +2186,7 @@
      "preco": 140.77,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1466478760",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "buscape",
@@ -2188,23 +2194,7 @@
      "preco": 139.78,
      "loja": "Magazine Luiza",
      "url": "https://www.buscape.com.br/lead?oid=1466475275",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
-    },
-    {
-     "fonte": "buscape",
-     "titulo": "Bolsa Para Bicicleta Quadro Impermeável Celular Ciclismo",
-     "preco": 140.72,
-     "loja": "Magazine Luiza",
-     "url": "https://www.buscape.com.br/lead?oid=1466482695",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
-    },
-    {
-     "fonte": "buscape",
-     "titulo": "Bolsa Para Bicicleta Quadro Impermeável Celular Ciclismo",
-     "preco": 141.71,
-     "loja": "Magazine Luiza",
-     "url": "https://www.buscape.com.br/lead?oid=1466472848",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -2212,34 +2202,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -2249,7 +2239,7 @@
     "preco": 70.47,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1570559009",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-torquimetro-2-20nm": {
@@ -2305,34 +2295,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -2362,34 +2352,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -2448,7 +2438,7 @@
      "preco": 17.5,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1415190998",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -2456,7 +2446,7 @@
      "preco": 53.39,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=954627137",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -2464,34 +2454,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -2501,7 +2491,7 @@
     "preco": 17.5,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1415190998",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-desmontador-de-pneu": {
@@ -2520,34 +2510,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -2606,34 +2596,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -2709,7 +2699,7 @@
      "preco": 17.49,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1544556847",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -2717,7 +2707,7 @@
      "preco": 19.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1512041987",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -2725,7 +2715,7 @@
      "preco": 24.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1421639196",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -2733,34 +2723,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -2770,7 +2760,7 @@
     "preco": 17.49,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1544556847",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-extrator-caixa-direcao-megaover": {
@@ -2789,34 +2779,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -2884,34 +2874,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -2960,34 +2950,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -3054,7 +3044,7 @@
      "preco": 47.9,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=1405355849",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3062,7 +3052,7 @@
      "preco": 49.9,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=381688688",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3070,7 +3060,7 @@
      "preco": 79.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1560957527",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -3078,34 +3068,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -3115,7 +3105,7 @@
     "preco": 47.9,
     "loja": "Amazon",
     "url": "https://www.zoom.com.br/lead?oid=1405355849",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-multimetro": {
@@ -3180,7 +3170,7 @@
      "preco": 26.75,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-thompson",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3188,7 +3178,7 @@
      "preco": 49.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-profissional-portatil-md-200l",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3196,7 +3186,7 @@
      "preco": 64.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-display-2-5-pol-brasfort",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3204,7 +3194,7 @@
      "preco": 72.99,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-et-1002-minipa",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3212,7 +3202,7 @@
      "preco": 77.69,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-hm1100-hikari",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -3220,34 +3210,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -3257,7 +3247,7 @@
     "preco": 26.75,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-thompson",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-graxa-rolamentos": {
@@ -3322,34 +3312,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -3425,7 +3415,7 @@
      "preco": 114,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1564779911",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3433,7 +3423,7 @@
      "preco": 125.01,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1577616940",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3441,7 +3431,7 @@
      "preco": 157.4,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1505814762",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3449,7 +3439,7 @@
      "preco": 159.8,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1575303460",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3457,7 +3447,7 @@
      "preco": 186.92,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1575302740",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -3465,34 +3455,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -3502,7 +3492,7 @@
     "preco": 114,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1564779911",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-rotores-203mm": {
@@ -3567,7 +3557,7 @@
      "preco": 53.7,
      "loja": "Americanas",
      "url": "https://www.zoom.com.br/lead?oid=1469216400",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -3575,7 +3565,7 @@
      "preco": 195.14,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/bicicleta/bucklos-iiipro-rotor-de-freio-a-disco-de-bloqueio-de-bicicleta-140mm-160mm-180mm-203mm-mountain-bike-road-bike-mtb-aco-inoxidavel-bloqueio-central-rotores-de-freios-de-bicicleta-para-e-bike-bmx-preto",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -3583,34 +3573,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -3620,7 +3610,7 @@
     "preco": 53.7,
     "loja": "Americanas",
     "url": "https://www.zoom.com.br/lead?oid=1469216400",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-pastilhas-sinterizadas": {
@@ -3685,34 +3675,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -3788,34 +3778,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -3891,34 +3881,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -3994,7 +3984,7 @@
      "preco": 215.71,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1531719769",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -4002,34 +3992,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -4039,7 +4029,7 @@
     "preco": 215.71,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1531719769",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-manete-freio-hidraulico": {
@@ -4059,7 +4049,7 @@
      "preco": 28.82,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/bicicleta/manete-macaneta-freio-gtu-bike-bicicleta-aluminio-vermelho",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -4067,34 +4057,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -4104,7 +4094,7 @@
     "preco": 28.82,
     "loja": "Amazon",
     "url": "https://www.zoom.com.br/bicicleta/manete-macaneta-freio-gtu-bike-bicicleta-aluminio-vermelho",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-parafusos-inox-a4": {
@@ -4169,7 +4159,7 @@
      "preco": 45.82,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1489015544",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4177,7 +4167,7 @@
      "preco": 78.75,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1451343977",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -4215,34 +4205,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -4252,7 +4242,7 @@
     "preco": 45.82,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1489015544",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-descontaminante-ferroso": {
@@ -4317,7 +4307,7 @@
      "preco": 34.11,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1562441147",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4325,7 +4315,7 @@
      "preco": 39.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1562486676",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4333,7 +4323,7 @@
      "preco": 42.48,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1572316827",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4341,7 +4331,7 @@
      "preco": 43.57,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1379056994",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4349,7 +4339,7 @@
      "preco": 44.22,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1425440479",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -4357,34 +4347,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -4394,7 +4384,7 @@
     "preco": 34.11,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1562441147",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-capa-de-chuva": {
@@ -4459,7 +4449,7 @@
      "preco": 184.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1579365915",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -4467,34 +4457,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -4504,7 +4494,7 @@
     "preco": 184.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1579365915",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-luva-motoqueiro-meio-dedo-protetor": {
@@ -4569,7 +4559,7 @@
      "preco": 67.48,
      "loja": "Webcontinental",
      "url": "https://www.zoom.com.br/lead?oid=1561814136",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -4577,34 +4567,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -4614,7 +4604,7 @@
     "preco": 67.48,
     "loja": "Webcontinental",
     "url": "https://www.zoom.com.br/lead?oid=1561814136",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-balaclava": {
@@ -4675,11 +4665,35 @@
     },
     {
      "fonte": "zoom",
+     "titulo": "Balaclava Masculina Corta-Vento Para Motocicleta, Respirável, Para Cic",
+     "preco": 35.19,
+     "loja": "Magazine Luiza",
+     "url": "https://www.zoom.com.br/lead?oid=1571561446",
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
+    },
+    {
+     "fonte": "zoom",
+     "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
+     "preco": 38.38,
+     "loja": "Magazine Luiza",
+     "url": "https://www.zoom.com.br/lead?oid=1544562042",
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
+    },
+    {
+     "fonte": "zoom",
+     "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
+     "preco": 38.6,
+     "loja": "Magazine Luiza",
+     "url": "https://www.zoom.com.br/lead?oid=1539455446",
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
+    },
+    {
+     "fonte": "zoom",
      "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
      "preco": 38.94,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1537959704",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4687,39 +4701,7 @@
      "preco": 39,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1537959697",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
-    },
-    {
-     "fonte": "zoom",
-     "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
-     "preco": 39.06,
-     "loja": "Magazine Luiza",
-     "url": "https://www.zoom.com.br/lead?oid=1539249328",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
-    },
-    {
-     "fonte": "zoom",
-     "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
-     "preco": 39.12,
-     "loja": "Magazine Luiza",
-     "url": "https://www.zoom.com.br/lead?oid=1553918200",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
-    },
-    {
-     "fonte": "zoom",
-     "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
-     "preco": 39.18,
-     "loja": "Magazine Luiza",
-     "url": "https://www.zoom.com.br/lead?oid=1537959705",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
-    },
-    {
-     "fonte": "buscape",
-     "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
-     "preco": 38.38,
-     "loja": "Magazine Luiza",
-     "url": "https://www.buscape.com.br/lead?oid=1544562042",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -4727,44 +4709,44 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
    "melhorOferta": {
-    "fonte": "buscape",
-    "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
-    "preco": 38.38,
+    "fonte": "zoom",
+    "titulo": "Balaclava Masculina Corta-Vento Para Motocicleta, Respirável, Para Cic",
+    "preco": 35.19,
     "loja": "Magazine Luiza",
-    "url": "https://www.buscape.com.br/lead?oid=1544562042",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "url": "https://www.zoom.com.br/lead?oid=1571561446",
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-capacete-ciclismo-viseira": {
@@ -4829,7 +4811,7 @@
      "preco": 93.5,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1381832152",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4837,7 +4819,7 @@
      "preco": 109,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1380228586",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4845,7 +4827,7 @@
      "preco": 115.9,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=343096318",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4853,7 +4835,7 @@
      "preco": 122.46,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1474308790",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4861,7 +4843,7 @@
      "preco": 134.29,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1406277737",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -4878,34 +4860,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -4915,7 +4897,7 @@
     "preco": 93.5,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1381832152",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-descanso-cavalete-central-26-29": {
@@ -4935,7 +4917,7 @@
      "preco": 59.64,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1571923518",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -4943,7 +4925,7 @@
      "preco": 77.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1561097647",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -4951,34 +4933,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -4988,7 +4970,7 @@
     "preco": 59.64,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1571923518",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-lubrificante-corrente-maresia": {
@@ -5053,36 +5035,36 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -5158,34 +5140,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -5261,34 +5243,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -5319,7 +5301,7 @@
      "preco": 246.42,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1522812562",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -5327,7 +5309,7 @@
      "preco": 254.92,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1522811916",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -5335,34 +5317,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -5372,7 +5354,7 @@
     "preco": 246.42,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1522812562",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-cubo-traseiro-36-furos-hg": {
@@ -5391,36 +5373,36 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-09T21:14:13.507Z"
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-09T21:14:13.507Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -5488,34 +5470,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -5555,7 +5537,7 @@
      "preco": 112.23,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1458995262",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -5563,7 +5545,7 @@
      "preco": 287.48,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1506324094",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -5571,34 +5553,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -5608,7 +5590,7 @@
     "preco": 112.23,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1458995262",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-couro-de-bode-antifuro": {
@@ -5664,34 +5646,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -5731,34 +5713,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -5825,7 +5807,7 @@
      "preco": 20,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1434332566",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -5833,34 +5815,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -5870,7 +5852,7 @@
     "preco": 20,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1434332566",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-sistema-auxiliar-12v-buckboost": {
@@ -5944,34 +5926,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -6047,7 +6029,7 @@
      "preco": 56.09,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1574356082",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -6055,7 +6037,7 @@
      "preco": 56.14,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1576051742",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -6063,7 +6045,7 @@
      "preco": 65.54,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1583824700",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -6071,34 +6053,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -6108,7 +6090,7 @@
     "preco": 56.09,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1574356082",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-sinalizacao-full-range-12-80v": {
@@ -6137,34 +6119,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -6240,7 +6222,7 @@
      "preco": 30.79,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/outros-acessorios-e-pecas-para-automoveis/buzina-automotiva-caracol-universal-12v-tipo-buzina-caminha",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -6248,7 +6230,7 @@
      "preco": 30.95,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1390346341",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -6256,7 +6238,7 @@
      "preco": 36.24,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/outros-acessorios-e-pecas-para-automoveis/buzina-caracol-especifica-fiat-12v-palio-el-edx-weekend",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -6264,7 +6246,7 @@
      "preco": 36.58,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1562553431",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -6272,7 +6254,7 @@
      "preco": 38,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/outros-acessorios-e-pecas-para-automoveis/buzina-tipo-caracol-2-terminais-12v-vto210-vw-gol-parati-saveiro",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -6280,34 +6262,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -6317,7 +6299,7 @@
     "preco": 30.79,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/outros-acessorios-e-pecas-para-automoveis/buzina-automotiva-caracol-universal-12v-tipo-buzina-caminha",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "ebike-conduites-cabos-fiacao": {
@@ -6373,7 +6355,7 @@
      "preco": 14.24,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1419306243",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -6381,7 +6363,7 @@
      "preco": 14.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1419315443",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -6389,7 +6371,7 @@
      "preco": 18.36,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1382048452",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -6397,7 +6379,7 @@
      "preco": 18.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1422610974",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -6405,7 +6387,7 @@
      "preco": 19.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1422254620",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -6413,34 +6395,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -6450,7 +6432,7 @@
     "preco": 14.24,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1419306243",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "hidraulica-manometro-63mm-20kgf-14npt": {
@@ -6515,36 +6497,36 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -6620,7 +6602,7 @@
      "preco": 38.17,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1581614876",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -6628,34 +6610,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -6665,7 +6647,7 @@
     "preco": 38.17,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1581614876",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "hidraulica-te-agua-fria-12-vs": {
@@ -6721,34 +6703,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -6824,36 +6806,36 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -6920,34 +6902,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -7317,34 +7299,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -7420,7 +7402,7 @@
      "preco": 21.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1429690416",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -7428,7 +7410,7 @@
      "preco": 29.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1583674882",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -7436,7 +7418,7 @@
      "preco": 44.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1507901062",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -7765,34 +7747,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -7802,7 +7784,7 @@
     "preco": 21.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1429690416",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-bh1750": {
@@ -8188,34 +8170,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -8282,7 +8264,7 @@
      "preco": 12.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1574211009",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -8290,7 +8272,7 @@
      "preco": 17,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1561026332",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -8298,7 +8280,7 @@
      "preco": 17.1,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1370303208",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -8627,34 +8609,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -8664,7 +8646,7 @@
     "preco": 12.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1574211009",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-jsn-sr04t": {
@@ -8720,7 +8702,7 @@
      "preco": 25.29,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1539536522",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -9049,34 +9031,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -9086,7 +9068,7 @@
     "preco": 25.29,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1539536522",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-bpw34": {
@@ -9426,34 +9408,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -9796,34 +9778,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -10185,34 +10167,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -10243,7 +10225,7 @@
      "preco": 16.41,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1481805846",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -10251,7 +10233,7 @@
      "preco": 20,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1561026728",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -10259,7 +10241,7 @@
      "preco": 26.1,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1578126312",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -10424,34 +10406,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -10461,7 +10443,7 @@
     "preco": 16.41,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1481805846",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-moc3063": {
@@ -10481,7 +10463,7 @@
      "preco": 12.42,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1561397812",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -10489,34 +10471,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -10526,7 +10508,7 @@
     "preco": 12.42,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1561397812",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-bta16": {
@@ -10546,7 +10528,7 @@
      "preco": 7.6,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1399515908",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -10554,34 +10536,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -10591,7 +10573,7 @@
     "preco": 7.6,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1399515908",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-irlz44n": {
@@ -10610,34 +10592,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -10660,7 +10642,7 @@
      "preco": 12.48,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1563286297",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -10668,7 +10650,7 @@
      "preco": 16.51,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1502046182",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -10676,7 +10658,7 @@
      "preco": 17.01,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1424227103",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -10684,7 +10666,7 @@
      "preco": 18.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1424227312",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -10692,34 +10674,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -10729,7 +10711,7 @@
     "preco": 12.48,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1563286297",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-eletrovalvula-12v": {
@@ -10749,7 +10731,7 @@
      "preco": 49.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1560865496",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -10914,34 +10896,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -10951,7 +10933,7 @@
     "preco": 49.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1560865496",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-zmpt101b": {
@@ -10970,34 +10952,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -11020,7 +11002,7 @@
      "preco": 20.34,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1372255326",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -11185,34 +11167,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -11222,7 +11204,7 @@
     "preco": 20.34,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1372255326",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-aht20-bmp280": {
@@ -11242,7 +11224,7 @@
      "preco": 12.18,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1549815192",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -11250,34 +11232,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -11287,7 +11269,7 @@
     "preco": 12.18,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1549815192",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-esp32s3-n16r8": {
@@ -11307,7 +11289,7 @@
      "preco": 30.63,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1517208018",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -11315,7 +11297,7 @@
      "preco": 44.98,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1514083169",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -11323,7 +11305,7 @@
      "preco": 47.67,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1519649010",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -11331,7 +11313,7 @@
      "preco": 53.41,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1558357002",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -11339,7 +11321,7 @@
      "preco": 53.51,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1581672360",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "buscape",
@@ -11347,7 +11329,7 @@
      "preco": 81,
      "loja": "Magazine Luiza",
      "url": "https://www.buscape.com.br/lead?oid=1583319666",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -11499,34 +11481,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -11536,7 +11518,7 @@
     "preco": 30.63,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1517208018",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-74hc595": {
@@ -11556,7 +11538,7 @@
      "preco": 18.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1573446794",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -11564,7 +11546,7 @@
      "preco": 22,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1583393632",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -11716,34 +11698,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -11753,7 +11735,7 @@
     "preco": 18.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1573446794",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-ina226": {
@@ -11800,7 +11782,7 @@
      "preco": 24.64,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1559506896",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -11808,7 +11790,7 @@
      "preco": 26.06,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1559506984",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -11816,7 +11798,7 @@
      "preco": 26.56,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1549294389",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -12145,34 +12127,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T17:35:50.283Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -12182,7 +12164,7 @@
     "preco": 24.64,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1559506896",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-fugu2-indutor-100uh": {
@@ -12202,7 +12184,7 @@
      "preco": 10.35,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1417470985",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -12210,7 +12192,7 @@
      "preco": 11.73,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1416671667",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -12218,7 +12200,7 @@
      "preco": 13.11,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1416986641",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -12226,7 +12208,7 @@
      "preco": 14.49,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1421679312",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -12234,7 +12216,7 @@
      "preco": 15.87,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1371747841",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [],
@@ -12242,34 +12224,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -12279,7 +12261,7 @@
     "preco": 10.35,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1417470985",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   },
   "estufa-fugu2-shunt-10mohm": {
@@ -12298,34 +12280,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -12348,7 +12330,7 @@
      "preco": 61.75,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=1054116623",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -12356,7 +12338,7 @@
      "preco": 159,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1428585425",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -12364,7 +12346,7 @@
      "preco": 227.24,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=1166158475",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -12372,7 +12354,7 @@
      "preco": 242.09,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1563573109",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     },
     {
      "fonte": "zoom",
@@ -12380,7 +12362,7 @@
      "preco": 269.41,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1579005758",
-     "coletadoEm": "2026-12-18T22:07:03.248Z"
+     "coletadoEm": "2026-12-19T05:23:04.358Z"
     }
    ],
    "promocoes": [
@@ -12532,34 +12514,34 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z"
     },
     "mercadolivre": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-18T22:07:03.248Z",
-     "ultimoOkEm": "2026-12-18T22:07:03.248Z"
+     "em": "2026-12-19T05:23:04.358Z",
+     "ultimoOkEm": "2026-12-19T05:23:04.358Z"
     },
     "pelando": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": null
     },
     "promobit": {
      "ok": false,
      "erro": "pulada nesta rodada: bloqueio persistente",
-     "em": "2026-12-18T22:07:03.248Z",
+     "em": "2026-12-19T05:23:04.358Z",
      "ultimoOkEm": "2026-12-14T14:22:08.142Z"
     }
    },
@@ -12569,7 +12551,7 @@
     "preco": 61.75,
     "loja": "Amazon",
     "url": "https://www.zoom.com.br/lead?oid=1054116623",
-    "coletadoEm": "2026-12-18T22:07:03.248Z"
+    "coletadoEm": "2026-12-19T05:23:04.358Z"
    }
   }
  }

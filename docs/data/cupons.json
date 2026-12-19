@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-18T23:28:20.131Z",
+ "geradoEm": "2026-12-19T05:23:04.358Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,53 +11,53 @@
      "codigo": "MELICUPONOMIA",
      "descricao": "12% OFF em compras a partir de R$99 em produtos selecionados, com desconto máximo de R$40.",
      "titulo": "Cupom Mercado Livre exclusivo oferece 12% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "MELIGARANTE15",
+     "descricao": "15% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Promo Mercado Livre com 15% de desconto utilizando cupom",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "POUPAAGORA15",
+     "descricao": "15% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Utilize cupom Mercado Livre e tenha economia de 15%",
+     "verificadoHoje": false
     },
     {
      "codigo": "MELIMAISTEMTECH",
      "descricao": "10% OFF em produtos de tecnologia selecionados, para compras a partir de R$199, limitado a R$100. Válido para assinantes Meli+.",
      "titulo": "10% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MELIACHA22",
      "descricao": "22% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Sua chance de conseguir 22% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "SOUVIP22",
      "descricao": "22% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Economize 22% com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAISOFERTAS35",
      "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Cupom Mercado Livre oferece 35% OFF em suas compras",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CUPOMNAHORA",
      "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Cupom Mercado Livre garante 25% de economia",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "OFERTASELECIONADA",
-     "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Mercado Livre oferece 25% OFF com cupom",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "ECONOMIANACOMPRA25",
-     "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Aplique cupom Mercado Livre e obtenha 25% de desconto",
      "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-18T23:28:20.131Z"
+   "em": "2026-12-19T05:23:04.358Z"
   },
   {
    "loja": "Amazon",
@@ -69,7 +69,7 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "BRINK20",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-18T23:28:20.131Z"
+   "em": "2026-12-19T05:23:04.358Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-18T23:28:20.131Z"
+   "em": "2026-12-19T05:23:04.358Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-18T23:28:20.131Z"
+   "em": "2026-12-19T05:23:04.358Z"
   },
   {
    "loja": "KaBuM",
@@ -239,24 +239,6 @@
    "alerta": false,
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
-    {
-     "codigo": "LENOVO10",
-     "descricao": "Válido para o notebook Lenovo IdeaPad Slim 3 AMD Ryzen 7 8840HS, 8GB RAM e SSD 512GB. Aplique o cupom no carrinho de compras.",
-     "titulo": "Garanta economia de 10% com cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "ARIEL10",
-     "descricao": "Válido para fontes selecionadas. Aplique o cupom no carrinho de compras.",
-     "titulo": "Cupom KaBuM! concede desconto de 10%",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "FRIOZINHO",
-     "descricao": "Válido para ar-condicionado portátil KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Economize 15% com cupom KaBuM!",
-     "verificadoHoje": true
-    },
     {
      "codigo": "HYPERX10",
      "descricao": "Válido para periféricos HyperX selecionados. Aplique o cupom no carrinho de compras.",
@@ -276,6 +258,24 @@
      "verificadoHoje": false
     },
     {
+     "codigo": "LENOVO10",
+     "descricao": "Válido para o notebook Lenovo IdeaPad Slim 3 AMD Ryzen 7 8840HS, 8GB RAM e SSD 512GB. Aplique o cupom no carrinho de compras.",
+     "titulo": "Garanta economia de 10% com cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "ARIEL10",
+     "descricao": "Válido para fontes selecionadas. Aplique o cupom no carrinho de compras.",
+     "titulo": "Cupom KaBuM! concede desconto de 10%",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "FRIOZINHO",
+     "descricao": "Válido para ar-condicionado portátil KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Economize 15% com cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "AJAZZ5",
      "descricao": "Válido para teclados Ajazz selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Use cupom KaBuM! em suas compras e ganhe 5% OFF",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-18T23:28:20.131Z"
+   "em": "2026-12-19T05:23:04.358Z"
   }
  ]
 }
