@@ -246,6 +246,11 @@
    "em": "2026-12-18T22:07:03.248Z",
    "preco": 8540.5,
    "fonte": "zoom"
+  },
+  {
+   "em": "2026-12-19T05:23:04.358Z",
+   "preco": 5590,
+   "fonte": "buscape"
   }
  ],
  "fonte-ajustavel-0-600v-2000w": [
@@ -336,6 +341,11 @@
    "em": "2026-12-18T17:44:31.337Z",
    "preco": 167.65,
    "fonte": "mercadolivre"
+  },
+  {
+   "em": "2026-12-19T05:23:04.358Z",
+   "preco": 186.92,
+   "fonte": "zoom"
   }
  ],
  "ebike-passador-shimano-8v": [
@@ -375,6 +385,11 @@
    "em": "2026-12-18T17:44:31.337Z",
    "preco": 43.9,
    "fonte": "mercadolivre"
+  },
+  {
+   "em": "2026-12-19T05:23:04.358Z",
+   "preco": 123.9,
+   "fonte": "zoom"
   }
  ],
  "ebike-cambio-dianteiro-8v": [
@@ -1197,6 +1212,11 @@
    "em": "2026-12-18T22:07:03.248Z",
    "preco": 38.38,
    "fonte": "buscape"
+  },
+  {
+   "em": "2026-12-19T05:23:04.358Z",
+   "preco": 35.19,
+   "fonte": "zoom"
   }
  ],
  "ebike-capacete-ciclismo-viseira": [
