@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-19T12:24:12.994Z",
+ "geradoEm": "2026-12-19T14:41:07.112Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -26,6 +26,12 @@
      "verificadoHoje": false
     },
     {
+     "codigo": "MELIGARANTEOFF",
+     "descricao": "10% OFF em produtos selecionados, para compras a partir de R$199, limitado a R$100. Válido para assinantes Meli+.",
+     "titulo": "Economize 10% em seu pedido com cupom Mercado Livre",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "MELIMAISTEMTECH",
      "descricao": "10% OFF em produtos de tecnologia selecionados, para compras a partir de R$199, limitado a R$100. Válido para assinantes Meli+.",
      "titulo": "10% OFF com cupom Mercado Livre",
@@ -48,16 +54,10 @@
      "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Cupom Mercado Livre oferece 35% OFF em suas compras",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "CUPOMNAHORA",
-     "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Cupom Mercado Livre garante 25% de economia",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-19T12:24:12.994Z"
+   "em": "2026-12-19T14:41:07.112Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-19T12:24:12.994Z"
+   "em": "2026-12-19T14:41:07.112Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-19T12:24:12.994Z"
+   "em": "2026-12-19T14:41:07.112Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-19T12:24:12.994Z"
+   "em": "2026-12-19T14:41:07.112Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-19T12:24:12.994Z"
+   "em": "2026-12-19T14:41:07.112Z"
   }
  ]
 }
