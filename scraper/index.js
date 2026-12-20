@@ -128,7 +128,7 @@ async function coletarProduto(produto, anterior, agora, fontes = FONTES) {
   // remove duplicatas mantendo a primeira, para a listagem não ficar redundante
   // Ao duplicar, prevalece o dado fresco: uma cópia velha (fonte pulada) não pode
   // ocupar o lugar da fresca de outra fonte com a mesma oferta.
-  const chaveOferta = (o) => `${(o.loja ?? o.fonte).toLowerCase()}|${o.preco}|${o.titulo}`;
+  const chaveOferta = (o) => `${(o.loja ?? o.fonte).toLowerCase()}|${Number(o.preco)}|${o.titulo}`;
   const porChave = new Map();
   for (const o of resultado.ofertas) {
     const k = chaveOferta(o);

@@ -22,6 +22,7 @@ export const UA_GOOGLEBOT =
 function plataformaDoUA(ua) {
   if (/Windows/.test(ua)) return '"Windows"';
   if (/Macintosh/.test(ua)) return '"macOS"';
+  if (/Android/.test(ua)) return '"Android"';
   if (/Linux/.test(ua)) return '"Linux"';
   return null;
 }
@@ -36,9 +37,15 @@ export function headersNavegador(ua) {
     "sec-fetch-site": "none",
     "upgrade-insecure-requests": "1",
   };
-  if (/Chrome\//.test(ua)) {
-    const plataforma = plataformaDoUA(ua);
-    if (plataforma) h["sec-ch-ua-platform"] = plataforma;
+  // Chrome envia os três client hints juntos, com a versão do UA. Mandar só a plataforma
+  // seria uma assinatura inconsistente, então ou vêm os três coerentes, ou nenhum.
+  const chrome = ua.match(/Chrome\/(\d+)\./);
+  const plataforma = plataformaDoUA(ua);
+  if (chrome && plataforma) {
+    const versao = chrome[1];
+    h["sec-ch-ua"] = `"Chromium";v="${versao}", "Google Chrome";v="${versao}", "Not-A.Brand";v="99"`;
+    h["sec-ch-ua-mobile"] = /Mobile|Android/.test(ua) ? "?1" : "?0";
+    h["sec-ch-ua-platform"] = plataforma;
   }
   return h;
 }

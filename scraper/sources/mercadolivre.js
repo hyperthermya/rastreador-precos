@@ -82,6 +82,25 @@ export async function paginaNoFirefox(url) {
   }
 }
 
+// Teto de acionamentos do Firefox por processo (uma rodada = um processo). Cada uso custa
+// 40 a 90 s, então sem teto uma rodada com todas as buscas barradas passa de uma hora só no ML.
+// Padrão 20; ajustável por FIREFOX_MAX_POR_RODADA. Quando o teto acaba, o erro original segue.
+let usosFirefox = 0;
+export function limiteFirefox() {
+  const v = process.env.FIREFOX_MAX_POR_RODADA;
+  if (v === undefined || v.trim() === "") return 20;
+  const n = Number(v);
+  return Number.isFinite(n) && n >= 0 ? Math.floor(n) : 20;
+}
+export function reservarFirefox(limite = limiteFirefox()) {
+  if (usosFirefox >= limite) return false;
+  usosFirefox++;
+  return true;
+}
+export function usosDoFirefox() {
+  return usosFirefox;
+}
+
 // Extrai anúncios da página de busca do Mercado Livre. Função pura (testável).
 export function parseMercadoLivre(html) {
   if (html.includes("suspicious-traffic")) return { erro: "bloqueado (verificação anti-robô)" };
@@ -139,8 +158,12 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
           validar: (h) => parseMercadoLivre(h).erro ?? null,
         });
       } catch (e) {
-        // HTTP barrado de qualquer forma (verificação, página sem cards, 403): tenta o Firefox
+        // HTTP barrado de qualquer forma (verificação, página sem cards, 403): tenta o Firefox,
+        // respeitando o teto da rodada
         if (!process.env.FIREFOX_PATH) throw e;
+        if (!reservarFirefox()) {
+          throw new Error(`teto de Firefox atingido (${limiteFirefox()}): ${e.message}`);
+        }
         html = await paginaNoFirefox(url.split("#")[0]);
       }
       const r = parseMercadoLivre(html);
