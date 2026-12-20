@@ -32,3 +32,28 @@ test("FIREFOX_MAX_POR_RODADA=0 desliga o fallback", () => {
   if (antigo === undefined) delete process.env.FIREFOX_MAX_POR_RODADA;
   else process.env.FIREFOX_MAX_POR_RODADA = antigo;
 });
+
+const EDGE = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 Edg/137.0.0.0";
+const GOOGLEBOT = "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Googlebot/2.1; +http://www.google.com/bot.html) Chrome/137.0.0.0 Safari/537.36";
+const TABLET = "Mozilla/5.0 (Linux; Android 10; SM-T870) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36";
+
+test("Edge recebe a marca Microsoft Edge", () => {
+  assert.match(headersNavegador(EDGE)["sec-ch-ua"], /"Microsoft Edge";v="137"/);
+});
+
+test("Googlebot não recebe client hints", () => {
+  const h = headersNavegador(GOOGLEBOT);
+  assert.equal("sec-ch-ua" in h, false);
+});
+
+test("tablet Android não é reportado como mobile", () => {
+  assert.equal(headersNavegador(TABLET)["sec-ch-ua-mobile"], "?0");
+});
+
+test("FIREFOX_MAX_POR_RODADA negativo = sem teto", () => {
+  const antigo = process.env.FIREFOX_MAX_POR_RODADA;
+  process.env.FIREFOX_MAX_POR_RODADA = "-1";
+  assert.equal(limiteFirefox(), Infinity);
+  if (antigo === undefined) delete process.env.FIREFOX_MAX_POR_RODADA;
+  else process.env.FIREFOX_MAX_POR_RODADA = antigo;
+});

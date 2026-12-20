@@ -23,6 +23,7 @@ function plataformaDoUA(ua) {
   if (/Windows/.test(ua)) return '"Windows"';
   if (/Macintosh/.test(ua)) return '"macOS"';
   if (/Android/.test(ua)) return '"Android"';
+  if (/CrOS/.test(ua)) return '"Chrome OS"';
   if (/Linux/.test(ua)) return '"Linux"';
   return null;
 }
@@ -39,12 +40,15 @@ export function headersNavegador(ua) {
   };
   // Chrome envia os três client hints juntos, com a versão do UA. Mandar só a plataforma
   // seria uma assinatura inconsistente, então ou vêm os três coerentes, ou nenhum.
+  // Googlebot não envia client hints; Edge usa a marca "Microsoft Edge" além de Chromium.
   const chrome = ua.match(/Chrome\/(\d+)\./);
   const plataforma = plataformaDoUA(ua);
-  if (chrome && plataforma) {
+  if (chrome && plataforma && !/Googlebot/.test(ua)) {
     const versao = chrome[1];
-    h["sec-ch-ua"] = `"Chromium";v="${versao}", "Google Chrome";v="${versao}", "Not-A.Brand";v="99"`;
-    h["sec-ch-ua-mobile"] = /Mobile|Android/.test(ua) ? "?1" : "?0";
+    const marca = /Edg\//.test(ua) ? "Microsoft Edge" : "Google Chrome";
+    // ordem e marca GREASE conforme o revisor (Chrome 137); não verificado para outras versões
+    h["sec-ch-ua"] = `"${marca}";v="${versao}", "Chromium";v="${versao}", "Not/A)Brand";v="24"`;
+    h["sec-ch-ua-mobile"] = /Mobile/.test(ua) ? "?1" : "?0";
     h["sec-ch-ua-platform"] = plataforma;
   }
   return h;

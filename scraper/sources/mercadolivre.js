@@ -52,7 +52,8 @@ function parseNordic(html) {
         loja: "Mercado Livre",
         titulo: decodificarEntidades(titulo),
         preco,
-        url: `https://${url}`,
+        // a URL pode vir com ou sem esquema; sem o teste, https:// seria colado duas vezes
+        url: /^https?:\/\//.test(url) ? url : `https://${url}`,
       });
     }
   }
@@ -74,6 +75,7 @@ export async function paginaNoFirefox(url) {
   });
   try {
     const page = await browser.newPage();
+    await page.setExtraHTTPHeaders({ "Accept-Language": "pt-BR,pt;q=0.9" });
     await page.goto(url, { waitUntil: "load", timeout: 60000 });
     await new Promise((r) => setTimeout(r, 6000));
     return await page.content();
@@ -90,7 +92,13 @@ export function limiteFirefox() {
   const v = process.env.FIREFOX_MAX_POR_RODADA;
   if (v === undefined || v.trim() === "") return 20;
   const n = Number(v);
-  return Number.isFinite(n) && n >= 0 ? Math.floor(n) : 20;
+  if (Number.isNaN(n)) return 20;
+  if (n < 0) return Infinity; // negativo = sem teto
+  return Math.floor(n);
+}
+// Devolve o slot quando a tentativa do Firefox falha antes de render (não queima cota à toa).
+export function devolverFirefox() {
+  if (usosFirefox > 0) usosFirefox--;
 }
 export function reservarFirefox(limite = limiteFirefox()) {
   if (usosFirefox >= limite) return false;
@@ -161,10 +169,16 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
         // HTTP barrado de qualquer forma (verificação, página sem cards, 403): tenta o Firefox,
         // respeitando o teto da rodada
         if (!process.env.FIREFOX_PATH) throw e;
-        if (!reservarFirefox()) {
-          throw new Error(`teto de Firefox atingido (${limiteFirefox()}): ${e.message}`);
+        const limite = limiteFirefox();
+        if (!reservarFirefox(limite)) {
+          throw new Error(`teto de Firefox atingido (${usosDoFirefox()}/${limite}): ${e.message}`);
         }
-        html = await paginaNoFirefox(url.split("#")[0]);
+        try {
+          html = await paginaNoFirefox(url.split("#")[0]);
+        } catch (e2) {
+          devolverFirefox();
+          throw new Error(`${e.message}; firefox: ${e2.message}`);
+        }
       }
       const r = parseMercadoLivre(html);
       if (r.erro) throw new Error(r.erro);

@@ -125,10 +125,12 @@ async function coletarProduto(produto, anterior, agora, fontes = FONTES) {
   }
 
   // Zoom e Buscapé (mesmo grupo) frequentemente repetem a mesma oferta loja+preço;
-  // remove duplicatas mantendo a primeira, para a listagem não ficar redundante
+  // remove duplicatas; entre cópias da mesma oferta, mantém a fresca (ver chaveOferta)
   // Ao duplicar, prevalece o dado fresco: uma cópia velha (fonte pulada) não pode
   // ocupar o lugar da fresca de outra fonte com a mesma oferta.
-  const chaveOferta = (o) => `${(o.loja ?? o.fonte).toLowerCase()}|${Number(o.preco)}|${o.titulo}`;
+  // String(preco): 1234.5 e "1234.5" geram a mesma chave; Number() daria NaN para "1.299,90"
+  const chaveOferta = (o) =>
+    `${String(o.loja ?? o.fonte).trim().toLowerCase()}|${String(o.preco ?? "").trim()}|${String(o.titulo).trim().toLowerCase()}`;
   const porChave = new Map();
   for (const o of resultado.ofertas) {
     const k = chaveOferta(o);
