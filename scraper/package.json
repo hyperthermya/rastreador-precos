@@ -8,7 +8,7 @@
   "scripts": {
     "collect": "node index.js",
     "collect:aliexpress": "node aliexpress-run.mjs",
-    "test": "node --test test/parsers.test.js test/alert.test.js test/disjuntor.test.js test/aliexpress-origem.test.js"
+    "test": "node --test test/parsers.test.js test/alert.test.js test/disjuntor.test.js test/aliexpress-origem.test.js test/dedup-e-cabecalhos.test.js"
   },
   "dependencies": {
     "exceljs": "^4.4.0",

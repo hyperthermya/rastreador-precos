@@ -126,14 +126,16 @@ async function coletarProduto(produto, anterior, agora, fontes = FONTES) {
 
   // Zoom e Buscapé (mesmo grupo) frequentemente repetem a mesma oferta loja+preço;
   // remove duplicatas mantendo a primeira, para a listagem não ficar redundante
+  // Ao duplicar, prevalece o dado fresco: uma cópia velha (fonte pulada) não pode
+  // ocupar o lugar da fresca de outra fonte com a mesma oferta.
   const chaveOferta = (o) => `${(o.loja ?? o.fonte).toLowerCase()}|${o.preco}|${o.titulo}`;
-  const vistasOfertas = new Set();
-  resultado.ofertas = resultado.ofertas.filter((o) => {
+  const porChave = new Map();
+  for (const o of resultado.ofertas) {
     const k = chaveOferta(o);
-    if (vistasOfertas.has(k)) return false;
-    vistasOfertas.add(k);
-    return true;
-  });
+    const atual = porChave.get(k);
+    if (!atual || (atual.desatualizado && !o.desatualizado)) porChave.set(k, o);
+  }
+  resultado.ofertas = [...porChave.values()];
 
   // melhor oferta: lojas diretas + promoções do Promobit com preço estruturado,
   // sempre dentro da faixa de preço plausível; prefere dado fresco, mas cai para o

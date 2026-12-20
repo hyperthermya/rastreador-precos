@@ -17,17 +17,30 @@ export const UAS_DESKTOP = [
 export const UA_GOOGLEBOT =
   "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Googlebot/2.1; +http://www.google.com/bot.html) Chrome/137.0.0.0 Safari/537.36";
 
+// Plataforma (client hint) derivada do próprio UA, para não misturar Firefox com
+// "Windows" ou marcas de Chrome. Só Chrome/Edge enviam sec-ch-ua*; Firefox não envia.
+function plataformaDoUA(ua) {
+  if (/Windows/.test(ua)) return '"Windows"';
+  if (/Macintosh/.test(ua)) return '"macOS"';
+  if (/Linux/.test(ua)) return '"Linux"';
+  return null;
+}
+
 export function headersNavegador(ua) {
-  return {
+  const h = {
     "User-Agent": ua,
     Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
     "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8",
-    "sec-ch-ua-platform": '"Windows"',
     "sec-fetch-dest": "document",
     "sec-fetch-mode": "navigate",
     "sec-fetch-site": "none",
     "upgrade-insecure-requests": "1",
   };
+  if (/Chrome\//.test(ua)) {
+    const plataforma = plataformaDoUA(ua);
+    if (plataforma) h["sec-ch-ua-platform"] = plataforma;
+  }
+  return h;
 }
 
 // Busca uma URL com tentativas e backoff. Lança erro se todas falharem.
