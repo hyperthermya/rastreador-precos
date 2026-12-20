@@ -40,7 +40,10 @@ function parseNordic(html) {
     }
     for (const card of texto.split('"polycard":{').slice(1)) {
       // aceita um nível de objeto aninhado antes de "url" (um regex [^}]* parava no primeiro })
-      const url = (card.match(/"metadata":\{(?:[^{}]|\{[^{}]*\})*?"url":"([^"]+)"/) || [])[1];
+      // extrai o objeto "metadata" contando chaves (respeitando strings), sem limite de aninhamento
+      const mi = card.indexOf('"metadata":{');
+      const objMeta = mi >= 0 ? objetoEm(card, mi + '"metadata":'.length) : null;
+      const url = objMeta ? (objMeta.match(/"url":"([^"]+)"/) || [])[1] : undefined;
       const tituloBruto = (card.match(/"type":"title","id":"title","title":\{"text":"((?:[^"\\]|\\.)*)"/) || [])[1];
       const preco = Number((card.match(/"current_price":\{"value":([\d.]+)/) || [])[1]);
       if (!url || !tituloBruto || !(preco > 0)) continue;
@@ -54,7 +57,7 @@ function parseNordic(html) {
         titulo: decodificarEntidades(titulo),
         preco,
         // a URL pode vir com ou sem esquema; sem o teste, https:// seria colado duas vezes
-        url: /^https?:\/\//.test(url) ? url : `https://${url}`,
+        url: urlNordic(url),
       });
     }
   }
@@ -67,13 +70,20 @@ function parseNordic(html) {
 // erro de bloqueio segue como antes. Um perfil novo e vazio é usado a cada página:
 // sem cookies, sem login e sem trocar identidade para contornar a verificação.
 export async function paginaNoFirefox(url) {
-  const browser = await puppeteer.launch({
-    browser: "firefox",
-    headless: true,
-    executablePath: process.env.FIREFOX_PATH,
-    args: ["--no-remote"],
-    timeout: 90000,
-  });
+  let browser;
+  try {
+    browser = await puppeteer.launch({
+      browser: "firefox",
+      headless: true,
+      executablePath: process.env.FIREFOX_PATH,
+      args: ["--no-remote"],
+      timeout: 90000,
+    });
+  } catch (e) {
+    // o navegador nem abriu: nada foi usado, então o slot volta
+    devolverFirefox();
+    throw e;
+  }
   try {
     const page = await browser.newPage();
     await page.setExtraHTTPHeaders({ "Accept-Language": "pt-BR,pt;q=0.9" });
@@ -97,7 +107,8 @@ export function limiteFirefox() {
   if (n < 0) return Infinity; // negativo = sem teto
   return Math.floor(n);
 }
-// Devolve o slot quando a tentativa do Firefox falha antes de render (não queima cota à toa).
+// Devolve o slot só quando o navegador nem abriu. Timeout de página conta como uso: senão o teto
+// deixaria de limitar justamente quando o Firefox está lento ou quebrado.
 export function devolverFirefox() {
   if (usosFirefox > 0) usosFirefox--;
 }
@@ -108,6 +119,30 @@ export function reservarFirefox(limite = limiteFirefox()) {
 }
 export function usosDoFirefox() {
   return usosFirefox;
+}
+
+// Objeto JSON que começa em texto[i] == "{", respeitando strings e escapes. null se não fechar.
+function objetoEm(texto, i) {
+  let prof = 0;
+  let emStr = false;
+  for (let k = i; k < texto.length; k++) {
+    const c = texto[k];
+    if (emStr) {
+      if (c === "\\") k++;
+      else if (c === '"') emStr = false;
+    } else if (c === '"') emStr = true;
+    else if (c === "{") prof++;
+    else if (c === "}" && --prof === 0) return texto.slice(i, k + 1);
+  }
+  return null;
+}
+
+// URL do card Nordic: com esquema, protocolo relativo, caminho absoluto ou sem esquema.
+function urlNordic(u) {
+  if (/^https?:\/\//.test(u)) return u;
+  if (u.startsWith("//")) return "https:" + u;
+  if (u.startsWith("/")) return "https://www.mercadolivre.com.br" + u;
+  return "https://" + u;
 }
 
 // Extrai anúncios da página de busca do Mercado Livre. Função pura (testável).
@@ -156,6 +191,7 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
   for (const url of urls) {
     try {
       let html;
+      let viaFirefox = false;
       try {
         html = await fetchComRetry(url.split("#")[0], {
           tentativas: 4,
@@ -174,15 +210,17 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
         if (!reservarFirefox(limite)) {
           throw new Error(`teto de Firefox atingido (${usosDoFirefox()}/${limite}): ${e.message}`);
         }
+        console.log(`ml firefox ${usosDoFirefox()}/${limite} ${produto.id ?? produto.nome}`);
+        viaFirefox = true;
         try {
           html = await paginaNoFirefox(url.split("#")[0]);
         } catch (e2) {
-          devolverFirefox();
-          throw new Error(`${e.message}; firefox: ${e2.message}`);
+          throw new Error(`${e.message}; firefox: ${e2.message}`, { cause: e2 });
         }
       }
       const r = parseMercadoLivre(html);
-      if (r.erro) throw new Error(r.erro);
+      // erro vindo do HTML do Firefox ganha prefixo: no log, bloqueio do Firefox não se confunde com o do HTTP
+      if (r.erro) throw new Error(viaFirefox ? `firefox: ${r.erro}` : r.erro);
       anuncios.push(...r.anuncios);
     } catch (e) {
       erros.push(e);

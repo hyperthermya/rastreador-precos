@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { headersNavegador } from "../lib.js";
-import { limiteFirefox, reservarFirefox } from "../sources/mercadolivre.js";
+import { limiteFirefox, reservarFirefox, devolverFirefox, usosDoFirefox } from "../sources/mercadolivre.js";
 
 const CHROME_WIN = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36";
 const FIREFOX = "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0";
@@ -56,4 +56,24 @@ test("FIREFOX_MAX_POR_RODADA negativo = sem teto", () => {
   assert.equal(limiteFirefox(), Infinity);
   if (antigo === undefined) delete process.env.FIREFOX_MAX_POR_RODADA;
   else process.env.FIREFOX_MAX_POR_RODADA = antigo;
+});
+
+test("Chrome 136 (sem valor GREASE verificado) não recebe hints", () => {
+  const h = headersNavegador("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36");
+  assert.equal("sec-ch-ua" in h, false);
+});
+
+test("EdgA (Edge Android) recebe a marca Microsoft Edge", () => {
+  const h = headersNavegador("Mozilla/5.0 (Linux; Android 10; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36 EdgA/137.0.0.0");
+  assert.match(h["sec-ch-ua"], /"Microsoft Edge";v="137"/);
+});
+
+test("devolverFirefox devolve um slot (caso de falha ao abrir o navegador)", () => {
+  const antes = usosDoFirefox();
+  assert.equal(reservarFirefox(1), true);
+  assert.equal(reservarFirefox(1), false);
+  devolverFirefox();
+  assert.equal(reservarFirefox(1), true);
+  devolverFirefox();
+  assert.equal(usosDoFirefox(), antes);
 });

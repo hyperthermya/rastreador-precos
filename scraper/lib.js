@@ -43,10 +43,11 @@ export function headersNavegador(ua) {
   // Googlebot não envia client hints; Edge usa a marca "Microsoft Edge" além de Chromium.
   const chrome = ua.match(/Chrome\/(\d+)\./);
   const plataforma = plataformaDoUA(ua);
-  if (chrome && plataforma && !/Googlebot/.test(ua)) {
+  // só Chrome 137: a marca GREASE e a ordem mudam por versão. Para as outras versões do pool
+  // (ex.: 136) não há valor verificado, então não se envia hint nenhum (ver 6, D27).
+  if (chrome && chrome[1] === "137" && plataforma && !/Googlebot/.test(ua)) {
     const versao = chrome[1];
-    const marca = /Edg\//.test(ua) ? "Microsoft Edge" : "Google Chrome";
-    // ordem e marca GREASE conforme o revisor (Chrome 137); não verificado para outras versões
+    const marca = /Edg(?:A)?\//.test(ua) ? "Microsoft Edge" : "Google Chrome";
     h["sec-ch-ua"] = `"${marca}";v="${versao}", "Chromium";v="${versao}", "Not/A)Brand";v="24"`;
     h["sec-ch-ua-mobile"] = /Mobile/.test(ua) ? "?1" : "?0";
     h["sec-ch-ua-platform"] = plataforma;
