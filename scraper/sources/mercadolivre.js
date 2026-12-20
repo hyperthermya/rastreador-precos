@@ -1,3 +1,4 @@
+import puppeteer from "puppeteer";
 import {
   UA_GOOGLEBOT,
   UAS_DESKTOP,
@@ -58,6 +59,29 @@ function parseNordic(html) {
   return anuncios;
 }
 
+// Quando o HTTP é barrado (verificação anti-robô, página sem cards), a página é lida por um Firefox
+// controlado (Puppeteer/BiDi), que carrega a busca como um navegador comum.
+// Só ativo com FIREFOX_PATH definido (caminho do executável do Firefox). Sem ele, o
+// erro de bloqueio segue como antes. Um perfil novo e vazio é usado a cada página:
+// sem cookies, sem login e sem trocar identidade para contornar a verificação.
+export async function paginaNoFirefox(url) {
+  const browser = await puppeteer.launch({
+    browser: "firefox",
+    headless: true,
+    executablePath: process.env.FIREFOX_PATH,
+    args: ["--no-remote"],
+    timeout: 90000,
+  });
+  try {
+    const page = await browser.newPage();
+    await page.goto(url, { waitUntil: "load", timeout: 60000 });
+    await new Promise((r) => setTimeout(r, 6000));
+    return await page.content();
+  } finally {
+    await browser.close().catch(() => {});
+  }
+}
+
 // Extrai anúncios da página de busca do Mercado Livre. Função pura (testável).
 export function parseMercadoLivre(html) {
   if (html.includes("suspicious-traffic")) return { erro: "bloqueado (verificação anti-robô)" };
@@ -103,15 +127,22 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
   const erros = [];
   for (const url of urls) {
     try {
-      const html = await fetchComRetry(url.split("#")[0], {
-        tentativas: 4,
-        headers: (tentativa) => ({
-          "User-Agent": uaPorTentativa(tentativa),
-          Accept: "text/html,*/*",
-          "Accept-Language": "pt-BR,pt;q=0.9",
-        }),
-        validar: (h) => parseMercadoLivre(h).erro ?? null,
-      });
+      let html;
+      try {
+        html = await fetchComRetry(url.split("#")[0], {
+          tentativas: 4,
+          headers: (tentativa) => ({
+            "User-Agent": uaPorTentativa(tentativa),
+            Accept: "text/html,*/*",
+            "Accept-Language": "pt-BR,pt;q=0.9",
+          }),
+          validar: (h) => parseMercadoLivre(h).erro ?? null,
+        });
+      } catch (e) {
+        // HTTP barrado de qualquer forma (verificação, página sem cards, 403): tenta o Firefox
+        if (!process.env.FIREFOX_PATH) throw e;
+        html = await paginaNoFirefox(url.split("#")[0]);
+      }
       const r = parseMercadoLivre(html);
       if (r.erro) throw new Error(r.erro);
       anuncios.push(...r.anuncios);
