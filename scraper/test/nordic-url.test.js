@@ -44,3 +44,25 @@ test("Nordic: URL relativa, protocolo relativo e caminho absoluto", () => {
     assert.equal(parseMercadoLivre(paginaNordic([card(entrada)])).anuncios[0].url, saida, entrada);
   }
 });
+
+test("Nordic (F2): link é o de metadata.url, não a imagem de um objeto aninhado", () => {
+  const c = `{"metadata":{"picture":{"url":"https://http2.mlstatic.com/x.jpg"},"url":"www.mercadolivre.com.br/amp-p2/up/MLB9"},"type":"title","id":"title","title":{"text":"Amp"},"current_price":{"value":10}}`;
+  assert.equal(parseMercadoLivre(paginaNordic([c])).anuncios[0].url, "https://www.mercadolivre.com.br/amp-p2/up/MLB9");
+});
+
+test("Nordic (F5): esquema que não é host (javascript:) descarta o card", () => {
+  const c = `{"metadata":{"url":"javascript:void(0)"},"type":"title","id":"title","title":{"text":"Amp"},"current_price":{"value":10}}`;
+  const r = parseMercadoLivre(paginaNordic([c]));
+  assert.equal((r.anuncios ?? []).length, 0);
+});
+
+test("Nordic (F3): anuncioId do card separa vendedores mesmo sem MLB na URL", async () => {
+  const { chaveOferta } = await import("../index.js");
+  const card = (id, url) => `{"metadata":{"id":"${id}","url":"${url}"},"type":"title","id":"title","title":{"text":"Amp"},"current_price":{"value":199.9}}`;
+  const r = parseMercadoLivre(paginaNordic([
+    card("MLB5551", "www.mercadolivre.com.br/redirect?u=x"),
+    card("MLB5552", "www.mercadolivre.com.br/redirect?u=y"),
+  ]));
+  assert.equal(r.anuncios.length, 2);
+  assert.notEqual(chaveOferta(r.anuncios[0]), chaveOferta(r.anuncios[1]));
+});

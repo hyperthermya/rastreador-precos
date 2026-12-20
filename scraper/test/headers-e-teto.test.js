@@ -77,3 +77,10 @@ test("devolverFirefox devolve um slot (caso de falha ao abrir o navegador)", () 
   devolverFirefox();
   assert.equal(usosDoFirefox(), antes);
 });
+
+test("pool tem 4 identidades; a primeira tentativa é Firefox e nenhuma se repete em 4 tentativas", async () => {
+  const { UAS_DESKTOP } = await import("../lib.js");
+  assert.equal(UAS_DESKTOP.length, 4);
+  assert.match(UAS_DESKTOP[0], /Firefox/);
+  assert.equal(new Set(UAS_DESKTOP).size, 4);
+});

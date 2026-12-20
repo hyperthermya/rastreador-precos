@@ -43,10 +43,13 @@ function parseNordic(html) {
       // extrai o objeto "metadata" contando chaves (respeitando strings), sem limite de aninhamento
       const mi = card.indexOf('"metadata":{');
       const objMeta = mi >= 0 ? objetoEm(card, mi + '"metadata":'.length) : null;
-      const url = objMeta ? (objMeta.match(/"url":"([^"]+)"/) || [])[1] : undefined;
+      // só chaves do primeiro nível de metadata: "url" de dentro de picture/tracking não é o anúncio
+      const url = objMeta ? valorDeNivelUm(objMeta, "url") : undefined;
+      const anuncioId = objMeta ? valorDeNivelUm(objMeta, "id") : undefined;
       const tituloBruto = (card.match(/"type":"title","id":"title","title":\{"text":"((?:[^"\\]|\\.)*)"/) || [])[1];
       const preco = Number((card.match(/"current_price":\{"value":([\d.]+)/) || [])[1]);
-      if (!url || !tituloBruto || !(preco > 0)) continue;
+      const link = urlNordic(url);
+      if (!link || !tituloBruto || !(preco > 0)) continue;
       let titulo = tituloBruto;
       try {
         titulo = JSON.parse(`"${tituloBruto}"`);
@@ -56,8 +59,9 @@ function parseNordic(html) {
         loja: "Mercado Livre",
         titulo: decodificarEntidades(titulo),
         preco,
-        // a URL pode vir com ou sem esquema; sem o teste, https:// seria colado duas vezes
-        url: urlNordic(url),
+        url: link,
+        // ID do anúncio (MLB...) do próprio card: identidade do vendedor, independe da URL
+        anuncioId: /^MLBU?\d+$/.test(anuncioId ?? "") ? anuncioId : undefined,
       });
     }
   }
@@ -93,7 +97,7 @@ export async function paginaNoFirefox(url) {
     await page
       .waitForFunction(
         () => /polycard|ui-search-layout__item|suspicious-traffic|requires JavaScript/.test(document.documentElement.outerHTML),
-        { timeout: 15000 }
+        { timeout: 15000, polling: 500 }
       )
       .catch(() => new Promise((r) => setTimeout(r, 6000)));
     return await page.content();
@@ -144,12 +148,40 @@ function objetoEm(texto, i) {
   return null;
 }
 
-// URL do card Nordic: com esquema, protocolo relativo, caminho absoluto ou sem esquema.
+// Valor de uma chave do primeiro nível de um objeto JSON (ignora chaves de níveis mais fundos e strings).
+function valorDeNivelUm(obj, chave) {
+  const alvo = `"${chave}":"`;
+  let prof = 0;
+  let emStr = false;
+  for (let k = 0; k < obj.length; k++) {
+    const c = obj[k];
+    if (emStr) {
+      if (c === "\\") k++;
+      else if (c === '"') emStr = false;
+      continue;
+    }
+    if (c === '"') {
+      if (prof === 1 && obj.startsWith(alvo, k)) {
+        const ini = k + alvo.length;
+        const fim = obj.indexOf('"', ini);
+        return fim < 0 ? undefined : obj.slice(ini, fim);
+      }
+      emStr = true;
+    } else if (c === "{") prof++;
+    else if (c === "}") prof--;
+  }
+  return undefined;
+}
+
+// URL do card Nordic: com esquema, protocolo relativo, caminho absoluto ou sem esquema de host.
+// Devolve null se não for uma URL de host (ex.: "javascript:..."), e o card é descartado.
 function urlNordic(u) {
+  if (!u) return null;
   if (/^https?:\/\//.test(u)) return u;
   if (u.startsWith("//")) return "https:" + u;
   if (u.startsWith("/")) return "https://www.mercadolivre.com.br" + u;
-  return "https://" + u;
+  if (/^[\w.-]+\.[a-z]{2,}(\/|$)/i.test(u)) return "https://" + u;
+  return null;
 }
 
 // Extrai anúncios da página de busca do Mercado Livre. Função pura (testável).
