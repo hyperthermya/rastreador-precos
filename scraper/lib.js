@@ -9,9 +9,9 @@ try {
 
 export const UAS_DESKTOP = [
   "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0",
-  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
-  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
-  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
 ];
 
 export const UA_GOOGLEBOT =
@@ -28,6 +28,14 @@ function plataformaDoUA(ua) {
   return null;
 }
 
+// sec-ch-ua de Chrome 159 REAL, capturado com google-chrome headless em servidor local
+// (ordem: Google Chrome, Not/A)Brand, Chromium). A marca GREASE e a ordem mudam por major, então
+// só as majors listadas aqui recebem hints. Outras versões não recebem nenhum (valor errado é
+// pior que ausência). Assumido: a mesma major tem a mesma trinca em Windows/macOS/Linux.
+const GREASE_POR_MAJOR = {
+  159: '"Google Chrome";v="159", "Not/A)Brand";v="8", "Chromium";v="159"',
+};
+
 export function headersNavegador(ua) {
   const h = {
     "User-Agent": ua,
@@ -38,19 +46,18 @@ export function headersNavegador(ua) {
     "sec-fetch-site": "none",
     "upgrade-insecure-requests": "1",
   };
-  // Chrome envia os três client hints juntos, com a versão do UA. Mandar só a plataforma
-  // seria uma assinatura inconsistente, então ou vêm os três coerentes, ou nenhum.
-  // Googlebot não envia client hints; Edge usa a marca "Microsoft Edge" além de Chromium.
+  // Chrome envia os três client hints juntos, coerentes com a versão do UA. Googlebot não envia.
   const chrome = ua.match(/Chrome\/(\d+)\./);
   const plataforma = plataformaDoUA(ua);
-  // só Chrome 137: a marca GREASE e a ordem mudam por versão. Para as outras versões do pool
-  // (ex.: 136) não há valor verificado, então não se envia hint nenhum (ver 6, D27).
-  if (chrome && chrome[1] === "137" && plataforma && !/Googlebot/.test(ua)) {
+  if (chrome && GREASE_POR_MAJOR[chrome[1]] && plataforma && !/Googlebot/.test(ua)) {
     const versao = chrome[1];
-    const marca = /Edg(?:A)?\//.test(ua) ? "Microsoft Edge" : "Google Chrome";
-    h["sec-ch-ua"] = `"${marca}";v="${versao}", "Chromium";v="${versao}", "Not/A)Brand";v="24"`;
-    h["sec-ch-ua-mobile"] = /Mobile/.test(ua) ? "?1" : "?0";
-    h["sec-ch-ua-platform"] = plataforma;
+    const marca = /Edg(?:A)?\//.test(ua) ? "Microsoft Edge" : null;
+    // Edge não foi capturado: sem marca verificada, não envia hints para Edge
+    if (!marca) {
+      h["sec-ch-ua"] = GREASE_POR_MAJOR[versao];
+      h["sec-ch-ua-mobile"] = /Mobile/.test(ua) ? "?1" : "?0";
+      h["sec-ch-ua-platform"] = plataforma;
+    }
   }
   return h;
 }

@@ -183,6 +183,12 @@
         "sensor de torque substituicao",
         "500w",
         "500 w",
+        "350w",
+        "350 w",
+        "1000w",
+        "1000 w",
+        "1500w",
+        "1500 w",
         "tsdz2"
       ],
       "precoAlvo": 2500,
