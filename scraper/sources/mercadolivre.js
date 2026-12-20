@@ -39,7 +39,8 @@ function parseNordic(html) {
       continue;
     }
     for (const card of texto.split('"polycard":{').slice(1)) {
-      const url = (card.match(/"metadata":\{[^}]*?"url":"([^"]+)"/) || [])[1];
+      // aceita um nível de objeto aninhado antes de "url" (um regex [^}]* parava no primeiro })
+      const url = (card.match(/"metadata":\{(?:[^{}]|\{[^{}]*\})*?"url":"([^"]+)"/) || [])[1];
       const tituloBruto = (card.match(/"type":"title","id":"title","title":\{"text":"((?:[^"\\]|\\.)*)"/) || [])[1];
       const preco = Number((card.match(/"current_price":\{"value":([\d.]+)/) || [])[1]);
       if (!url || !tituloBruto || !(preco > 0)) continue;
