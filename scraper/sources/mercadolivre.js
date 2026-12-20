@@ -18,9 +18,51 @@ function uaPorTentativa(tentativa) {
   return UAS_DESKTOP[(tentativa - 1) % UAS_DESKTOP.length];
 }
 
+// Layout "Nordic" (2026-11): os anúncios vêm como JSON dentro de
+// `_n.ctx.s["nr"].q("...")`, um card por `"polycard":{...}`, sem as classes
+// `ui-search-layout__item` do layout antigo.
+function parseNordic(html) {
+  const marcador = '_n.ctx.s["nr"].q("';
+  const anuncios = [];
+  let pos = 0;
+  for (;;) {
+    const ini = html.indexOf(marcador, pos);
+    if (ini < 0) break;
+    let j = ini + marcador.length;
+    while (html[j] !== '"' && j < html.length) j += html[j] === "\\" ? 2 : 1;
+    pos = j;
+    let texto;
+    try {
+      texto = JSON.parse(`"${html.slice(ini + marcador.length, j)}"`);
+    } catch {
+      continue;
+    }
+    for (const card of texto.split('"polycard":{').slice(1)) {
+      const url = (card.match(/"metadata":\{[^}]*?"url":"([^"]+)"/) || [])[1];
+      const tituloBruto = (card.match(/"type":"title","id":"title","title":\{"text":"((?:[^"\\]|\\.)*)"/) || [])[1];
+      const preco = Number((card.match(/"current_price":\{"value":([\d.]+)/) || [])[1]);
+      if (!url || !tituloBruto || !(preco > 0)) continue;
+      let titulo = tituloBruto;
+      try {
+        titulo = JSON.parse(`"${tituloBruto}"`);
+      } catch {}
+      anuncios.push({
+        fonte: "mercadolivre",
+        loja: "Mercado Livre",
+        titulo: decodificarEntidades(titulo),
+        preco,
+        url: `https://${url}`,
+      });
+    }
+  }
+  return anuncios;
+}
+
 // Extrai anúncios da página de busca do Mercado Livre. Função pura (testável).
 export function parseMercadoLivre(html) {
   if (html.includes("suspicious-traffic")) return { erro: "bloqueado (verificação anti-robô)" };
+  const nordic = parseNordic(html);
+  if (nordic.length > 0) return { anuncios: nordic };
   if (html.includes("micro-landing") || html.includes("requires JavaScript")) {
     return { erro: "bloqueado (página exige JavaScript)" };
   }
