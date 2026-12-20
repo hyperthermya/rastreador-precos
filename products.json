@@ -2033,16 +2033,40 @@
       ]
     },
     {
-      "id": "estufa-painel-solar-80w",
+      "id": "estufa-painel-solar-30w",
       "grupo": "Estufa",
       "subgrupo": "Energia solar",
-      "nome": "Painel Solar 80W 18-20V (carga banco 48Ah via Fugu2)",
-      "palavrasChave": "painel solar 80w 18v",
-      "precoAlvo": 150,
-      "precoMin": 60,
-      "precoMax": 300,
+      "nome": "Painel Solar até 30W 12V (carga bateria 7Ah via Fugu2)",
+      "palavrasChave": "painel solar 30w 12v",
+      "termosProibidos": [
+        "kit",
+        "lanterna",
+        "luminaria",
+        "poste",
+        "refletor",
+        "carregador portatil"
+      ],
+      "precoAlvo": 100,
+      "precoMin": 35,
+      "precoMax": 220,
       "aliexpress": true,
-      "aliexpressBusca": "80W solar panel 18V monocrystalline"
+      "aliexpressBusca": "30W solar panel 12V 18V monocrystalline"
+    },
+    {
+      "id": "estufa-bateria-chumbo-12v-7ah",
+      "grupo": "Estufa",
+      "subgrupo": "Energia solar",
+      "nome": "Bateria chumbo-ácido selada 12V 7Ah (moto/estacionária, estufa)",
+      "palavrasChave": "bateria selada 12v 7ah",
+      "termosProibidos": [
+        "nobreak",
+        "lanterna",
+        "brinquedo",
+        "carregador"
+      ],
+      "precoAlvo": 60,
+      "precoMin": 30,
+      "precoMax": 160
     }
   ],
   "lojasCupons": [

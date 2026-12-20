@@ -130,3 +130,9 @@ test("detecção de bloqueio: páginas de verificação não viram dados", () =>
   assert.ok(parseMercadoLivre('<html data-assets-prefix="https://x/suspicious-traffic-frontend/">').erro);
   assert.ok(parseMercadoLivre("<h1>❌ This page requires JavaScript to work.</h1>").erro);
 });
+
+test("mercadolivre: layout Nordic (JSON embutido)", () => {
+  const r = parseMercadoLivre(fixture("ml-nordic.html"));
+  assert.equal(r.anuncios.length, 3);
+  assert.ok(r.anuncios.every((a) => a.preco > 0 && a.titulo && a.url.startsWith("https://www.mercadolivre.com.br/")));
+});
