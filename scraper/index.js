@@ -10,10 +10,12 @@ import * as buscape from "./sources/buscape.js";
 import * as pelando from "./sources/pelando.js";
 import * as promobit from "./sources/promobit.js";
 import { precoNaFaixa, tituloRelevante } from "./lib.js";
+import { realpathSync } from "node:fs";
 import { processarAlertas } from "./alert.js";
 import { buscarCupons, alertarCuponsNovos } from "./cupons.js";
 
-const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const aqui = fileURLToPath(import.meta.url);
+const raiz = path.resolve(path.dirname(aqui), "..");
 const dataDir = path.join(raiz, "docs", "data");
 
 // Tolerância antes de uma fonte ser marcada como "dado velho" no dashboard. As coletas
@@ -42,7 +44,7 @@ const ehBloqueio = (msg) => /bloqueado|HTTP 403|captcha/i.test(msg);
 
 async function buscarComDisjuntor(nome, mod, produto) {
   if ((bloqueiosSeguidos[nome] ?? 0) >= LIMITE_BLOQUEIOS) {
-    throw new Error("pulada nesta rodada: bloqueio persistente");
+    return { pulada: true };
   }
   try {
     const r = await mod.buscar(produto);
@@ -56,7 +58,23 @@ async function buscarComDisjuntor(nome, mod, produto) {
   }
 }
 
-async function coletarProduto(produto, anterior, agora) {
+// Reaproveita as ofertas/promoções já coletadas de uma fonte que não rodou nesta rodada,
+// para que ela não suma do painel enquanto o disjuntor estiver aberto. O selo
+// "desatualizado" segue a mesma tolerância (STALE_MS) usada no resto do coletor.
+function reaproveitarAnteriores(nome, resultado, anterior, produto, agora) {
+  const ultimoOkEm = anterior?.fontes?.[nome]?.ultimoOkEm ?? null;
+  const idadeMs = ultimoOkEm ? Date.parse(agora) - Date.parse(ultimoOkEm) : Infinity;
+  const fresco = idadeMs < STALE_MS;
+  const ofertas = (anterior?.ofertas ?? []).filter(
+    (o) => o.fonte === nome && tituloRelevante(o.titulo, produto) && precoNaFaixa(o.preco, produto)
+  );
+  const promocoes = (anterior?.promocoes ?? []).filter((o) => o.fonte === nome);
+  resultado.ofertas.push(...ofertas.map((o) => ({ ...o, desatualizado: !fresco })));
+  resultado.promocoes.push(...promocoes.map((o) => ({ ...o, desatualizado: !fresco })));
+  return { ultimoOkEm, fresco };
+}
+
+async function coletarProduto(produto, anterior, agora, fontes = FONTES) {
   // config embutida para o dashboard (products.json da raiz não é servido pelo Pages)
   const resultado = {
     config: {
@@ -74,16 +92,19 @@ async function coletarProduto(produto, anterior, agora) {
   };
 
   const execucoes = await Promise.allSettled(
-    Object.entries(FONTES).map(async ([nome, mod]) => [nome, await buscarComDisjuntor(nome, mod, produto)])
+    Object.entries(fontes).map(async ([nome, mod]) => [nome, await buscarComDisjuntor(nome, mod, produto)])
   );
 
   for (let i = 0; i < execucoes.length; i++) {
-    const nome = Object.keys(FONTES)[i];
+    const nome = Object.keys(fontes)[i];
     const exec = execucoes[i];
     if (exec.status === "fulfilled") {
       const [, r] = exec.value;
       if (r.pulada) {
-        resultado.fontes[nome] = { ok: true, pulada: true, em: agora };
+        // fonte bloqueada nesta rodada: mantém as ofertas antigas (o selo de dado velho
+        // vem de STALE_MS, não é forçado aqui) e segue para a próxima fonte
+        const { ultimoOkEm } = reaproveitarAnteriores(nome, resultado, anterior, produto, agora);
+        resultado.fontes[nome] = { ok: true, pulada: true, em: agora, ...(ultimoOkEm ? { ultimoOkEm } : {}) };
         continue;
       }
       const novas = (r.ofertas ?? []).map((o) => ({ ...o, coletadoEm: agora }));
@@ -96,17 +117,8 @@ async function coletarProduto(produto, anterior, agora) {
       // Merge por fonte: uma falha NÃO rebaixa um dado recente coletado por outra
       // rodada (ex.: nuvem falha ML/Zoom, mas o PC os pegou há pouco). Mantém o
       // último sucesso, preservando seu horário, e só marca "velho" após STALE_MS.
-      const ultimoOkEm = anterior?.fontes?.[nome]?.ultimoOkEm ?? null;
-      const idadeMs = ultimoOkEm ? Date.parse(agora) - Date.parse(ultimoOkEm) : Infinity;
-      const fresco = idadeMs < STALE_MS;
-      // reaproveita só o que ainda passa nos filtros ATUAIS do produto (se o item mudou,
-      // ex.: passou a exigir aro 26, os anúncios antigos que não servem somem)
-      const antigasOfertas = (anterior?.ofertas ?? []).filter(
-        (o) => o.fonte === nome && tituloRelevante(o.titulo, produto) && precoNaFaixa(o.preco, produto)
-      );
-      const antigasPromos = (anterior?.promocoes ?? []).filter((o) => o.fonte === nome);
-      resultado.ofertas.push(...antigasOfertas.map((o) => ({ ...o, desatualizado: !fresco })));
-      resultado.promocoes.push(...antigasPromos.map((o) => ({ ...o, desatualizado: !fresco })));
+      // reaproveita só o que ainda passa nos filtros ATUAIS do produto (helper único, igual ao da fonte pulada)
+      const { ultimoOkEm, fresco } = reaproveitarAnteriores(nome, resultado, anterior, produto, agora);
       resultado.fontes[nome] = { ok: fresco, erro, em: agora, ultimoOkEm };
       console.error(`  [${produto.id}] fonte ${nome} falhou: ${erro}${fresco ? " (usando dado recente de outra coleta)" : ""}`);
     }
@@ -191,7 +203,19 @@ async function main() {
   console.log("Rodada concluída.");
 }
 
-main().catch((e) => {
-  console.error("Falha fatal na rodada:", e);
-  process.exit(1);
-});
+const invocadoDiretamente = (() => {
+  if (!process.argv[1]) return false;
+  try {
+    return realpathSync(path.resolve(process.argv[1])) === realpathSync(aqui);
+  } catch {
+    return false;
+  }
+})();
+if (invocadoDiretamente) {
+  main().catch((e) => {
+    console.error("Falha fatal na rodada:", e);
+    process.exit(1);
+  });
+}
+
+export { buscarComDisjuntor, coletarProduto, main, LIMITE_BLOQUEIOS, STALE_MS };
