@@ -74,6 +74,17 @@ function reaproveitarAnteriores(nome, resultado, anterior, produto, agora) {
   return { ultimoOkEm, fresco };
 }
 
+// Mesma oferta = mesmo anúncio do mesmo vendedor. No Mercado Livre todas as ofertas têm
+// loja "Mercado Livre", então o vendedor/anúncio é o ID MLB na URL. Nas demais fontes, a loja
+// é o vendedor (merchantName/storeName), e a chave usa loja + título + preço.
+export function chaveOferta(o) {
+  const mlb = (String(o.url ?? "").match(/MLB-?U?\d+/i) || [])[0];
+  const alvo = mlb
+    ? `anuncio:${mlb.toUpperCase().replace("-", "")}`
+    : `loja:${String(o.loja ?? o.fonte).trim().toLowerCase()}|titulo:${String(o.titulo).trim().toLowerCase()}`;
+  return `${alvo}|preco:${String(o.preco ?? "").trim()}`;
+}
+
 async function coletarProduto(produto, anterior, agora, fontes = FONTES) {
   // config embutida para o dashboard (products.json da raiz não é servido pelo Pages)
   const resultado = {
@@ -129,8 +140,9 @@ async function coletarProduto(produto, anterior, agora, fontes = FONTES) {
   // Ao duplicar, prevalece o dado fresco: uma cópia velha (fonte pulada) não pode
   // ocupar o lugar da fresca de outra fonte com a mesma oferta.
   // String(preco): 1234.5 e "1234.5" geram a mesma chave; Number() daria NaN para "1.299,90"
-  const chaveOferta = (o) =>
-    `${String(o.loja ?? o.fonte).trim().toLowerCase()}|${String(o.preco ?? "").trim()}|${String(o.titulo).trim().toLowerCase()}`;
+  // Mesma oferta = mesmo anúncio do mesmo vendedor. No Mercado Livre todas as ofertas têm
+  // loja "Mercado Livre", então o vendedor/anúncio é o ID MLB na URL. Nas demais fontes, a loja
+  // é o vendedor (merchantName/storeName), e a chave usa loja + título + preço.
   const porChave = new Map();
   for (const o of resultado.ofertas) {
     const k = chaveOferta(o);

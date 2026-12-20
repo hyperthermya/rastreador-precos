@@ -88,7 +88,14 @@ export async function paginaNoFirefox(url) {
     const page = await browser.newPage();
     await page.setExtraHTTPHeaders({ "Accept-Language": "pt-BR,pt;q=0.9" });
     await page.goto(url, { waitUntil: "load", timeout: 60000 });
-    await new Promise((r) => setTimeout(r, 6000));
+    // espera o conteúdo da busca (cards) ou a página de bloqueio, em vez de 6 s fixos.
+    // Sem nada em 15 s, cai para uma espera de 6 s e o parser decide.
+    await page
+      .waitForFunction(
+        () => /polycard|ui-search-layout__item|suspicious-traffic|requires JavaScript/.test(document.documentElement.outerHTML),
+        { timeout: 15000 }
+      )
+      .catch(() => new Promise((r) => setTimeout(r, 6000)));
     return await page.content();
   } finally {
     await browser.close().catch(() => {});
