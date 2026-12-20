@@ -19,6 +19,7 @@
 import puppeteer from "puppeteer-extra";
 import StealthPlugin from "puppeteer-extra-plugin-stealth";
 import { normalizar, tituloRelevante } from "../lib.js";
+import { taxaParaBRL } from "./currency.js";
 
 puppeteer.use(StealthPlugin());
 
@@ -84,14 +85,37 @@ function paraSlug(termo) {
 
 // `produto.aliexpressBusca` (opcional) sobrescreve `palavrasChave` quando o termo em
 // português não existe no catálogo do AliExpress (ex.: peças de e-bike em inglês/chinês).
+// Modo de envio: true = só anúncios enviados do Brasil (grupo Bike por padrão);
+// false = importados permitidos, com teto em dólar (`aliexpressImportadoMaxUSD`, padrão 50).
+export function ehDoBrasil(produto) {
+  return produto.aliexpressDoBrasil ?? produto.grupo === "Bike";
+}
+
+// Teto de preço para importados, em BRL. `taxaUSD` = quantos BRL vale 1 USD.
+// Função pura (testável). Produtos de envio do Brasil não têm teto aqui.
+export function precoDentroDoTeto(preco, produto, taxaUSD) {
+  if (ehDoBrasil(produto) || taxaUSD == null) return true;
+  const tetoUSD = produto.aliexpressImportadoMaxUSD ?? 50;
+  return preco <= tetoUSD * taxaUSD;
+}
+
 export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, limite = 5 } = {}) {
+  // câmbio só é necessário quando importados são permitidos (teto em dólar)
+  let taxaUSD = null;
+  if (!ehDoBrasil(produto)) {
+    try {
+      taxaUSD = await taxaParaBRL("USD");
+    } catch (e) {
+      return { erro: `câmbio indisponível para o teto de US$: ${e.message}` };
+    }
+  }
   const termo = produto.aliexpressBusca ?? produto.palavrasChave;
   const slug = paraSlug(termo);
   // Por padrão só anúncios ENVIADOS DO BRASIL (filtro "Enviado de" do site): evita
   // imposto de importação/taxação. 
   // Padrão: ligado para o grupo Bike, desligado para os demais (componentes de estufa quase
   // não têm anúncio enviado do Brasil). `aliexpressDoBrasil: true/false` no produto manda.
-  const doBrasil = produto.aliexpressDoBrasil ?? produto.grupo === "Bike";
+  const doBrasil = ehDoBrasil(produto);
   const sufixoFrete = doBrasil
     ? `?g=y&SearchText=${encodeURIComponent(termo).replace(/%20/g, "+")}&selectedSwitches=filterCode:shipfrom`
     : freteGratis ? "?g=y" : "";
@@ -126,6 +150,7 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
     const relevantes = r.anuncios
       .filter((o) => tituloRelevante(o.titulo, produto))
       .filter((o) => o.preco >= (produto.precoMin ?? 0) && o.preco <= (produto.precoMax ?? Infinity))
+      .filter((o) => precoDentroDoTeto(o.preco, produto, taxaUSD))
       .sort((a, b) => a.preco - b.preco)
       .slice(0, limite);
 
