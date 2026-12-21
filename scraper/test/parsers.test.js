@@ -154,12 +154,12 @@ test("aliexpress: página sem productId diz 'layout não reconhecido' (não 'nen
 test("aliexpress: campo currencyCode ausente vira erro de layout, não 'moeda não USD'", () => {
   const txt = fixture("aliexpress-en-usd.html").replace(/"currencyCode":"USD",?/g, "");
   const r = parseAliExpress(txt);
-  assert.match(r.erro, /^layout sem campo de moeda/);
+  assert.match(r.erro, /^layout com campos ausentes/);
 });
 
-test("aliexpress: anúncios sem título/preço e sem moeda viram 'layout sem campo de moeda', não 'nenhum produto'", () => {
+test("aliexpress: anúncios sem título/preço e sem moeda viram 'layout com campos ausentes', não 'nenhum produto'", () => {
   const r = parseAliExpress('<html>_dida_config_ {"productId":"1","x":1} "productId":"2","y":2}</html>');
-  assert.match(r.erro, /^layout sem campo de moeda: sem título\/preço: 2; sem currencyCode: 0/);
+  assert.match(r.erro, /^layout com campos ausentes: sem título\/preço: 2; sem currencyCode: 0/);
 });
 
 test("aliexpress: campo longo (> 1500 caracteres) no meio da página não corta o anúncio", () => {
@@ -175,7 +175,7 @@ test("aliexpress: página em BRL com UM card sem título continua rotulada 'moed
     .replace(/"currencyCode":"USD"/g, '"currencyCode":"BRL"')
     .replace('"displayTitle":"', '"displayTituloQuebrado":"');
   const r = parseAliExpress(txt);
-  assert.match(r.erro, /^moeda não USD: 1 anúncios/);
+  assert.match(r.erro, /^moeda não USD: 1 anúncio descartado/);
   assert.match(r.erro, /sem título\/preço: 1/);
 });
 

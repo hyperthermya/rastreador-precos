@@ -1,6 +1,17 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { reservarFirefox, usosDoFirefox, limiteFirefox } from "../sources/mercadolivre.js";
+import { reservarFirefox, usosDoFirefox, limiteFirefox, acaoFallbackFirefox } from "../sources/mercadolivre.js";
+
+test("acaoFallbackFirefox: sem Firefox ou com teto 0, o erro do HTTP é relançado", () => {
+  assert.equal(acaoFallbackFirefox({ firefoxConfigurado: false, teto: 100, usos: 0 }), "original");
+  assert.equal(acaoFallbackFirefox({ firefoxConfigurado: true, teto: 0, usos: 0 }), "original");
+});
+
+test("acaoFallbackFirefox: teto atingido vira 'teto'; abaixo dele, 'firefox'; teto negativo (Infinity) nunca atinge", () => {
+  assert.equal(acaoFallbackFirefox({ firefoxConfigurado: true, teto: 2, usos: 2 }), "teto");
+  assert.equal(acaoFallbackFirefox({ firefoxConfigurado: true, teto: 2, usos: 1 }), "firefox");
+  assert.equal(acaoFallbackFirefox({ firefoxConfigurado: true, teto: Infinity, usos: 999 }), "firefox");
+});
 
 test("reservarFirefox respeita o teto e não conta além dele", () => {
   const antes = usosDoFirefox();

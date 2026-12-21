@@ -109,9 +109,10 @@ export function parseAliExpress(html) {
   if (anuncios.length === 0 && descartadosPorMoeda + descartadosSemMoeda + descartadosSemCampos > 0) {
     const resumo = `sem título/preço: ${descartadosSemCampos}; sem currencyCode: ${descartadosSemMoeda}; outra moeda: ${descartadosPorMoeda}`;
     if (descartadosPorMoeda > 0 && descartadosPorMoeda >= descartadosSemMoeda + descartadosSemCampos) {
-      return { erro: `moeda não USD: ${descartadosPorMoeda} anúncios descartados (o cookie de dólar não valeu) [${resumo}]` };
+      const descartados = descartadosPorMoeda === 1 ? "anúncio descartado" : "anúncios descartados";
+      return { erro: `moeda não USD: ${descartadosPorMoeda} ${descartados} (o cookie de dólar não valeu) [${resumo}]` };
     }
-    return { erro: `layout sem campo de moeda: ${resumo}` };
+    return { erro: `layout com campos ausentes: ${resumo}` };
   }
   if (anuncios.length === 0) return { erro: "nenhum produto encontrado no JSON embutido da página" };
   return { anuncios };

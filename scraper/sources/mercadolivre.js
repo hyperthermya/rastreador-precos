@@ -143,6 +143,13 @@ export function reservarFirefox(limite = limiteFirefox()) {
 export function usosDoFirefox() {
   return usosFirefox;
 }
+// Decisão do fallback após falha do HTTP (função pura, testável). "original": relança o erro do HTTP
+// (sem Firefox configurado ou teto 0); "teto": teto da rodada atingido; "firefox": pode usar o Firefox.
+export function acaoFallbackFirefox({ firefoxConfigurado, teto, usos }) {
+  if (!firefoxConfigurado || teto === 0) return "original";
+  if (usos >= teto) return "teto";
+  return "firefox";
+}
 
 // Objeto JSON que começa em texto[i] == "{", respeitando strings e escapes. null se não fechar.
 function objetoEm(texto, i) {
@@ -252,7 +259,8 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
       try {
         html = await fetchComRetry(url.split("#")[0], {
           // com Firefox configurado, o HTTP não entrega cards (ver revisão 9): uma tentativa só
-          tentativas: process.env.FIREFOX_PATH ? 1 : 4,
+          // (teto 0 desliga o Firefox: então o HTTP volta a ter as 4 tentativas)
+          tentativas: process.env.FIREFOX_PATH && limiteFirefox() > 0 ? 1 : 4,
           headers: (tentativa) => ({
             "User-Agent": uaPorTentativa(tentativa),
             Accept: "text/html,*/*",
@@ -263,13 +271,13 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
       } catch (e) {
         // HTTP barrado de qualquer forma (verificação, página sem cards, 403): tenta o Firefox,
         // respeitando o teto da rodada
-        if (!process.env.FIREFOX_PATH) throw e;
-        // FIREFOX_MAX_POR_RODADA=0 desliga o fallback: devolve o erro original, sem teto nem mensagem de teto
-        if (limiteFirefox() === 0) throw e;
         const limite = limiteFirefox();
+        const acao = acaoFallbackFirefox({ firefoxConfigurado: !!process.env.FIREFOX_PATH, teto: limite, usos: usosDoFirefox() });
+        // sem Firefox ou com teto 0: devolve o erro original, sem teto nem mensagem de teto
+        if (acao === "original") throw e;
         // a mensagem REPETE a causa (desde 09f753d): um bloqueio real que chegou ao teto conta como strike
         // no disjuntor; o teto em si não é bloqueio, mas a causa precisa aparecer no log
-        if (!reservarFirefox(limite)) {
+        if (acao === "teto" || !reservarFirefox(limite)) {
           throw new Error(`teto de Firefox atingido (${usosDoFirefox()}/${limite}); busca não tentada (causa: ${e.message})`);
         }
         console.log(`ml firefox ${usosDoFirefox()}/${limite} ${produto.id ?? produto.nome}`);

@@ -84,12 +84,15 @@ test("firefox ML: página que nunca silencia não espera o teto inteiro (cards +
     setInterval(() => document.body.appendChild(document.createElement('div')), 800);
   </script></body></html>`);
   try {
-    const t0 = Date.now();
+    // mede a partir da primeira requisição da página (início do goto), sem contar o lançamento do Firefox
+    // (~12 s sob carga, medido em 21/12): a espera de 15 s é o que o teste precisa provar
+    let t0 = 0;
+    srv.on("request", () => { if (!t0) t0 = Date.now(); });
     const html = await paginaNoFirefox(`http://127.0.0.1:${srv.address().port}/`);
     const s = (Date.now() - t0) / 1000;
     assert.equal(contarCards(html), 20);
-    // teto de 15 s + launch e goto; folga para máquina mais lenta
-    assert.ok(s < 25, `levou ${s.toFixed(1)} s`);
+    // espera de 15 s fixos; o teto (20 s + 6 s de fallback) daria mais de 25 s
+    assert.ok(s < 25, `espera levou ${s.toFixed(1)} s`);
   } finally { srv.close(); }
 });
 
