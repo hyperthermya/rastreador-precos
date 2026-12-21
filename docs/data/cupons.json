@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-21T15:35:08.493Z",
+ "geradoEm": "2026-12-21T21:03:36.157Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -26,6 +26,18 @@
      "verificadoHoje": true
     },
     {
+     "codigo": "PRECOSPECIALML",
+     "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Obtenha 25% OFF em suas compras aplicando código Mercado Livre",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "CUPOMNAHORA30",
+     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Descontão de 30% com cupom Mercado Livre",
+     "verificadoHoje": true
+    },
+    {
      "codigo": "LEVEAGORA18",
      "descricao": "18% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Os melhores itens do site com 18% OFF utilizando código Mercado Livre",
@@ -42,22 +54,10 @@
      "descricao": "15% OFF em protetores solares selecionados, para compras a partir de R$79, limitado a R$20.",
      "titulo": "Aproveite desconto imperdível de 15% com cupom Mercado Livre",
      "verificadoHoje": true
-    },
-    {
-     "codigo": "MAISOFERTAS15",
-     "descricao": "15% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Suas compras com 15% OFF aplicando cupom Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "MELIACHA22",
-     "descricao": "22% OFF em produtos selecionados, limitado a R$500.",
-     "titulo": "Sua chance de conseguir 22% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
     }
    ],
    "ok": true,
-   "em": "2026-12-21T15:35:08.493Z"
+   "em": "2026-12-21T21:03:36.157Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-21T15:35:08.493Z"
+   "em": "2026-12-21T21:03:36.157Z"
   },
   {
    "loja": "Casas Bahia",
@@ -123,6 +123,18 @@
    "alerta": false,
    "url": "https://www.cuponomia.com.br/desconto/casas-bahia",
    "cupons": [
+    {
+     "codigo": "CUPOMNAHORA30",
+     "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "30% de desconto com cupom Casas Bahia",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "PRECOSPECIALML",
+     "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
+     "titulo": "Cupom Casas Bahia garante 25% OFF",
+     "verificadoHoje": true
+    },
     {
      "codigo": "VEMAGORA",
      "descricao": "8% OFF em compras a partir de R$199 em produtos selecionados de tecnologia e eletrônicos para casa, limitado a R$100.",
@@ -158,22 +170,10 @@
      "descricao": "R$300 OFF em compras acima de R$2.699 em produtos selecionados de tecnologia e eletrônicos.",
      "titulo": "Faça compras com cupom de desconto Casas Bahia e economize R$300",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "APROVEITAHJ",
-     "descricao": "10% OFF em compras acima de R$199, limitado a R$100.",
-     "titulo": "Os melhores itens do site com 10% OFF aplicando cupom Casas Bahia",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TECHMELIHJ",
-     "descricao": "10% OFF em compras acima de R$199 em produtos selecionados de tecnologia e eletrônicos, limitado a R$200.",
-     "titulo": "A chance de economizar 10% em compras nas Casas Bahia com cupom",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-21T15:35:08.493Z"
+   "em": "2026-12-21T21:03:36.157Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-21T15:35:08.493Z"
+   "em": "2026-12-21T21:03:36.157Z"
   },
   {
    "loja": "KaBuM",
@@ -239,6 +239,12 @@
    "alerta": false,
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
+    {
+     "codigo": "NATALZAF12",
+     "descricao": "Válido para placas de vídeo selecionadas. Aplique o cupom no carrinho de compras.",
+     "titulo": "Aproveite para ganhar 12% OFF com cupom KaBuM!",
+     "verificadoHoje": true
+    },
     {
      "codigo": "CASANINJA8",
      "descricao": "Válido para cabos, adaptadores, extensões e acessórios selecionados. Aplique o cupom no carrinho de compras.",
@@ -280,16 +286,10 @@
      "descricao": "Válido para o notebook Lenovo IdeaPad Slim 3 AMD Ryzen 7 8840HS, 8GB RAM e SSD 512GB. Aplique o cupom no carrinho de compras.",
      "titulo": "Garanta economia de 10% com cupom KaBuM!",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "ARIEL10",
-     "descricao": "Válido para fontes selecionadas. Aplique o cupom no carrinho de compras.",
-     "titulo": "Cupom KaBuM! concede desconto de 10%",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-21T15:35:08.493Z"
+   "em": "2026-12-21T21:03:36.157Z"
   }
  ]
 }
