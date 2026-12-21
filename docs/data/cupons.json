@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-21T10:34:26.559Z",
+ "geradoEm": "2026-12-21T15:35:08.493Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,53 +11,53 @@
      "codigo": "MELICUPONOMIA",
      "descricao": "12% OFF em compras a partir de R$99 em produtos selecionados, com desconto máximo de R$40.",
      "titulo": "Cupom Mercado Livre exclusivo oferece 12% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MELIGARANTE15",
      "descricao": "15% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Promo Mercado Livre com 15% de desconto utilizando cupom",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "POUPAAGORA15",
      "descricao": "15% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Utilize cupom Mercado Livre e tenha economia de 15%",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LEVEAGORA18",
      "descricao": "18% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Os melhores itens do site com 18% OFF utilizando código Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "ESPORTE1212",
+     "descricao": "8% OFF em artigos esportivos selecionados, para compras a partir de R$149, limitado a R$100.",
+     "titulo": "Compre com código promocional Mercado Livre e economize 8%",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "PROTETORSOLAR",
+     "descricao": "15% OFF em protetores solares selecionados, para compras a partir de R$79, limitado a R$20.",
+     "titulo": "Aproveite desconto imperdível de 15% com cupom Mercado Livre",
+     "verificadoHoje": true
     },
     {
      "codigo": "MAISOFERTAS15",
      "descricao": "15% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Suas compras com 15% OFF aplicando cupom Mercado Livre",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "MELIGARANTEOFF",
-     "descricao": "10% OFF em produtos selecionados, para compras a partir de R$199, limitado a R$100. Válido para assinantes Meli+.",
-     "titulo": "Economize 10% em seu pedido com cupom Mercado Livre",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "MELIMAISTEMTECH",
-     "descricao": "10% OFF em produtos de tecnologia selecionados, para compras a partir de R$199, limitado a R$100. Válido para assinantes Meli+.",
-     "titulo": "10% OFF com cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MELIACHA22",
      "descricao": "22% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Sua chance de conseguir 22% OFF com cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     }
    ],
    "ok": true,
-   "em": "2026-12-21T10:34:26.559Z"
+   "em": "2026-12-21T15:35:08.493Z"
   },
   {
    "loja": "Amazon",
@@ -69,7 +69,7 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "BRINK20",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-21T10:34:26.559Z"
+   "em": "2026-12-21T15:35:08.493Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-21T10:34:26.559Z"
+   "em": "2026-12-21T15:35:08.493Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-21T10:34:26.559Z"
+   "em": "2026-12-21T15:35:08.493Z"
   },
   {
    "loja": "KaBuM",
@@ -240,22 +240,40 @@
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
     {
+     "codigo": "CASANINJA8",
+     "descricao": "Válido para cabos, adaptadores, extensões e acessórios selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "8% a menos usando cupom promocional KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "INSANOS",
+     "descricao": "Válido para monitores gamer ASUS ROG OLED selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "A chance de economizar 5% em compras na KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "ENERGIA10",
+     "descricao": "Válido para nobreaks e estabilizadores selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 10%",
+     "verificadoHoje": true
+    },
+    {
      "codigo": "HYPERX10",
      "descricao": "Válido para periféricos HyperX selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Compre com código promocional KaBuM! e economize 10%",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "RECEBA",
      "descricao": "Válido para jogos de PlayStation selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Hora do desconto KaBuM!: 30% OFF com cupom",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "ELGATO10",
      "descricao": "Válido para produtos Elgato selecionados, como Stream Deck, microfones e iluminação. Aplique o cupom no carrinho de compras.",
      "titulo": "Faça compras com cupom KaBuM! obtenha 10% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LENOVO10",
@@ -268,28 +286,10 @@
      "descricao": "Válido para fontes selecionadas. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! concede desconto de 10%",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "FRIOZINHO",
-     "descricao": "Válido para ar-condicionado portátil KaBuM! smart selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Economize 15% com cupom KaBuM!",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "AJAZZ5",
-     "descricao": "Válido para teclados Ajazz selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Use cupom KaBuM! em suas compras e ganhe 5% OFF",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TAIMPEDIDO",
-     "descricao": "Válido para o jogo EA Sports FC 26 para PS5. Aplique o cupom no carrinho de compras.",
-     "titulo": "Sua chance de conseguir 45% OFF com cupom KaBuM!",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-21T10:34:26.559Z"
+   "em": "2026-12-21T15:35:08.493Z"
   }
  ]
 }
