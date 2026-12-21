@@ -96,23 +96,27 @@ export async function paginaNoFirefox(url) {
     // guarda: se o viewport falhar, segue com o tamanho padrão em vez de perder a busca inteira
     await page.setViewport({ width: 1920, height: 1080 }).catch(() => {});
     await page.goto(url, { waitUntil: "load", timeout: 60000 });
-    // espera o conteúdo da busca (cards) ou a página de bloqueio, em vez de 6 s fixos.
-    // Sem estabilidade em 20 s, cai para uma espera de 6 s e o parser decide.
-    // A contagem precisa ficar igual em 4 leituras seguidas (~4 s), >0, ou um bloqueio conhecido.
-    // Com 2 leituras iguais, a espera parava na primeira onda de cards (medido: 1 de 20).
+    // espera a página assentar: cards no DOM e nenhuma mudança no DOM por 3 s (MutationObserver).
+    // Uma onda de cards não encerra a espera, porque a próxima onda reinicia a janela de silêncio.
+    // Sem isso em 20 s, cai para 6 s fixos e o parser decide com o que tiver.
+    // Bloqueio só conta quando não há card no DOM (texto de script não bloqueia página boa).
     await page
       .waitForFunction(
         () => {
-          const html = document.documentElement.outerHTML;
-          if (/suspicious-traffic|requires JavaScript/.test(html)) return true;
-          // conta elementos no DOM (não texto): strings de card dentro de scripts não contam
+          if (!window.__mlObs) {
+            window.__mlUltima = Date.now();
+            window.__mlObs = new MutationObserver(() => {
+              window.__mlUltima = Date.now();
+            });
+            window.__mlObs.observe(document.documentElement, { childList: true, subtree: true });
+          }
           const n = document.querySelectorAll('li.ui-search-layout__item, [class*="polycard"]').length;
-          const anterior = window.__cardsAnterior;
-          window.__cardsAnterior = n;
-          window.__cardsIguais = n > 0 && n === anterior ? (window.__cardsIguais || 0) + 1 : 0;
-          return window.__cardsIguais >= 4;
+          const quieta = Date.now() - window.__mlUltima >= 3000;
+          // bloqueio só após 3 s sem mudança e sem card: a página pode ainda estar montando os cards
+          if (n === 0 && quieta && /suspicious-traffic|requires JavaScript/.test(document.documentElement.outerHTML)) return true;
+          return n > 0 && quieta;
         },
-        { timeout: 20000, polling: 1000 }
+        { timeout: 20000, polling: 500 }
       )
       .catch(() => new Promise((r) => setTimeout(r, 6000)));
     return await page.content();
@@ -200,14 +204,18 @@ function urlNordic(u) {
 
 // Extrai anúncios da página de busca do Mercado Livre. Função pura (testável).
 export function parseMercadoLivre(html) {
-  if (html.includes("suspicious-traffic")) return { erro: "bloqueado (verificação anti-robô)" };
+  // marcadores de bloqueio só valem quando não há nenhum anúncio: a string "suspicious-traffic"
+  // pode aparecer dentro de um script de página boa, e antes disso bloqueava a busca inteira
   const nordic = parseNordic(html);
   if (nordic.length > 0) return { anuncios: nordic };
-  if (html.includes("micro-landing") || html.includes("requires JavaScript")) {
-    return { erro: "bloqueado (página exige JavaScript)" };
-  }
   const cards = html.split(/<li class="ui-search-layout__item/).slice(1);
-  if (cards.length === 0) return { erro: "nenhum card de resultado na página" };
+  if (cards.length === 0) {
+    if (html.includes("suspicious-traffic")) return { erro: "bloqueado (verificação anti-robô)" };
+    if (html.includes("micro-landing") || html.includes("requires JavaScript")) {
+      return { erro: "bloqueado (página exige JavaScript)" };
+    }
+    return { erro: "nenhum card de resultado na página" };
+  }
 
   const anuncios = [];
   for (const card of cards) {
