@@ -57,7 +57,12 @@ export function parseAliExpress(html) {
   // desse trecho, para que um anúncio sem título nunca leve o título de outro (com a URL de um terceiro)
   const anuncios = [];
   const vistos = new Set();
-  for (const parte of html.split('"productId":"').slice(1)) {
+  const partes = html.split('"productId":"').slice(1);
+  if (partes.length === 0) return { erro: "layout não reconhecido: nenhum productId no JSON embutido" };
+  let descartadosPorMoeda = 0;
+  for (const bruto of partes) {
+    // limite de tamanho: o último trecho não pode carregar o resto da página (rodapé etc.)
+    const parte = bruto.slice(0, 1500);
     const id = parte.match(/^(\d+)"/)?.[1];
     if (!id || vistos.has(id)) continue;
     const titulo = parte.match(/"displayTitle":"([^"]+)"/)?.[1];
@@ -65,7 +70,10 @@ export function parseAliExpress(html) {
     if (!titulo || precoStr === undefined) continue;
     // o cookie pede dólar, mas se o site devolver outra moeda o preço não pode ser convertido como se fosse US$
     const moeda = parte.match(/"currencyCode":"([A-Z]{3})"/)?.[1];
-    if (moeda !== "USD") continue;
+    if (moeda !== "USD") {
+      descartadosPorMoeda++;
+      continue;
+    }
     const preco = Number(precoStr);
     if (!Number.isFinite(preco)) continue;
     vistos.add(id);
@@ -76,6 +84,9 @@ export function parseAliExpress(html) {
       preco,
       url: `https://www.aliexpress.com/item/${id}.html`,
     });
+  }
+  if (anuncios.length === 0 && descartadosPorMoeda > 0) {
+    return { erro: `moeda não USD: ${descartadosPorMoeda} anúncios descartados (o cookie de dólar não valeu)` };
   }
   if (anuncios.length === 0) return { erro: "nenhum produto encontrado no JSON embutido da página" };
   return { anuncios };
@@ -137,31 +148,62 @@ async function lerBusca(page, url, timeoutMs) {
   return parseAliExpress(await page.content());
 }
 
-// última taxa obtida com sucesso, para não zerar a fonte numa falha curta da API de câmbio
+// Decide a taxa usada numa busca. Função pura (testável).
+// resultado: { taxa } (obtida), { erro } (API falhou) ou { emCooldown: true } (falha recente, não tenta de novo).
+// ultima: { valor, em } da última taxa válida, ou null. Devolve { valor, nova, falhou, aviso } ou { erro }.
+export function decidirTaxa({ resultado, ultima, agora }) {
+  const JANELA_USO_MS = 12 * 60 * 60 * 1000; // 12 h: variação de câmbio mexe na faixa de preço em R$
+  if (resultado.taxa !== undefined) {
+    if (Number.isFinite(resultado.taxa) && resultado.taxa > 0) {
+      return { valor: resultado.taxa, nova: { valor: resultado.taxa, em: agora }, falhou: false };
+    }
+    resultado = { erro: `taxa inválida (${resultado.taxa})` };
+  }
+  const motivo = resultado.emCooldown ? "falha recente da API de câmbio" : resultado.erro;
+  if (ultima && agora - ultima.em <= JANELA_USO_MS) {
+    const horas = Math.round((agora - ultima.em) / 3600000);
+    return {
+      valor: ultima.valor,
+      nova: null,
+      falhou: true,
+      aviso: `câmbio indisponível (${motivo}); usando taxa de ${horas} h atrás`,
+    };
+  }
+  return { erro: `câmbio indisponível (${motivo}); preço do AliExpress não convertido`, falhou: true };
+}
+
+// estado do câmbio entre buscas da mesma rodada
 let ultimaTaxa = null;
-let ultimaFalhaCambio = null;
+let falhaCambioEm = 0;
+const COOLDOWN_CAMBIO_MS = 5 * 60 * 1000;
+
+export function resetarCambio() {
+  ultimaTaxa = null;
+  falhaCambioEm = 0;
+}
 
 export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, limite = 5 } = {}) {
-  // busca em dólar e em inglês; o câmbio é obrigatório para devolver em R$ (sem ele, nada é gravado)
-  // câmbio: se a API falhar, usa a última taxa obtida (até 48 h) e avisa no log; sem taxa nenhuma, erro
-  // falha de câmbio: não tenta de novo por 5 min (evita uma requisição por produto)
-  let taxa;
+  // a saída é em R$: sem taxa (nem recente) a busca devolve erro
   const agora = Date.now();
-  try {
-    if (ultimaFalhaCambio && agora - ultimaFalhaCambio < 5 * 60 * 1000) throw new Error("API de câmbio em falha recente");
-    taxa = await taxaParaBRL("USD");
-    if (!Number.isFinite(taxa) || taxa <= 0) throw new Error(`taxa inválida (${taxa})`);
-    ultimaTaxa = { valor: taxa, em: agora };
-    ultimaFalhaCambio = null;
-  } catch (e) {
-    if (!/recente/.test(e.message)) ultimaFalhaCambio = agora;
-    const idade = ultimaTaxa && agora - ultimaTaxa.em;
-    if (!ultimaTaxa || idade > 48 * 60 * 60 * 1000) {
-      return { erro: `câmbio indisponível (${e.message}); preço do AliExpress não convertido` };
+  let resultado;
+  if (falhaCambioEm && agora - falhaCambioEm < COOLDOWN_CAMBIO_MS) {
+    resultado = { emCooldown: true };
+  } else {
+    try {
+      resultado = { taxa: await taxaParaBRL("USD") };
+    } catch (e) {
+      resultado = { erro: e.message };
     }
-    taxa = ultimaTaxa.valor;
-    console.log(`  aliexpress: câmbio indisponível (${e.message}); usando taxa de ${Math.round(idade / 3600000)} h atrás`);
   }
+  const d = decidirTaxa({ resultado, ultima: ultimaTaxa, agora });
+  if (d.nova) {
+    ultimaTaxa = d.nova;
+    falhaCambioEm = 0;
+  }
+  if (d.falhou && !resultado.emCooldown) falhaCambioEm = agora;
+  if (d.erro) return { erro: d.erro };
+  if (d.aviso) console.log(`  aliexpress: ${d.aviso}`);
+  const taxa = d.valor;
   const termo = produto.aliexpressBusca ?? produto.palavrasChave;
   const slug = paraSlug(termo);
   const base = `https://www.aliexpress.com/w/wholesale-${slug}.html`;

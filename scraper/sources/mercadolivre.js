@@ -278,7 +278,7 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
         // a mensagem NÃO repete o erro original: "bloqueado" aqui seria contado pelo disjuntor,
         // e o que se esgotou foi a cota da rodada, não o site
         if (!reservarFirefox(limite)) {
-          throw new Error(`teto de Firefox atingido (${usosDoFirefox()}/${limite}); busca não tentada`);
+          throw new Error(`teto de Firefox atingido (${usosDoFirefox()}/${limite}); busca não tentada (causa: ${e.message})`);
         }
         console.log(`ml firefox ${usosDoFirefox()}/${limite} ${produto.id ?? produto.nome}`);
         viaFirefox = true;

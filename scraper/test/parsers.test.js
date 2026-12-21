@@ -68,7 +68,7 @@ test("mercadolivre: extrai anúncios com preço atual (não o riscado)", () => {
 
 test("aliexpress: layout antigo em BRL é descartado (o scraper só aceita USD desde fb40906)", () => {
   const r = parseAliExpress(fixture("aliexpress.html"));
-  assert.equal(r.erro, "nenhum produto encontrado no JSON embutido da página");
+  assert.match(r.erro, /^moeda não USD/);
 });
 
 test("aliexpress: página bloqueada (sem _dida_config_) vira erro, não dados", () => {
@@ -143,5 +143,10 @@ test("aliexpress: layout em inglês (USD): título e preço ficam a até ~700 ca
 test("aliexpress: anúncio cuja moeda não é USD é descartado (não converter BRL como se fosse US$)", () => {
   const txt = fixture("aliexpress-en-usd.html");
   const r = parseAliExpress(txt.replace(/"currencyCode":"USD"/g, '"currencyCode":"BRL"'));
-  assert.equal(r.erro, "nenhum produto encontrado no JSON embutido da página");
+  assert.match(r.erro, /^moeda não USD: 2 anúncios descartados/);
+});
+
+test("aliexpress: página sem productId diz 'layout não reconhecido' (não 'nenhum produto')", () => {
+  const r = parseAliExpress('<html>_dida_config_ {"outra":1}</html>');
+  assert.match(r.erro, /^layout não reconhecido/);
 });

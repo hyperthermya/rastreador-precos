@@ -55,3 +55,41 @@ test("aliexpress: taxa de câmbio é função pura de conversão (preço em US$ 
   const [o] = paraBRL([{ preco: 2, url: "u" }], 5.6);
   assert.equal(o.preco, 11.2);
 });
+
+import { decidirTaxa } from "../sources/aliexpress.js";
+const H = 3600000;
+
+test("câmbio: taxa válida vira a taxa nova e zera a falha", () => {
+  const d = decidirTaxa({ resultado: { taxa: 5.6 }, ultima: null, agora: 1000 });
+  assert.equal(d.valor, 5.6);
+  assert.deepEqual(d.nova, { valor: 5.6, em: 1000 });
+  assert.equal(d.falhou, false);
+});
+
+test("câmbio: NaN com taxa anterior válida usa a anterior e marca falha", () => {
+  const d = decidirTaxa({ resultado: { taxa: NaN }, ultima: { valor: 5.5, em: 0 }, agora: 2 * H });
+  assert.equal(d.valor, 5.5);
+  assert.equal(d.falhou, true);
+  assert.match(d.aviso, /taxa inválida/);
+});
+
+test("câmbio: NaN sem taxa anterior é erro", () => {
+  const d = decidirTaxa({ resultado: { taxa: NaN }, ultima: null, agora: 1000 });
+  assert.match(d.erro, /câmbio indisponível \(taxa inválida/);
+});
+
+test("câmbio: anterior com 11 h ainda vale", () => {
+  const d = decidirTaxa({ resultado: { erro: "HTTP 500" }, ultima: { valor: 5.5, em: 0 }, agora: 11 * H });
+  assert.equal(d.valor, 5.5);
+});
+
+test("câmbio: anterior com 13 h não vale mais: erro", () => {
+  const d = decidirTaxa({ resultado: { erro: "HTTP 500" }, ultima: { valor: 5.5, em: 0 }, agora: 13 * H });
+  assert.match(d.erro, /preço do AliExpress não convertido/);
+});
+
+test("câmbio: em cooldown não é 'falha da API' e usa a anterior sem nova falha", () => {
+  const d = decidirTaxa({ resultado: { emCooldown: true }, ultima: { valor: 5.5, em: 0 }, agora: 1000 });
+  assert.equal(d.valor, 5.5);
+  assert.match(d.aviso, /falha recente da API de câmbio/);
+});
