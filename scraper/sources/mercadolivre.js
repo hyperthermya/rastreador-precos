@@ -93,21 +93,24 @@ export async function paginaNoFirefox(url) {
   try {
     const page = await browser.newPage();
     // viewport desktop: o padrão do Puppeteer é 800x600, e o layout muda abaixo disso
-    await page.setViewport({ width: 1920, height: 1080 });
+    // guarda: se o viewport falhar, segue com o tamanho padrão em vez de perder a busca inteira
+    await page.setViewport({ width: 1920, height: 1080 }).catch(() => {});
     await page.goto(url, { waitUntil: "load", timeout: 60000 });
     // espera o conteúdo da busca (cards) ou a página de bloqueio, em vez de 6 s fixos.
-    // Sem nada em 15 s, cai para uma espera de 6 s e o parser decide.
-    // espera ESTABILIZAR a contagem de cards (duas leituras iguais, >0) ou um bloqueio conhecido.
-    // Um card isolado pode aparecer antes da grade; por isso não basta ver o primeiro.
+    // Sem estabilidade em 20 s, cai para uma espera de 6 s e o parser decide.
+    // A contagem precisa ficar igual em 4 leituras seguidas (~4 s), >0, ou um bloqueio conhecido.
+    // Com 2 leituras iguais, a espera parava na primeira onda de cards (medido: 1 de 20).
     await page
       .waitForFunction(
         () => {
           const html = document.documentElement.outerHTML;
           if (/suspicious-traffic|requires JavaScript/.test(html)) return true;
-          const n = (html.match(/polycard|ui-search-layout__item/g) || []).length;
+          // conta elementos no DOM (não texto): strings de card dentro de scripts não contam
+          const n = document.querySelectorAll('li.ui-search-layout__item, [class*="polycard"]').length;
           const anterior = window.__cardsAnterior;
           window.__cardsAnterior = n;
-          return n > 0 && n === anterior;
+          window.__cardsIguais = n > 0 && n === anterior ? (window.__cardsIguais || 0) + 1 : 0;
+          return window.__cardsIguais >= 4;
         },
         { timeout: 20000, polling: 1000 }
       )

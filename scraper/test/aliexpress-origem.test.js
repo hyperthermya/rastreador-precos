@@ -48,3 +48,8 @@ test("aliexpress: sem câmbio o limite é R$ 200 (não há US$ 50 pulando para c
   const r = combinarPorLimite([anuncio(199, "geral")], [anuncio(199.5, "br")], 200);
   assert.deepEqual(r.map((o) => o.url), ["geral"]);
 });
+
+test("aliexpress: câmbio abaixo de 4,00 faz o termo em dólar virar o limite (3,9 -> R$ 195)", () => {
+  assert.equal(limiteEnvioBrasilBRL({ grupo: "Estufa" }, 3.9), 195);
+  assert.equal(limiteEnvioBrasilBRL({ grupo: "Estufa" }, 4.0), 200);
+});
