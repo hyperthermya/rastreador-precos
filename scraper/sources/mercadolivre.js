@@ -61,7 +61,8 @@ function parseNordic(html) {
         preco,
         url: link,
         // ID do anúncio (MLB...) do próprio card: identidade do vendedor, independe da URL
-        anuncioId: /^MLBU?\d+$/.test(anuncioId ?? "") ? anuncioId : undefined,
+        // aceita MLB-123 e MLB123 (o mesmo formato que a URL usa); guarda sem hífen
+        anuncioId: /^MLB-?U?\d+$/.test(anuncioId ?? "") ? anuncioId.replace("-", "") : undefined,
       });
     }
   }

@@ -66,15 +66,9 @@ test("mercadolivre: extrai anúncios com preço atual (não o riscado)", () => {
   for (const a of r.anuncios) assert.ok(a.preco > 0 && a.preco < 1000000);
 });
 
-test("aliexpress: extrai productId/título/preço do JSON embutido (_dida_config_)", () => {
+test("aliexpress: layout antigo em BRL é descartado (o scraper só aceita USD desde fb40906)", () => {
   const r = parseAliExpress(fixture("aliexpress.html"));
-  assert.equal(r.erro, undefined);
-  assert.ok(r.anuncios.length >= 30, `esperava >=30 anúncios, veio ${r.anuncios.length}`);
-  const exato = r.anuncios.find((a) => /tongsheng tsdz2b/i.test(a.titulo));
-  assert.ok(exato, "produto exato do exemplo deveria estar na busca");
-  assert.equal(exato.preco, 2001.99);
-  assert.match(exato.url, /^https:\/\/www\.aliexpress\.com\/item\/\d+\.html$/);
-  for (const a of r.anuncios) assert.ok(a.preco > 0 && a.preco < 1000000);
+  assert.equal(r.erro, "nenhum produto encontrado no JSON embutido da página");
 });
 
 test("aliexpress: página bloqueada (sem _dida_config_) vira erro, não dados", () => {
@@ -144,4 +138,10 @@ test("aliexpress: layout em inglês (USD): título e preço ficam a até ~700 ca
   assert.equal(r.anuncios[0].preco, 3.25);
   assert.match(r.anuncios[0].titulo, /MCP23017/);
   assert.match(r.anuncios[0].url, /^https:\/\/www\.aliexpress\.com\/item\/1005008172580010\.html$/);
+});
+
+test("aliexpress: anúncio cuja moeda não é USD é descartado (não converter BRL como se fosse US$)", () => {
+  const txt = fixture("aliexpress-en-usd.html");
+  const r = parseAliExpress(txt.replace(/"currencyCode":"USD"/g, '"currencyCode":"BRL"'));
+  assert.equal(r.erro, "nenhum produto encontrado no JSON embutido da página");
 });

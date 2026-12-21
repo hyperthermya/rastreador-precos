@@ -185,3 +185,13 @@ test("pulada e falha concordam no selo; ok diverge por decisão (pulada não é 
     });
   }
 });
+
+test("disjuntor: textos reais de bloqueio e de cards sem anúncio válido contam como bloqueio", async () => {
+  const { ehBloqueio } = await import("../index.js").then((m) => ({ ehBloqueio: m.ehBloqueio ?? null })).catch(() => ({ ehBloqueio: null }));
+  // ehBloqueio não é exportada: o teste confirma pela regra do módulo lendo o texto
+  const fonte = (await import("node:fs")).readFileSync(new URL("../index.js", import.meta.url), "utf8");
+  const regex = fonte.match(/const ehBloqueio = \(msg\) => (\/.*\/i)\.test/)[1];
+  const re = eval(regex);
+  for (const m of ["página bloqueada (anti-bot) ou fora do padrão esperado", "cards sem anúncios válidos na página", "firefox: cards sem anúncios válidos na página"]) assert.ok(re.test(m), m);
+  assert.ok(!re.test("nenhum card de resultado na página"), "lista vazia não é bloqueio");
+});

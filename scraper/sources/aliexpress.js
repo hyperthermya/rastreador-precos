@@ -63,6 +63,9 @@ export function parseAliExpress(html) {
     const titulo = parte.match(/"displayTitle":"([^"]+)"/)?.[1];
     const precoStr = parte.match(/"minPrice":([\d.]+)/)?.[1];
     if (!titulo || precoStr === undefined) continue;
+    // o cookie pede dólar, mas se o site devolver outra moeda o preço não pode ser convertido como se fosse US$
+    const moeda = parte.match(/"currencyCode":"([A-Z]{3})"/)?.[1];
+    if (moeda !== "USD") continue;
     const preco = Number(precoStr);
     if (!Number.isFinite(preco)) continue;
     vistos.add(id);
@@ -136,16 +139,23 @@ async function lerBusca(page, url, timeoutMs) {
 
 // última taxa obtida com sucesso, para não zerar a fonte numa falha curta da API de câmbio
 let ultimaTaxa = null;
+let ultimaFalhaCambio = null;
 
 export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, limite = 5 } = {}) {
   // busca em dólar e em inglês; o câmbio é obrigatório para devolver em R$ (sem ele, nada é gravado)
   // câmbio: se a API falhar, usa a última taxa obtida (até 48 h) e avisa no log; sem taxa nenhuma, erro
+  // falha de câmbio: não tenta de novo por 5 min (evita uma requisição por produto)
   let taxa;
+  const agora = Date.now();
   try {
+    if (ultimaFalhaCambio && agora - ultimaFalhaCambio < 5 * 60 * 1000) throw new Error("API de câmbio em falha recente");
     taxa = await taxaParaBRL("USD");
-    ultimaTaxa = { valor: taxa, em: Date.now() };
+    if (!Number.isFinite(taxa) || taxa <= 0) throw new Error(`taxa inválida (${taxa})`);
+    ultimaTaxa = { valor: taxa, em: agora };
+    ultimaFalhaCambio = null;
   } catch (e) {
-    const idade = ultimaTaxa && Date.now() - ultimaTaxa.em;
+    if (!/recente/.test(e.message)) ultimaFalhaCambio = agora;
+    const idade = ultimaTaxa && agora - ultimaTaxa.em;
     if (!ultimaTaxa || idade > 48 * 60 * 60 * 1000) {
       return { erro: `câmbio indisponível (${e.message}); preço do AliExpress não convertido` };
     }

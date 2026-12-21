@@ -40,7 +40,8 @@ function lerJson(arquivo, padrao) {
 // timeouts numa fonte que o IP do runner não consegue acessar (rodada passa de 90 min).
 const LIMITE_BLOQUEIOS = 3;
 const bloqueiosSeguidos = {};
-const ehBloqueio = (msg) => /bloqueado|HTTP 403|captcha/i.test(msg);
+// textos reais de bloqueio e de página ruim em ML e AliExpress ("bloqueada", "sem anúncios válidos")
+const ehBloqueio = (msg) => /bloquead[oa]|HTTP 403|captcha|sem anúncios válidos/i.test(msg);
 
 async function buscarComDisjuntor(nome, mod, produto) {
   if ((bloqueiosSeguidos[nome] ?? 0) >= LIMITE_BLOQUEIOS) {
