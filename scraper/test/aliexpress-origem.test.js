@@ -50,3 +50,8 @@ test("aliexpress: oferta sem URL não colapsa com outras sem URL", () => {
   const r = combinarPorLimite([{ preco: 10 }, { preco: 11 }], [], 45);
   assert.equal(r.length, 2);
 });
+
+test("aliexpress: taxa de câmbio é função pura de conversão (preço em US$ x taxa)", () => {
+  const [o] = paraBRL([{ preco: 2, url: "u" }], 5.6);
+  assert.equal(o.preco, 11.2);
+});

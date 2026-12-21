@@ -134,13 +134,23 @@ async function lerBusca(page, url, timeoutMs) {
   return parseAliExpress(await page.content());
 }
 
+// última taxa obtida com sucesso, para não zerar a fonte numa falha curta da API de câmbio
+let ultimaTaxa = null;
+
 export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, limite = 5 } = {}) {
   // busca em dólar e em inglês; o câmbio é obrigatório para devolver em R$ (sem ele, nada é gravado)
+  // câmbio: se a API falhar, usa a última taxa obtida (até 48 h) e avisa no log; sem taxa nenhuma, erro
   let taxa;
   try {
     taxa = await taxaParaBRL("USD");
+    ultimaTaxa = { valor: taxa, em: Date.now() };
   } catch (e) {
-    return { erro: `câmbio indisponível (${e.message}); preço do AliExpress não convertido` };
+    const idade = ultimaTaxa && Date.now() - ultimaTaxa.em;
+    if (!ultimaTaxa || idade > 48 * 60 * 60 * 1000) {
+      return { erro: `câmbio indisponível (${e.message}); preço do AliExpress não convertido` };
+    }
+    taxa = ultimaTaxa.valor;
+    console.log(`  aliexpress: câmbio indisponível (${e.message}); usando taxa de ${Math.round(idade / 3600000)} h atrás`);
   }
   const termo = produto.aliexpressBusca ?? produto.palavrasChave;
   const slug = paraSlug(termo);
