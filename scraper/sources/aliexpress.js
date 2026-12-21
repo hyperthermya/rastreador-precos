@@ -130,31 +130,9 @@ function paraSlug(termo) {
 // `produto.aliexpressBusca` (opcional) sobrescreve `palavrasChave` quando o termo em
 // português não existe no catálogo do AliExpress (ex.: peças de e-bike em inglês/chinês).
 // Modo de envio: true = só anúncios enviados do Brasil (grupo Bike por padrão);
-// false = importados permitidos, mas acima de um limite de preço só entram anúncios enviados do Brasil.
+// false = importados permitidos, sem limite de preço.
 export function ehDoBrasil(produto) {
   return produto.aliexpressDoBrasil ?? produto.grupo === "Bike";
-}
-
-// Limite em US$ a partir do qual um importado só vale se for enviado do Brasil.
-// Padrão US$ 45 (campo aliexpressLocalAcimaUSD no produto). Sem câmbio: o preço já é em dólar.
-export function limiteEnvioBrasilUSD(produto) {
-  return produto.aliexpressLocalAcimaUSD ?? 45;
-}
-
-// Junta as duas buscas (preços em US$). Abaixo do limite entra tudo que a geral trouxe;
-// acima do limite, só o que é enviado do Brasil. Sem repetir a mesma URL. Função pura (testável).
-export function combinarPorLimite(geral, soBrasil, limiteUSD) {
-  const vistos = new Set();
-  const saida = [];
-  for (const o of [...geral.filter((x) => x.preco < limiteUSD), ...soBrasil]) {
-    // sem URL (undefined ou null) não há como saber se é o mesmo anúncio: não deduplica
-    if (o.url != null) {
-      if (vistos.has(o.url)) continue;
-      vistos.add(o.url);
-    }
-    saida.push(o);
-  }
-  return saida;
 }
 
 // O painel trabalha em R$: converte o preço de US$ para R$ pelo câmbio do dia.
@@ -254,7 +232,6 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
   const urlBrasil = `${base}?g=y&SearchText=${encodeURIComponent(termo).replace(/%20/g, "+")}&selectedSwitches=filterCode:shipfrom`;
   const urlGeral = `${base}${freteGratis ? "?g=y" : ""}`;
   const soBrasil = ehDoBrasil(produto);
-  const limiteUSD = limiteEnvioBrasilUSD(produto);
 
   const browser = await getBrowser();
   const page = await browser.newPage();
@@ -271,31 +248,19 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
     await page.goto("https://www.aliexpress.com/", { waitUntil: "domcontentloaded", timeout: timeoutMs });
     await new Promise((r) => setTimeout(r, 1500));
 
-    // limites de preço do produto são em R$: a comparação é feita convertendo o preço para R$
-    const filtrar = (lista) =>
-      lista
-        .filter((o) => tituloRelevante(o.titulo, produto))
-        .filter((o) => {
-          const brl = o.preco * taxa;
-          return brl >= (produto.precoMin ?? 0) && brl <= (produto.precoMax ?? Infinity);
-        });
+    // sem limite de preço no AliExpress: só o filtro de título relevante
+    const filtrar = (lista) => lista.filter((o) => tituloRelevante(o.titulo, produto));
 
-    const local = await lerBusca(page, urlBrasil, timeoutMs);
     let candidatos;
     if (soBrasil) {
+      // grupo Bike: só anúncios enviados do Brasil (regra de origem do envio, não de preço)
+      const local = await lerBusca(page, urlBrasil, timeoutMs);
       if (local.erro) return { erro: local.erro };
       candidatos = filtrar(local.anuncios);
     } else {
       const geral = await lerBusca(page, urlGeral, timeoutMs);
-      // uma busca que falha não derruba a outra; só falham as duas juntas
-      if (local.erro && geral.erro) return { erro: geral.erro };
-      if (local.erro) console.log(`  aliexpress: busca só-Brasil falhou (${local.erro}); usando a geral`);
-      if (geral.erro) console.log(`  aliexpress: busca geral falhou (${geral.erro}); usando a só-Brasil`);
-      candidatos = combinarPorLimite(
-        geral.erro ? [] : filtrar(geral.anuncios),
-        local.erro ? [] : filtrar(local.anuncios),
-        limiteUSD
-      );
+      if (geral.erro) return { erro: geral.erro };
+      candidatos = filtrar(geral.anuncios);
     }
 
     const relevantes = candidatos.sort((a, b) => a.preco - b.preco).slice(0, limite);
