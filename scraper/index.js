@@ -10,6 +10,9 @@ import * as buscape from "./sources/buscape.js";
 import * as pelando from "./sources/pelando.js";
 import * as promobit from "./sources/promobit.js";
 import { precoNaFaixa, tituloRelevante } from "./lib.js";
+
+// faixa de preço do produto (R$) vale para as fontes, exceto AliExpress (travas removidas)
+const dentroDaFaixa = (o, produto) => o.fonte === "aliexpress" || precoNaFaixa(o.preco, produto);
 import { realpathSync } from "node:fs";
 import { processarAlertas } from "./alert.js";
 import { buscarCupons, alertarCuponsNovos } from "./cupons.js";
@@ -68,7 +71,7 @@ function reaproveitarAnteriores(nome, resultado, anterior, produto, agora) {
   const idadeMs = ultimoOkEm ? Date.parse(agora) - Date.parse(ultimoOkEm) : Infinity;
   const fresco = idadeMs < STALE_MS;
   const ofertas = (anterior?.ofertas ?? []).filter(
-    (o) => o.fonte === nome && tituloRelevante(o.titulo, produto) && precoNaFaixa(o.preco, produto)
+    (o) => o.fonte === nome && tituloRelevante(o.titulo, produto) && dentroDaFaixa(o, produto)
   );
   const promocoes = (anterior?.promocoes ?? []).filter((o) => o.fonte === nome);
   resultado.ofertas.push(...ofertas.map((o) => ({ ...o, desatualizado: !fresco })));
@@ -163,7 +166,7 @@ async function coletarProduto(produto, anterior, agora, fontes = FONTES) {
   const candidatas = [
     ...resultado.ofertas,
     ...resultado.promocoes.filter((p) => p.fonte === "promobit" && p.preco != null),
-  ].filter((o) => precoNaFaixa(o.preco, produto));
+  ].filter((o) => dentroDaFaixa(o, produto));
   const frescas = candidatas.filter((o) => !o.desatualizado);
   resultado.melhorOferta = (frescas.length ? frescas : candidatas).sort((a, b) => a.preco - b.preco)[0] ?? null;
   return resultado;
