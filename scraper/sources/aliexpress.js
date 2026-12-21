@@ -60,6 +60,7 @@ export function parseAliExpress(html) {
   const partes = html.split('"productId":"').slice(1);
   if (partes.length === 0) return { erro: "layout não reconhecido: nenhum productId no JSON embutido" };
   let descartadosPorMoeda = 0;
+  let descartadosSemMoeda = 0;
   for (const bruto of partes) {
     // limite de tamanho: o último trecho não pode carregar o resto da página (rodapé etc.)
     const parte = bruto.slice(0, 1500);
@@ -69,7 +70,12 @@ export function parseAliExpress(html) {
     const precoStr = parte.match(/"minPrice":([\d.]+)/)?.[1];
     if (!titulo || precoStr === undefined) continue;
     // o cookie pede dólar, mas se o site devolver outra moeda o preço não pode ser convertido como se fosse US$
+    // campo ausente é problema de layout (não entra na contagem de moeda); moeda diferente é o cookie que não valeu
     const moeda = parte.match(/"currencyCode":"([A-Z]{3})"/)?.[1];
+    if (moeda === undefined) {
+      descartadosSemMoeda++;
+      continue;
+    }
     if (moeda !== "USD") {
       descartadosPorMoeda++;
       continue;
@@ -84,6 +90,9 @@ export function parseAliExpress(html) {
       preco,
       url: `https://www.aliexpress.com/item/${id}.html`,
     });
+  }
+  if (anuncios.length === 0 && descartadosSemMoeda > 0 && descartadosPorMoeda === 0) {
+    return { erro: `layout sem campo de moeda: ${descartadosSemMoeda} anúncios sem currencyCode` };
   }
   if (anuncios.length === 0 && descartadosPorMoeda > 0) {
     return { erro: `moeda não USD: ${descartadosPorMoeda} anúncios descartados (o cookie de dólar não valeu)` };
@@ -159,14 +168,14 @@ export function decidirTaxa({ resultado, ultima, agora }) {
     }
     resultado = { erro: `taxa inválida (${resultado.taxa})` };
   }
-  const motivo = resultado.emCooldown ? "falha recente da API de câmbio" : resultado.erro;
+  const motivo = resultado.emCooldown ? `falha recente (${resultado.motivo ?? "API de câmbio"})` : resultado.erro;
   if (ultima && agora - ultima.em <= JANELA_USO_MS) {
     const horas = Math.round((agora - ultima.em) / 3600000);
     return {
       valor: ultima.valor,
       nova: null,
       falhou: true,
-      aviso: `câmbio indisponível (${motivo}); usando taxa de ${horas} h atrás`,
+      aviso: `câmbio indisponível (${motivo}); usando taxa de ${horas < 1 ? "menos de 1" : horas} h atrás`,
     };
   }
   return { erro: `câmbio indisponível (${motivo}); preço do AliExpress não convertido`, falhou: true };
@@ -175,11 +184,21 @@ export function decidirTaxa({ resultado, ultima, agora }) {
 // estado do câmbio entre buscas da mesma rodada
 let ultimaTaxa = null;
 let falhaCambioEm = 0;
+let motivoFalhaCambio = null;
 const COOLDOWN_CAMBIO_MS = 5 * 60 * 1000;
+
+// transição do estado do câmbio depois de uma decisão. Função pura (testável).
+// Sucesso zera a falha; falha real marca o instante e o motivo; cooldown não remarca.
+export function proximoEstadoCambio({ d, emCooldown, falhaEm, motivo, agora }) {
+  if (d.nova) return { ultima: d.nova, falhaEm: 0, motivo: null };
+  if (d.falhou && !emCooldown) return { ultima: null, falhaEm: agora, motivo };
+  return { ultima: null, falhaEm, motivo: motivo ?? null };
+}
 
 export function resetarCambio() {
   ultimaTaxa = null;
   falhaCambioEm = 0;
+  motivoFalhaCambio = null;
 }
 
 export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, limite = 5 } = {}) {
@@ -187,7 +206,7 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
   const agora = Date.now();
   let resultado;
   if (falhaCambioEm && agora - falhaCambioEm < COOLDOWN_CAMBIO_MS) {
-    resultado = { emCooldown: true };
+    resultado = { emCooldown: true, motivo: motivoFalhaCambio };
   } else {
     try {
       resultado = { taxa: await taxaParaBRL("USD") };
@@ -196,11 +215,16 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
     }
   }
   const d = decidirTaxa({ resultado, ultima: ultimaTaxa, agora });
-  if (d.nova) {
-    ultimaTaxa = d.nova;
-    falhaCambioEm = 0;
-  }
-  if (d.falhou && !resultado.emCooldown) falhaCambioEm = agora;
+  const estado = proximoEstadoCambio({
+    d,
+    emCooldown: !!resultado.emCooldown,
+    falhaEm: falhaCambioEm,
+    motivo: resultado.erro ?? (resultado.taxa !== undefined ? `taxa inválida (${resultado.taxa})` : motivoFalhaCambio),
+    agora,
+  });
+  if (estado.ultima) ultimaTaxa = estado.ultima;
+  falhaCambioEm = estado.falhaEm;
+  motivoFalhaCambio = estado.motivo;
   if (d.erro) return { erro: d.erro };
   if (d.aviso) console.log(`  aliexpress: ${d.aviso}`);
   const taxa = d.valor;

@@ -275,8 +275,8 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
         // respeitando o teto da rodada
         if (!process.env.FIREFOX_PATH) throw e;
         const limite = limiteFirefox();
-        // a mensagem NÃO repete o erro original: "bloqueado" aqui seria contado pelo disjuntor,
-        // e o que se esgotou foi a cota da rodada, não o site
+        // a mensagem REPETE a causa (desde 09f753d): um bloqueio real que chegou ao teto conta como strike
+        // no disjuntor; o teto em si não é bloqueio, mas a causa precisa aparecer no log
         if (!reservarFirefox(limite)) {
           throw new Error(`teto de Firefox atingido (${usosDoFirefox()}/${limite}); busca não tentada (causa: ${e.message})`);
         }

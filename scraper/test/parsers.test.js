@@ -150,3 +150,9 @@ test("aliexpress: página sem productId diz 'layout não reconhecido' (não 'nen
   const r = parseAliExpress('<html>_dida_config_ {"outra":1}</html>');
   assert.match(r.erro, /^layout não reconhecido/);
 });
+
+test("aliexpress: campo currencyCode ausente vira erro de layout, não 'moeda não USD'", () => {
+  const txt = fixture("aliexpress-en-usd.html").replace(/"currencyCode":"USD",?/g, "");
+  const r = parseAliExpress(txt);
+  assert.match(r.erro, /^layout sem campo de moeda/);
+});

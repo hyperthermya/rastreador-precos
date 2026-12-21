@@ -91,5 +91,26 @@ test("câmbio: anterior com 13 h não vale mais: erro", () => {
 test("câmbio: em cooldown não é 'falha da API' e usa a anterior sem nova falha", () => {
   const d = decidirTaxa({ resultado: { emCooldown: true }, ultima: { valor: 5.5, em: 0 }, agora: 1000 });
   assert.equal(d.valor, 5.5);
-  assert.match(d.aviso, /falha recente da API de câmbio/);
+  assert.match(d.aviso, /falha recente/);
+});
+
+import { proximoEstadoCambio } from "../sources/aliexpress.js";
+
+test("câmbio: sucesso zera a falha e guarda a taxa", () => {
+  const d = { valor: 5.6, nova: { valor: 5.6, em: 9 }, falhou: false };
+  assert.deepEqual(proximoEstadoCambio({ d, emCooldown: false, falhaEm: 5, motivo: "x", agora: 9 }),
+    { ultima: { valor: 5.6, em: 9 }, falhaEm: 0, motivo: null });
+});
+
+test("câmbio: falha real marca o instante e o motivo", () => {
+  const d = { valor: 5.5, nova: null, falhou: true };
+  const s = proximoEstadoCambio({ d, emCooldown: false, falhaEm: 0, motivo: "HTTP 500", agora: 100 });
+  assert.equal(s.falhaEm, 100);
+  assert.equal(s.motivo, "HTTP 500");
+});
+
+test("câmbio: durante o cooldown NÃO remarca o instante (senão a API nunca mais é tentada)", () => {
+  const d = { valor: 5.5, nova: null, falhou: true };
+  const s = proximoEstadoCambio({ d, emCooldown: true, falhaEm: 100, motivo: "HTTP 500", agora: 200 });
+  assert.equal(s.falhaEm, 100);
 });
