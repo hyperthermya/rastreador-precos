@@ -86,43 +86,56 @@ function paraSlug(termo) {
 // `produto.aliexpressBusca` (opcional) sobrescreve `palavrasChave` quando o termo em
 // português não existe no catálogo do AliExpress (ex.: peças de e-bike em inglês/chinês).
 // Modo de envio: true = só anúncios enviados do Brasil (grupo Bike por padrão);
-// false = importados permitidos, com teto em dólar (`aliexpressImportadoMaxUSD`, padrão 50).
+// false = importados permitidos, mas acima de um limite de preço só entram anúncios enviados do Brasil.
 export function ehDoBrasil(produto) {
   return produto.aliexpressDoBrasil ?? produto.grupo === "Bike";
 }
 
-// Teto de preço para importados, em BRL. `taxaUSD` = quantos BRL vale 1 USD.
-// Função pura (testável). Produtos de envio do Brasil não têm teto aqui.
-export function precoDentroDoTeto(preco, produto, taxaUSD) {
-  if (ehDoBrasil(produto) || taxaUSD == null) return true;
-  const tetoUSD = produto.aliexpressImportadoMaxUSD ?? 50;
-  return preco <= tetoUSD * taxaUSD;
+// Limite (em BRL) a partir do qual um importado deixa de valer e só o envio do Brasil entra.
+// Regra: US$ 50 ou R$ 200, o que vier primeiro (o menor dos dois). Sem câmbio, vale só R$ 200.
+// Campos opcionais no produto: aliexpressLocalAcimaUSD (padrão 50), aliexpressLocalAcimaBRL (padrão 200).
+export function limiteEnvioBrasilBRL(produto, taxaUSD) {
+  const limites = [produto.aliexpressLocalAcimaBRL ?? 200];
+  if (taxaUSD != null) limites.push((produto.aliexpressLocalAcimaUSD ?? 50) * taxaUSD);
+  return Math.min(...limites);
+}
+
+// Junta a busca geral com a busca só-Brasil: abaixo do limite vale a geral;
+// a partir do limite, só os anúncios que a busca só-Brasil devolveu. Função pura (testável).
+export function combinarPorLimite(geral, soBrasil, limiteBRL) {
+  return [
+    ...geral.filter((o) => o.preco < limiteBRL),
+    ...soBrasil.filter((o) => o.preco >= limiteBRL),
+  ];
+}
+
+async function lerBusca(page, url, timeoutMs) {
+  await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs });
+  // dá um tempo pro _dida_config_ terminar de montar (mesmo sendo SSR, alguns
+  // campos são hidratados/ajustados por JS logo após o DOM inicial)
+  await new Promise((r) => setTimeout(r, 1500));
+  return parseAliExpress(await page.content());
 }
 
 export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, limite = 5 } = {}) {
-  // câmbio só é necessário quando importados são permitidos (teto em dólar)
+  const termo = produto.aliexpressBusca ?? produto.palavrasChave;
+  const slug = paraSlug(termo);
+  const base = `https://pt.aliexpress.com/w/wholesale-${slug}.html`;
+  // filtro "Enviado de: Brasil" do próprio site
+  const urlBrasil = `${base}?g=y&SearchText=${encodeURIComponent(termo).replace(/%20/g, "+")}&selectedSwitches=filterCode:shipfrom`;
+  const urlGeral = `${base}${freteGratis ? "?g=y" : ""}`;
+  const soBrasil = ehDoBrasil(produto);
+
+  // câmbio só entra no limite de US$ (produtos de envio do Brasil não usam limite)
   let taxaUSD = null;
-  let soBrasilPorCambio = false;
-  if (!ehDoBrasil(produto)) {
+  if (!soBrasil) {
     try {
       taxaUSD = await taxaParaBRL("USD");
     } catch (e) {
-      // sem câmbio não há teto em US$: importados não entram nesta busca (cai para só envio do Brasil)
-      soBrasilPorCambio = true;
-      console.log(`  aliexpress: câmbio indisponível (${e.message}); busca só com envio do Brasil`);
+      console.log(`  aliexpress: câmbio indisponível (${e.message}); limite só em R$ 200`);
     }
   }
-  const termo = produto.aliexpressBusca ?? produto.palavrasChave;
-  const slug = paraSlug(termo);
-  // Por padrão só anúncios ENVIADOS DO BRASIL (filtro "Enviado de" do site): evita
-  // imposto de importação/taxação. 
-  // Padrão: ligado para o grupo Bike, desligado para os demais (componentes de estufa quase
-  // não têm anúncio enviado do Brasil). `aliexpressDoBrasil: true/false` no produto manda.
-  const doBrasil = ehDoBrasil(produto) || soBrasilPorCambio;
-  const sufixoFrete = doBrasil
-    ? `?g=y&SearchText=${encodeURIComponent(termo).replace(/%20/g, "+")}&selectedSwitches=filterCode:shipfrom`
-    : freteGratis ? "?g=y" : "";
-  const url = `https://pt.aliexpress.com/w/wholesale-${slug}.html${sufixoFrete}`;
+  const limiteBRL = limiteEnvioBrasilBRL(produto, taxaUSD);
 
   const browser = await getBrowser();
   const page = await browser.newPage();
@@ -141,22 +154,24 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
     // `xman_us_f` só existem depois de passar pela home).
     await page.goto("https://pt.aliexpress.com/", { waitUntil: "domcontentloaded", timeout: timeoutMs });
     await new Promise((r) => setTimeout(r, 1500));
-    await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs });
-    // dá um tempo pro _dida_config_ terminar de montar (mesmo sendo SSR, alguns
-    // campos são hidratados/ajustados por JS logo após o DOM inicial)
-    await new Promise((r) => setTimeout(r, 1500));
 
-    const html = await page.content();
-    const r = parseAliExpress(html);
-    if (r.erro) return { erro: r.erro };
+    const filtrar = (lista) =>
+      lista
+        .filter((o) => tituloRelevante(o.titulo, produto))
+        .filter((o) => o.preco >= (produto.precoMin ?? 0) && o.preco <= (produto.precoMax ?? Infinity));
 
-    const relevantes = r.anuncios
-      .filter((o) => tituloRelevante(o.titulo, produto))
-      .filter((o) => o.preco >= (produto.precoMin ?? 0) && o.preco <= (produto.precoMax ?? Infinity))
-      .filter((o) => precoDentroDoTeto(o.preco, produto, taxaUSD))
-      .sort((a, b) => a.preco - b.preco)
-      .slice(0, limite);
+    const local = await lerBusca(page, urlBrasil, timeoutMs);
+    if (local.erro) return { erro: local.erro };
+    let candidatos;
+    if (soBrasil) {
+      candidatos = filtrar(local.anuncios);
+    } else {
+      const geral = await lerBusca(page, urlGeral, timeoutMs);
+      if (geral.erro) return { erro: geral.erro };
+      candidatos = combinarPorLimite(filtrar(geral.anuncios), filtrar(local.anuncios), limiteBRL);
+    }
 
+    const relevantes = candidatos.sort((a, b) => a.preco - b.preco).slice(0, limite);
     return { ofertas: relevantes };
   } catch (e) {
     return { erro: e.message };
