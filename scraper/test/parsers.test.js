@@ -207,6 +207,7 @@ test("ML: valor de string igual ao nome da chave não confunde a leitura (tipo:i
   assert.equal(valorDeNivelUm('{"tipo":"id","id":"MLB1"}', "id"), "MLB1");
   assert.equal(valorDeNivelUm('{"tipo":"url","url":"https://x"}', "url"), "https://x");
   assert.equal(valorDeNivelUm('{"tipo":"id"}', "id"), undefined);
+  assert.equal(valorDeNivelUm('{"tipo":"id","meta":{"id":"errado"},"id":"MLB1"}', "id"), "MLB1");
 });
 
 test("ML: valorDeNivelUm: null literal vira undefined; chave com nome dentro de outra não casa", () => {
