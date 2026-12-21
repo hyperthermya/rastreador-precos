@@ -168,8 +168,9 @@ function objetoEm(texto, i) {
 }
 
 // Valor de uma chave do primeiro nível de um objeto JSON (ignora chaves de níveis mais fundos e strings).
-function valorDeNivelUm(obj, chave) {
-  const alvo = `"${chave}":"`;
+// Valor de chave de nível 1 de um objeto JSON. Aceita string e valor não-string (número, true, null).
+export function valorDeNivelUm(obj, chave) {
+  const alvo = `"${chave}":`;
   let prof = 0;
   let emStr = false;
   for (let k = 0; k < obj.length; k++) {
@@ -182,8 +183,13 @@ function valorDeNivelUm(obj, chave) {
     if (c === '"') {
       if (prof === 1 && obj.startsWith(alvo, k)) {
         const ini = k + alvo.length;
-        const fim = obj.indexOf('"', ini);
-        return fim < 0 ? undefined : obj.slice(ini, fim);
+        if (obj[ini] === '"') {
+          const fim = obj.indexOf('"', ini + 1);
+          return fim < 0 ? undefined : obj.slice(ini + 1, fim);
+        }
+        // valor sem aspas: lê até o próximo separador
+        const cru = obj.slice(ini).match(/^[^,}\]]*/)[0].trim();
+        return cru === "" ? undefined : cru;
       }
       emStr = true;
     } else if (c === "{") prof++;

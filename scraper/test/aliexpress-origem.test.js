@@ -125,3 +125,9 @@ test("câmbio: falha real não apaga a última taxa válida (ultima null = não 
   const s = proximoEstadoCambio({ d, emCooldown: false, falhaEm: 0, motivo: "HTTP 500", agora: 100 });
   assert.equal(s.ultima, null);
 });
+
+test("combinarPorLimite: url null não deduplica (duas ofertas sem URL continuam)", () => {
+  const a = { fonte: "aliexpress", preco: 1, url: null, titulo: "A" };
+  const b = { fonte: "aliexpress", preco: 2, url: null, titulo: "B" };
+  assert.equal(combinarPorLimite([a, b], [], 45).length, 2);
+});

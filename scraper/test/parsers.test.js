@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseAmazon, parseAmazonBusca } from "../sources/amazon.js";
-import { parseMercadoLivre } from "../sources/mercadolivre.js";
+import { parseMercadoLivre, valorDeNivelUm } from "../sources/mercadolivre.js";
 import { parsePelando } from "../sources/pelando.js";
 import { parsePromobit } from "../sources/promobit.js";
 import { parseComparador } from "../sources/comparador.js";
@@ -183,4 +183,20 @@ test("aliexpress: título com aspas escapadas (polegada) não é truncado", () =
   const html = '<html>_dida_config_ "productId":"1005000000000009","title":{"displayTitle":"MTB Tube 26\\" 27.5\\" 29\\" Alumínio"},"prices":{"salePrice":{"currencyCode":"USD","minPrice":3.5}}</html>';
   const r = parseAliExpress(html);
   assert.equal(r.anuncios[0].titulo, 'MTB Tube 26" 27.5" 29" Alumínio');
+});
+
+test("ML: valorDeNivelUm lê valor string e valor numérico/literal (id 123 não vira undefined)", () => {
+  assert.equal(valorDeNivelUm('{"id":"MLB1","url":"https://x"}', "id"), "MLB1");
+  assert.equal(valorDeNivelUm('{"id":123,"url":"https://x"}', "id"), "123");
+  assert.equal(valorDeNivelUm('{"id":123,"url":"https://x"}', "url"), "https://x");
+  assert.equal(valorDeNivelUm('{"a":{"id":"no-aninhado"},"ok":true}', "ok"), "true");
+  assert.equal(valorDeNivelUm('{"a":{"id":"no-aninhado"}}', "id"), undefined);
+});
+
+test("aliexpress: productId numérico também separa os anúncios", () => {
+  const html = '<html>_dida_config_ "productId":1005000000000009,"displayTitle":"Tubo 26 Alumínio","minPrice":1.25,"currencyCode":"USD" "productId":"1005000000000010","displayTitle":"Outro","minPrice":2.5,"currencyCode":"USD"</html>';
+  const r = parseAliExpress(html);
+  assert.equal(r.anuncios.length, 2);
+  assert.match(r.anuncios[0].url, /1005000000000009/);
+  assert.match(r.anuncios[1].url, /1005000000000010/);
 });

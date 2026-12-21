@@ -57,7 +57,8 @@ export function parseAliExpress(html) {
   // desse trecho, para que um anúncio sem título nunca leve o título de outro (com a URL de um terceiro)
   const anuncios = [];
   const vistos = new Set();
-  const partes = html.split('"productId":"').slice(1);
+  // aceita "productId":"123" e "productId":123 (a forma numérica não está observada; é defesa)
+  const partes = html.split(/"productId":"?/).slice(1);
   if (partes.length === 0) return { erro: "layout não reconhecido: nenhum productId no JSON embutido" };
   let descartadosPorMoeda = 0;
   let descartadosSemMoeda = 0;
@@ -69,7 +70,7 @@ export function parseAliExpress(html) {
     const parte = i === partes.length - 1 && partes[i].includes("</script>")
       ? partes[i].slice(0, partes[i].indexOf("</script>"))
       : partes[i];
-    const id = parte.match(/^(\d+)"/)?.[1];
+    const id = parte.match(/^(\d+)/)?.[1];
     if (!id || vistos.has(id)) continue;
     // string JSON: aceita aspas escapadas (título com polegada, ex.: 26\\") e desfaz o escape
     const tituloBruto = parte.match(/"displayTitle":"((?:[^"\\]|\\.)*)"/)?.[1];
@@ -146,8 +147,8 @@ export function combinarPorLimite(geral, soBrasil, limiteUSD) {
   const vistos = new Set();
   const saida = [];
   for (const o of [...geral.filter((x) => x.preco < limiteUSD), ...soBrasil]) {
-    // sem URL não há como saber se é o mesmo anúncio: não deduplica
-    if (o.url !== undefined) {
+    // sem URL (undefined ou null) não há como saber se é o mesmo anúncio: não deduplica
+    if (o.url != null) {
       if (vistos.has(o.url)) continue;
       vistos.add(o.url);
     }

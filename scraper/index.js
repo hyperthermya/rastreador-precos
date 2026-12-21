@@ -81,7 +81,8 @@ function reaproveitarAnteriores(nome, resultado, anterior, produto, agora) {
 // é o vendedor (merchantName/storeName), e a chave usa loja + título + preço.
 export function chaveOferta(o) {
   // MLB só conta para a fonte mercadolivre: em outras URLs, um "MLB" na query não é o anúncio
-  const mlb = o.anuncioId ?? (o.fonte === "mercadolivre" ? (String(o.url ?? "").match(/MLB-?U?\d+/i) || [])[0] : undefined);
+  // o anuncioId também só vale para o Mercado Livre (guarda na fonte, não só na URL)
+  const mlb = o.fonte === "mercadolivre" ? (o.anuncioId ?? (String(o.url ?? "").match(/MLB-?U?\d+/i) || [])[0]) : undefined;
   const alvo = mlb
     ? `anuncio:${mlb.toUpperCase().replace("-", "")}`
     : `loja:${String(o.loja ?? o.fonte).trim().toLowerCase()}|titulo:${String(o.titulo).trim().toLowerCase()}`;

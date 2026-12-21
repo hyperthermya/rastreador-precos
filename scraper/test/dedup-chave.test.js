@@ -40,3 +40,10 @@ test("chave do ML: mesmo MLB com preços diferentes colapsa (o preço muda entre
   const b = chaveOferta({ fonte: "mercadolivre", loja: "Mercado Livre", titulo: "x", preco: 179.9, url: "https://produto.mercadolivre.com.br/MLB-111-x" });
   assert.equal(a, b);
 });
+
+test("chaveOferta: anuncioId de outra fonte não identifica anúncio do ML", () => {
+  const outra = { fonte: "zoom", loja: "Zoom", titulo: "Amplificador", preco: 10, anuncioId: "MLB1234567890" };
+  const outra2 = { fonte: "zoom", loja: "Zoom", titulo: "Outro produto", preco: 20, anuncioId: "MLB1234567890" };
+  assert.notEqual(chaveOferta(outra), chaveOferta(outra2));
+  assert.ok(!chaveOferta(outra).includes("MLB"));
+});
