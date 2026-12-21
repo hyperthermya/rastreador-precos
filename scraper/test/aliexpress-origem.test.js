@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ehDoBrasil, paraBRL } from "../sources/aliexpress.js";
+import { ehDoBrasil, paraBRL, escolherBusca } from "../sources/aliexpress.js";
 
 const anuncio = (preco, url) => ({ fonte: "aliexpress", preco, url });
 
@@ -90,4 +90,57 @@ test("câmbio: falha real não apaga a última taxa válida (ultima null = não 
   const d = { valor: 5.5, nova: null, falhou: true };
   const s = proximoEstadoCambio({ d, emCooldown: false, falhaEm: 0, motivo: "HTTP 500", agora: 100 });
   assert.equal(s.ultima, null);
+});
+
+// escolherBusca: leitores falsos; filtrar é identidade. Cada teste diz o que o código faz.
+const identidade = (lista) => lista;
+const ok = (anuncios) => ({ anuncios });
+const comErro = (erro) => ({ erro });
+
+test("escolherBusca: grupo Bike lê só a busca só-Brasil e não toca na geral", async () => {
+  let geralChamada = false;
+  const r = await escolherBusca({
+    soBrasil: true,
+    lerLocal: async () => ok([anuncio(20, "br")]),
+    lerGeral: async () => { geralChamada = true; return ok([anuncio(10, "x")]); },
+    filtrar: identidade,
+  });
+  assert.equal(geralChamada, false);
+  assert.deepEqual(r.candidatos.map((o) => o.url), ["br"]);
+});
+
+test("escolherBusca: erro da busca só-Brasil do Bike vira erro do produto (sem cair para a geral)", async () => {
+  let geralChamada = false;
+  const r = await escolherBusca({
+    soBrasil: true,
+    lerLocal: async () => comErro("HTTP 403"),
+    lerGeral: async () => { geralChamada = true; return ok([]); },
+    filtrar: identidade,
+  });
+  assert.equal(r.erro, "HTTP 403");
+  assert.equal(geralChamada, false);
+});
+
+test("escolherBusca: grupo fora do Bike lê só a geral e não toca na só-Brasil", async () => {
+  let localChamada = false;
+  const r = await escolherBusca({
+    soBrasil: false,
+    lerLocal: async () => { localChamada = true; return ok([]); },
+    lerGeral: async () => ok([anuncio(30, "geral")]),
+    filtrar: identidade,
+  });
+  assert.equal(localChamada, false);
+  assert.deepEqual(r.candidatos.map((o) => o.url), ["geral"]);
+});
+
+test("escolherBusca: erro da busca geral derruba o produto (sem segunda fonte; decisão em D-8)", async () => {
+  let localChamada = false;
+  const r = await escolherBusca({
+    soBrasil: false,
+    lerLocal: async () => { localChamada = true; return ok([anuncio(20, "br")]); },
+    lerGeral: async () => comErro("timeout"),
+    filtrar: identidade,
+  });
+  assert.equal(r.erro, "timeout");
+  assert.equal(localChamada, false);
 });

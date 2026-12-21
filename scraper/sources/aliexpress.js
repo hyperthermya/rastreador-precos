@@ -135,6 +135,19 @@ export function ehDoBrasil(produto) {
   return produto.aliexpressDoBrasil ?? produto.grupo === "Bike";
 }
 
+// Escolhe a busca: grupo Bike só lê a busca só-Brasil (regra de origem); os demais
+// leem a geral. Erro da busca lida vira erro do produto. Função pura: os leitores são injetados.
+export async function escolherBusca({ soBrasil, lerLocal, lerGeral, filtrar }) {
+  if (soBrasil) {
+    const local = await lerLocal();
+    if (local.erro) return { erro: local.erro };
+    return { candidatos: filtrar(local.anuncios) };
+  }
+  const geral = await lerGeral();
+  if (geral.erro) return { erro: geral.erro };
+  return { candidatos: filtrar(geral.anuncios) };
+}
+
 // O painel trabalha em R$: converte o preço de US$ para R$ pelo câmbio do dia.
 // Guarda o valor original em precoUSD. Função pura (testável).
 export function paraBRL(ofertas, taxa) {
@@ -257,17 +270,14 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
           return brl >= (produto.precoMin ?? 0) && brl <= (produto.precoMax ?? Infinity);
         });
 
-    let candidatos;
-    if (soBrasil) {
-      // grupo Bike: só anúncios enviados do Brasil (regra de origem do envio, não de preço)
-      const local = await lerBusca(page, urlBrasil, timeoutMs);
-      if (local.erro) return { erro: local.erro };
-      candidatos = filtrar(local.anuncios);
-    } else {
-      const geral = await lerBusca(page, urlGeral, timeoutMs);
-      if (geral.erro) return { erro: geral.erro };
-      candidatos = filtrar(geral.anuncios);
-    }
+    const escolha = await escolherBusca({
+      soBrasil,
+      lerLocal: () => lerBusca(page, urlBrasil, timeoutMs),
+      lerGeral: () => lerBusca(page, urlGeral, timeoutMs),
+      filtrar,
+    });
+    if (escolha.erro) return { erro: escolha.erro };
+    const candidatos = escolha.candidatos;
 
     const relevantes = candidatos.sort((a, b) => a.preco - b.preco).slice(0, limite);
     return { ofertas: paraBRL(relevantes, taxa) };
