@@ -81,23 +81,35 @@ export async function paginaNoFirefox(url) {
       headless: true,
       executablePath: process.env.FIREFOX_PATH,
       args: ["--no-remote"],
+      // idioma por preferência do navegador, em vez de setExtraHTTPHeaders (que intercepta a requisição no BiDi)
+      extraPrefsFirefox: { "intl.accept_languages": "pt-BR,pt" },
       timeout: 90000,
     });
   } catch (e) {
-    // o navegador nem abriu: nada foi usado, então o slot volta
-    devolverFirefox();
+    // o slot já foi contado em buscar(): tentativa que falha ao abrir também gasta cota,
+    // senão um FIREFOX_PATH errado faria o ML rodar em todos os produtos sem teto
     throw e;
   }
   try {
     const page = await browser.newPage();
-    await page.setExtraHTTPHeaders({ "Accept-Language": "pt-BR,pt;q=0.9" });
+    // viewport desktop: o padrão do Puppeteer é 800x600, e o layout muda abaixo disso
+    await page.setViewport({ width: 1366, height: 900 });
     await page.goto(url, { waitUntil: "load", timeout: 60000 });
     // espera o conteúdo da busca (cards) ou a página de bloqueio, em vez de 6 s fixos.
     // Sem nada em 15 s, cai para uma espera de 6 s e o parser decide.
+    // espera ESTABILIZAR a contagem de cards (duas leituras iguais, >0) ou um bloqueio conhecido.
+    // Um card isolado pode aparecer antes da grade; por isso não basta ver o primeiro.
     await page
       .waitForFunction(
-        () => /polycard|ui-search-layout__item|suspicious-traffic|requires JavaScript/.test(document.documentElement.outerHTML),
-        { timeout: 15000, polling: 500 }
+        () => {
+          const html = document.documentElement.outerHTML;
+          if (/suspicious-traffic|requires JavaScript/.test(html)) return true;
+          const n = (html.match(/polycard|ui-search-layout__item/g) || []).length;
+          const anterior = window.__cardsAnterior;
+          window.__cardsAnterior = n;
+          return n > 0 && n === anterior;
+        },
+        { timeout: 20000, polling: 1000 }
       )
       .catch(() => new Promise((r) => setTimeout(r, 6000)));
     return await page.content();
@@ -112,16 +124,15 @@ export async function paginaNoFirefox(url) {
 let usosFirefox = 0;
 export function limiteFirefox() {
   const v = process.env.FIREFOX_MAX_POR_RODADA;
-  if (v === undefined || v.trim() === "") return 20;
+  if (v === undefined || v.trim() === "") return 100;
   const n = Number(v);
-  if (Number.isNaN(n)) return 20;
+  if (Number.isNaN(n)) return 100;
   if (n < 0) return Infinity; // negativo = sem teto
   return Math.floor(n);
 }
-// Devolve o slot só quando o navegador nem abriu. Timeout de página conta como uso: senão o teto
-// deixaria de limitar justamente quando o Firefox está lento ou quebrado.
-export function devolverFirefox() {
-  if (usosFirefox > 0) usosFirefox--;
+// Teste: zera o contador de acionamentos (uso só em testes)
+export function resetarFirefox() {
+  usosFirefox = 0;
 }
 export function reservarFirefox(limite = limiteFirefox()) {
   if (usosFirefox >= limite) return false;
@@ -213,6 +224,8 @@ export function parseMercadoLivre(html) {
     if (preco == null) continue;
     anuncios.push({ fonte: "mercadolivre", loja: "Mercado Livre", titulo, preco, url: url.split("#")[0] });
   }
+  // cards sem nenhum preço/link válido não é resultado vazio: é página ruim, e o fallback precisa rodar
+  if (anuncios.length === 0) return { erro: "cards sem anúncios válidos na página" };
   return { anuncios };
 }
 
@@ -233,7 +246,8 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
       let viaFirefox = false;
       try {
         html = await fetchComRetry(url.split("#")[0], {
-          tentativas: 4,
+          // com Firefox configurado, o HTTP não entrega cards (ver revisão 9): uma tentativa só
+          tentativas: process.env.FIREFOX_PATH ? 1 : 4,
           headers: (tentativa) => ({
             "User-Agent": uaPorTentativa(tentativa),
             Accept: "text/html,*/*",
@@ -246,8 +260,10 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
         // respeitando o teto da rodada
         if (!process.env.FIREFOX_PATH) throw e;
         const limite = limiteFirefox();
+        // a mensagem NÃO repete o erro original: "bloqueado" aqui seria contado pelo disjuntor,
+        // e o que se esgotou foi a cota da rodada, não o site
         if (!reservarFirefox(limite)) {
-          throw new Error(`teto de Firefox atingido (${usosDoFirefox()}/${limite}): ${e.message}`);
+          throw new Error(`teto de Firefox atingido (${usosDoFirefox()}/${limite}); busca não tentada`);
         }
         console.log(`ml firefox ${usosDoFirefox()}/${limite} ${produto.id ?? produto.nome}`);
         viaFirefox = true;

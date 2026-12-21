@@ -102,11 +102,14 @@ export function precoDentroDoTeto(preco, produto, taxaUSD) {
 export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, limite = 5 } = {}) {
   // câmbio só é necessário quando importados são permitidos (teto em dólar)
   let taxaUSD = null;
+  let soBrasilPorCambio = false;
   if (!ehDoBrasil(produto)) {
     try {
       taxaUSD = await taxaParaBRL("USD");
     } catch (e) {
-      return { erro: `câmbio indisponível para o teto de US$: ${e.message}` };
+      // sem câmbio não há teto em US$: importados não entram nesta busca (cai para só envio do Brasil)
+      soBrasilPorCambio = true;
+      console.log(`  aliexpress: câmbio indisponível (${e.message}); busca só com envio do Brasil`);
     }
   }
   const termo = produto.aliexpressBusca ?? produto.palavrasChave;
@@ -115,7 +118,7 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
   // imposto de importação/taxação. 
   // Padrão: ligado para o grupo Bike, desligado para os demais (componentes de estufa quase
   // não têm anúncio enviado do Brasil). `aliexpressDoBrasil: true/false` no produto manda.
-  const doBrasil = ehDoBrasil(produto);
+  const doBrasil = ehDoBrasil(produto) || soBrasilPorCambio;
   const sufixoFrete = doBrasil
     ? `?g=y&SearchText=${encodeURIComponent(termo).replace(/%20/g, "+")}&selectedSwitches=filterCode:shipfrom`
     : freteGratis ? "?g=y" : "";

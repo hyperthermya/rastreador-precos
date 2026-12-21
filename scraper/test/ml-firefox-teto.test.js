@@ -11,10 +11,10 @@ test("reservarFirefox respeita o teto e não conta além dele", () => {
   assert.equal(usosDoFirefox() - antes, 2);
 });
 
-test("limiteFirefox usa FIREFOX_MAX_POR_RODADA ou 20 por padrão", () => {
+test("limiteFirefox usa FIREFOX_MAX_POR_RODADA ou 100 por padrão", () => {
   const antigo = process.env.FIREFOX_MAX_POR_RODADA;
   delete process.env.FIREFOX_MAX_POR_RODADA;
-  assert.equal(limiteFirefox(), 20);
+  assert.equal(limiteFirefox(), 100);
   process.env.FIREFOX_MAX_POR_RODADA = "5";
   assert.equal(limiteFirefox(), 5);
   if (antigo === undefined) delete process.env.FIREFOX_MAX_POR_RODADA;

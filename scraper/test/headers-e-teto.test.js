@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { headersNavegador } from "../lib.js";
-import { limiteFirefox, reservarFirefox, devolverFirefox, usosDoFirefox } from "../sources/mercadolivre.js";
+import { limiteFirefox, reservarFirefox, resetarFirefox, usosDoFirefox } from "../sources/mercadolivre.js";
 
 const CHROME_WIN = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36";
 const FIREFOX = "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0";
@@ -68,14 +68,12 @@ test("EdgA (Edge Android) não recebe hints", () => {
   assert.equal("sec-ch-ua" in h, false);
 });
 
-test("devolverFirefox devolve um slot (caso de falha ao abrir o navegador)", () => {
-  const antes = usosDoFirefox();
+test("o slot conta sempre: tentativa que falha não devolve cota", () => {
+  resetarFirefox();
   assert.equal(reservarFirefox(1), true);
   assert.equal(reservarFirefox(1), false);
-  devolverFirefox();
-  assert.equal(reservarFirefox(1), true);
-  devolverFirefox();
-  assert.equal(usosDoFirefox(), antes);
+  assert.equal(usosDoFirefox(), 1);
+  resetarFirefox();
 });
 
 test("pool tem 4 identidades; a primeira tentativa é Firefox e nenhuma se repete em 4 tentativas", async () => {

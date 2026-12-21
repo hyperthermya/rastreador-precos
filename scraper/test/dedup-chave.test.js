@@ -27,3 +27,9 @@ test("preço 1234.5 e \"1234.5\" são a mesma chave; preço com milhar é outra 
   assert.equal(chaveOferta({ ...base, preco: 1234.5 }), chaveOferta({ ...base, preco: "1234.5" }));
   assert.notEqual(chaveOferta({ ...base, preco: 1299.9 }), chaveOferta({ ...base, preco: "1.299,90" }));
 });
+
+test("MLB na URL de outra fonte (query) não vira identidade de anúncio", () => {
+  const a = { fonte: "zoom", loja: "Loja X", titulo: "Amp", preco: 150, url: "https://zoom.com.br/x?ref=MLB999" };
+  const b = { fonte: "buscape", loja: "Loja X", titulo: "Amp", preco: 150, url: "https://buscape.com.br/y?ref=MLB999" };
+  assert.equal(chaveOferta(a), chaveOferta(b));
+});

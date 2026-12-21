@@ -66,3 +66,11 @@ test("Nordic (F3): anuncioId do card separa vendedores mesmo sem MLB na URL", as
   assert.equal(r.anuncios.length, 2);
   assert.notEqual(chaveOferta(r.anuncios[0]), chaveOferta(r.anuncios[1]));
 });
+
+import { parseMercadoLivre as parseLegacyML } from "../sources/mercadolivre.js";
+test("legado: cards sem preço válido viram erro (aciona o fallback), não resultado vazio", () => {
+  const html = '<li class="ui-search-layout__item"><h2 class="poly-component__title">Tablet</h2><a href="https://www.mercadolivre.com.br/x/MLB1">l</a></li>';
+  const r = parseLegacyML(html);
+  assert.ok(r.erro, "esperava erro");
+  assert.equal(r.anuncios, undefined);
+});
