@@ -33,3 +33,10 @@ test("MLB na URL de outra fonte (query) não vira identidade de anúncio", () =>
   const b = { fonte: "buscape", loja: "Loja X", titulo: "Amp", preco: 150, url: "https://buscape.com.br/y?ref=MLB999" };
   assert.equal(chaveOferta(a), chaveOferta(b));
 });
+
+test("chave do ML: mesmo MLB com preços diferentes colapsa (o preço muda entre capturas)", async () => {
+  const { chaveOferta } = await import("../index.js");
+  const a = chaveOferta({ fonte: "mercadolivre", loja: "Mercado Livre", titulo: "x", preco: 199.9, url: "https://produto.mercadolivre.com.br/MLB-111-x" });
+  const b = chaveOferta({ fonte: "mercadolivre", loja: "Mercado Livre", titulo: "x", preco: 179.9, url: "https://produto.mercadolivre.com.br/MLB-111-x" });
+  assert.equal(a, b);
+});

@@ -199,3 +199,8 @@ test("disjuntor: textos reais de bloqueio, layout quebrado e moeda contam como b
   assert.ok(!ehBloqueio("nenhum card de resultado na página"));
   assert.ok(!ehBloqueio("nenhum produto encontrado no JSON embutido da página"));
 });
+
+test("disjuntor: 'layout sem campo de moeda' (09bdc08) conta como bloqueio", async () => {
+  const { ehBloqueio } = await import("../index.js");
+  assert.ok(ehBloqueio("layout sem campo de moeda: 2 sem currencyCode, 0 sem título/preço"));
+});

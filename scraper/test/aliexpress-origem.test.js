@@ -114,3 +114,14 @@ test("câmbio: durante o cooldown NÃO remarca o instante (senão a API nunca ma
   const s = proximoEstadoCambio({ d, emCooldown: true, falhaEm: 100, motivo: "HTTP 500", agora: 200 });
   assert.equal(s.falhaEm, 100);
 });
+
+test("câmbio: taxa undefined é 'taxa inválida', não 'undefined'", () => {
+  const d = decidirTaxa({ resultado: { taxa: undefined }, ultima: null, agora: 1000 });
+  assert.match(d.erro, /taxa inválida \(undefined\)/);
+});
+
+test("câmbio: falha real não apaga a última taxa válida (ultima null = não altera)", () => {
+  const d = { valor: 5.5, nova: null, falhou: true };
+  const s = proximoEstadoCambio({ d, emCooldown: false, falhaEm: 0, motivo: "HTTP 500", agora: 100 });
+  assert.equal(s.ultima, null);
+});

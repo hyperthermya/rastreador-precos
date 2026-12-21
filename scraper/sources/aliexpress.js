@@ -61,16 +61,20 @@ export function parseAliExpress(html) {
   if (partes.length === 0) return { erro: "layout não reconhecido: nenhum productId no JSON embutido" };
   let descartadosPorMoeda = 0;
   let descartadosSemMoeda = 0;
-  for (const bruto of partes) {
-    // limite de tamanho: o último trecho não pode carregar o resto da página (rodapé etc.)
-    const parte = bruto.slice(0, 1500);
+  let descartadosSemCampos = 0;
+  for (let i = 0; i < partes.length; i++) {
+    // só o último trecho precisa de teto (os demais já terminam no próximo productId);
+    // o teto é generoso: o payload real de um anúncio é longo (imagem, selling points)
+    const parte = i === partes.length - 1 ? partes[i].slice(0, 3000) : partes[i];
     const id = parte.match(/^(\d+)"/)?.[1];
     if (!id || vistos.has(id)) continue;
     const titulo = parte.match(/"displayTitle":"([^"]+)"/)?.[1];
     const precoStr = parte.match(/"minPrice":([\d.]+)/)?.[1];
-    if (!titulo || precoStr === undefined) continue;
-    // o cookie pede dólar, mas se o site devolver outra moeda o preço não pode ser convertido como se fosse US$
-    // campo ausente é problema de layout (não entra na contagem de moeda); moeda diferente é o cookie que não valeu
+    if (!titulo || precoStr === undefined) {
+      descartadosSemCampos++;
+      continue;
+    }
+    // campo de moeda ausente é layout; moeda diferente de USD é o cookie de dólar que não valeu
     const moeda = parte.match(/"currencyCode":"([A-Z]{3})"/)?.[1];
     if (moeda === undefined) {
       descartadosSemMoeda++;
@@ -91,8 +95,13 @@ export function parseAliExpress(html) {
       url: `https://www.aliexpress.com/item/${id}.html`,
     });
   }
-  if (anuncios.length === 0 && descartadosSemMoeda > 0 && descartadosPorMoeda === 0) {
-    return { erro: `layout sem campo de moeda: ${descartadosSemMoeda} anúncios sem currencyCode` };
+  // sem nenhum anúncio: campos ausentes ou sem moeda é layout (a contagem de moeda vai junto para o diagnóstico)
+  if (anuncios.length === 0 && descartadosSemMoeda + descartadosSemCampos > 0) {
+    return {
+      erro:
+        `layout sem campo de moeda: ${descartadosSemMoeda} sem currencyCode, ${descartadosSemCampos} sem título/preço` +
+        (descartadosPorMoeda ? `, ${descartadosPorMoeda} com outra moeda` : ""),
+    };
   }
   if (anuncios.length === 0 && descartadosPorMoeda > 0) {
     return { erro: `moeda não USD: ${descartadosPorMoeda} anúncios descartados (o cookie de dólar não valeu)` };
@@ -162,7 +171,7 @@ async function lerBusca(page, url, timeoutMs) {
 // ultima: { valor, em } da última taxa válida, ou null. Devolve { valor, nova, falhou, aviso } ou { erro }.
 export function decidirTaxa({ resultado, ultima, agora }) {
   const JANELA_USO_MS = 12 * 60 * 60 * 1000; // 12 h: variação de câmbio mexe na faixa de preço em R$
-  if (resultado.taxa !== undefined) {
+  if ("taxa" in resultado) {
     if (Number.isFinite(resultado.taxa) && resultado.taxa > 0) {
       return { valor: resultado.taxa, nova: { valor: resultado.taxa, em: agora }, falhou: false };
     }
@@ -189,6 +198,7 @@ const COOLDOWN_CAMBIO_MS = 5 * 60 * 1000;
 
 // transição do estado do câmbio depois de uma decisão. Função pura (testável).
 // Sucesso zera a falha; falha real marca o instante e o motivo; cooldown não remarca.
+// contrato: `ultima: null` = não altera a última taxa válida (quem chama só substitui se vier não-nulo)
 export function proximoEstadoCambio({ d, emCooldown, falhaEm, motivo, agora }) {
   if (d.nova) return { ultima: d.nova, falhaEm: 0, motivo: null };
   if (d.falhou && !emCooldown) return { ultima: null, falhaEm: agora, motivo };
@@ -219,7 +229,7 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
     d,
     emCooldown: !!resultado.emCooldown,
     falhaEm: falhaCambioEm,
-    motivo: resultado.erro ?? (resultado.taxa !== undefined ? `taxa inválida (${resultado.taxa})` : motivoFalhaCambio),
+    motivo: resultado.erro ?? ("taxa" in resultado ? `taxa inválida (${resultado.taxa})` : motivoFalhaCambio),
     agora,
   });
   if (estado.ultima) ultimaTaxa = estado.ultima;

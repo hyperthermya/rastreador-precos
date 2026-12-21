@@ -103,3 +103,14 @@ test("firefox ML: marcador em script + cards só em 10 s ainda captura os cards"
     assert.equal(contarCards(html), 20);
   } finally { srv.close(); }
 });
+
+test("firefox ML: 1 card em 1 s e grade completa em 12 s (onda depois do piso de 8 s)", opts, async () => {
+  const srv = await servir(`<!doctype html><html><body><ol id="g"></ol><script>${SCRIPT_CARDS}
+    addCards(1);
+    setTimeout(() => addCards(19), 12000);
+  </script></body></html>`);
+  try {
+    const html = await paginaNoFirefox(`http://127.0.0.1:${srv.address().port}/`);
+    assert.equal(contarCards(html), 20);
+  } finally { srv.close(); }
+});

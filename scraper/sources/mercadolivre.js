@@ -97,7 +97,7 @@ export async function paginaNoFirefox(url) {
     // guarda: se o viewport falhar, segue com o tamanho padrão em vez de perder a busca inteira
     await page.setViewport({ width: 1920, height: 1080 }).catch(() => {});
     await page.goto(url, { waitUntil: "load", timeout: 60000 });
-    // espera a página assentar: cards no DOM e nenhuma mudança no DOM por 3 s (MutationObserver), ou 8 s com cards.
+    // espera: com cards, até 15 s (ver o predicado); sem cards, o timeout de 20 s e o fallback de 6 s.
     // Uma onda de cards não encerra a espera, porque a próxima onda reinicia a janela de silêncio.
     // Sem isso em 20 s, cai para 6 s fixos e o parser decide com o que tiver.
     await page
@@ -117,8 +117,9 @@ export async function paginaNoFirefox(url) {
           const n = document.querySelectorAll('li.ui-search-layout__item, [class*="polycard"]').length;
           // bloqueio NÃO encerra a espera aqui: uma página silenciosa antes da grade pareceria bloqueada.
           // O timeout cai no fallback, e o parser decide (marcador só vale sem card).
-          // cards: silêncio depois do piso de 8 s (uma onda não encerra a espera), ou teto de 15 s
-          return n > 0 && ((quieta && decorrido >= 8000) || decorrido >= 15000);
+          // cards: observa até 15 s e só então encerra. Silêncio NÃO garante grade completa:
+          // medido (teste local, 1 card em 1 s e 19 em 12 s): encerrar por silêncio em 8 s capturava 1 de 20.
+          return n > 0 && decorrido >= 15000;
         },
         { timeout: 20000, polling: 500 }
       )

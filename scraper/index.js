@@ -42,7 +42,7 @@ const LIMITE_BLOQUEIOS = 3;
 const bloqueiosSeguidos = {};
 // textos reais de bloqueio e de página ruim em ML e AliExpress ("bloqueada", "sem anúncios válidos")
 export const ehBloqueio = (msg) =>
-  /bloquead[oa]|HTTP 403|captcha|sem anúncios válidos|layout não reconhecido|moeda não USD/i.test(msg);
+  /bloquead[oa]|HTTP 403|captcha|sem anúncios válidos|layout (não reconhecido|sem campo de moeda)|moeda não USD/i.test(msg);
 
 async function buscarComDisjuntor(nome, mod, produto) {
   if ((bloqueiosSeguidos[nome] ?? 0) >= LIMITE_BLOQUEIOS) {
@@ -85,6 +85,8 @@ export function chaveOferta(o) {
   const alvo = mlb
     ? `anuncio:${mlb.toUpperCase().replace("-", "")}`
     : `loja:${String(o.loja ?? o.fonte).trim().toLowerCase()}|titulo:${String(o.titulo).trim().toLowerCase()}`;
+  // o anúncio do ML é identificado pelo MLB: o preço muda entre capturas e não identifica o anúncio
+  if (mlb) return alvo;
   return `${alvo}|preco:${String(o.preco ?? "").trim()}`;
 }
 
