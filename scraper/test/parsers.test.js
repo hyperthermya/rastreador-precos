@@ -191,8 +191,21 @@ test("ML: valorDeNivelUm lê valor string e valor numérico/literal (id 123 não
   assert.equal(valorDeNivelUm('{"id":123,"url":"https://x"}', "url"), "https://x");
   assert.equal(valorDeNivelUm('{"a":{"id":"no-aninhado"},"ok":true}', "ok"), "true");
   assert.equal(valorDeNivelUm('{"a":{"id":"no-aninhado"}}', "id"), undefined);
-  assert.equal(valorDeNivelUm('{"id": "MLB9", "url": 1}', "id"), "MLB9");
+});
+
+test("ML: valorDeNivelUm tolera espaço antes e depois dos dois-pontos", () => {
+  assert.equal(valorDeNivelUm('{"id" : "MLB9", "url": 1}', "id"), "MLB9");
+  assert.equal(valorDeNivelUm('{"id": "MLB9"}', "id"), "MLB9");
+  assert.equal(valorDeNivelUm('{"id":\t"MLB9"}', "id"), "MLB9");
   assert.equal(valorDeNivelUm('{"id": 7}', "id"), "7");
+  assert.equal(valorDeNivelUm('{"id": , "url":"x"}', "id"), undefined);
+  assert.equal(valorDeNivelUm('{"id":', "id"), undefined);
+  assert.equal(valorDeNivelUm('{"id":   ', "id"), undefined);
+});
+
+test("ML: valorDeNivelUm: null literal vira undefined; chave com nome dentro de outra não casa", () => {
+  assert.equal(valorDeNivelUm('{"url": null}', "url"), undefined);
+  assert.equal(valorDeNivelUm('{"xid":"errado","id":"certo"}', "id"), "certo");
 });
 
 test("aliexpress: productId numérico também separa os anúncios", () => {

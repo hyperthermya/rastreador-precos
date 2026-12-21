@@ -170,7 +170,7 @@ function objetoEm(texto, i) {
 // Valor de uma chave do primeiro nível de um objeto JSON (ignora chaves de níveis mais fundos e strings).
 // Valor de chave de nível 1 de um objeto JSON. Aceita string e valor não-string (número, true, null).
 export function valorDeNivelUm(obj, chave) {
-  const alvo = `"${chave}":`;
+  const chaveQuotada = `"${chave}"`;
   let prof = 0;
   let emStr = false;
   for (let k = 0; k < obj.length; k++) {
@@ -181,16 +181,21 @@ export function valorDeNivelUm(obj, chave) {
       continue;
     }
     if (c === '"') {
-      if (prof === 1 && obj.startsWith(alvo, k)) {
-        let ini = k + alvo.length;
-        while (ini < obj.length && /\s/.test(obj[ini])) ini++; // tolera espaço após os dois-pontos
+      if (prof === 1 && obj.startsWith(chaveQuotada, k)) {
+        // tolera espaço antes e depois dos dois-pontos; sem dois-pontos, não é esta chave
+        let ini = k + chaveQuotada.length;
+        while (ini < obj.length && /\s/.test(obj[ini])) ini++;
+        if (obj[ini] !== ":") { emStr = true; continue; }
+        ini++;
+        while (ini < obj.length && /\s/.test(obj[ini])) ini++;
         if (obj[ini] === '"') {
           const fim = obj.indexOf('"', ini + 1);
           return fim < 0 ? undefined : obj.slice(ini + 1, fim);
         }
         // valor sem aspas: lê até o próximo separador
         const cru = obj.slice(ini).match(/^[^,}\]]*/)[0].trim();
-        return cru === "" ? undefined : cru;
+        // null literal não é valor: sem isso, url "null" viraria string
+        return cru === "" || cru === "null" ? undefined : cru;
       }
       emStr = true;
     } else if (c === "{") prof++;
