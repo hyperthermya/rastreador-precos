@@ -71,7 +71,14 @@ export function parseAliExpress(html) {
       : partes[i];
     const id = parte.match(/^(\d+)"/)?.[1];
     if (!id || vistos.has(id)) continue;
-    const titulo = parte.match(/"displayTitle":"([^"]+)"/)?.[1];
+    // string JSON: aceita aspas escapadas (título com polegada, ex.: 26\\") e desfaz o escape
+    const tituloBruto = parte.match(/"displayTitle":"((?:[^"\\]|\\.)*)"/)?.[1];
+    let titulo = tituloBruto;
+    try {
+      if (tituloBruto !== undefined) titulo = JSON.parse(`"${tituloBruto}"`);
+    } catch {
+      // escape inválido: fica o texto bruto, e o anúncio não é descartado por isso
+    }
     const precoStr = parte.match(/"minPrice":([\d.]+)/)?.[1];
     if (!titulo || precoStr === undefined) {
       descartadosSemCampos++;
@@ -250,7 +257,8 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
   const browser = await getBrowser();
   const page = await browser.newPage();
   try {
-    await page.setViewport({ width: 1366, height: 900 });
+    // mesma guarda do ML: falha de viewport não derruba a busca do produto
+    await page.setViewport({ width: 1366, height: 900 }).catch(() => {});
     await page.setExtraHTTPHeaders({ "Accept-Language": "en-US,en;q=0.9" });
     // região Brasil (filtro de envio), moeda dólar e idioma inglês
     await page.setCookie(

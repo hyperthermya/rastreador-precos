@@ -178,3 +178,9 @@ test("aliexpress: página em BRL com UM card sem título continua rotulada 'moed
   assert.match(r.erro, /^moeda não USD: 1 anúncios/);
   assert.match(r.erro, /sem título\/preço: 1/);
 });
+
+test("aliexpress: título com aspas escapadas (polegada) não é truncado", () => {
+  const html = '<html>_dida_config_ "productId":"1005000000000009","title":{"displayTitle":"MTB Tube 26\\" 27.5\\" 29\\" Alumínio"},"prices":{"salePrice":{"currencyCode":"USD","minPrice":3.5}}</html>';
+  const r = parseAliExpress(html);
+  assert.equal(r.anuncios[0].titulo, 'MTB Tube 26" 27.5" 29" Alumínio');
+});

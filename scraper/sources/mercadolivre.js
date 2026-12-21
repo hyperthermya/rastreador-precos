@@ -101,10 +101,11 @@ export async function paginaNoFirefox(url) {
     // Silêncio do DOM NÃO foi usado como critério: medido em servidor local (1 card em 1 s e 19 em 12 s),
     // encerrar por silêncio em 8 s capturava 1 de 20. Custo: 15 s por busca com cards.
     // O bloqueio não encerra a espera: uma página silenciosa antes da grade pareceria bloqueada.
-    await page.evaluate(() => { window.__mlInicio = Date.now(); });
     await page
       .waitForFunction(
         () => {
+          // ??= : se o contexto mudar durante o carregamento (redirecionamento), o início é refeito, e não vira NaN
+          window.__mlInicio ??= Date.now();
           const decorrido = Date.now() - window.__mlInicio;
           const n = document.querySelectorAll('li.ui-search-layout__item, [class*="polycard"]').length;
           return n > 0 && decorrido >= 15000;
@@ -263,6 +264,8 @@ export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) 
         // HTTP barrado de qualquer forma (verificação, página sem cards, 403): tenta o Firefox,
         // respeitando o teto da rodada
         if (!process.env.FIREFOX_PATH) throw e;
+        // FIREFOX_MAX_POR_RODADA=0 desliga o fallback: devolve o erro original, sem teto nem mensagem de teto
+        if (limiteFirefox() === 0) throw e;
         const limite = limiteFirefox();
         // a mensagem REPETE a causa (desde 09f753d): um bloqueio real que chegou ao teto conta como strike
         // no disjuntor; o teto em si não é bloqueio, mas a causa precisa aparecer no log

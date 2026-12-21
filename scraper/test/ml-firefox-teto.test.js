@@ -20,3 +20,10 @@ test("limiteFirefox usa FIREFOX_MAX_POR_RODADA ou 100 por padrão", () => {
   if (antigo === undefined) delete process.env.FIREFOX_MAX_POR_RODADA;
   else process.env.FIREFOX_MAX_POR_RODADA = antigo;
 });
+
+test("teto 0 (FIREFOX_MAX_POR_RODADA=0) desliga o fallback: reservar devolve falso sem contar", async () => {
+  const { reservarFirefox, resetarFirefox, usosDoFirefox } = await import("../sources/mercadolivre.js");
+  resetarFirefox();
+  assert.equal(reservarFirefox(0), false);
+  assert.equal(usosDoFirefox(), 0);
+});
