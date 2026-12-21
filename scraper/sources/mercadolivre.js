@@ -97,28 +97,16 @@ export async function paginaNoFirefox(url) {
     // guarda: se o viewport falhar, segue com o tamanho padrão em vez de perder a busca inteira
     await page.setViewport({ width: 1920, height: 1080 }).catch(() => {});
     await page.goto(url, { waitUntil: "load", timeout: 60000 });
-    // espera: com cards, até 15 s (ver o predicado); sem cards, o timeout de 20 s e o fallback de 6 s.
-    // Uma onda de cards não encerra a espera, porque a próxima onda reinicia a janela de silêncio.
-    // Sem isso em 20 s, cai para 6 s fixos e o parser decide com o que tiver.
+    // espera: com cards, observa 15 s fixos e só então encerra. Sem cards, o timeout de 20 s e o fallback de 6 s.
+    // Silêncio do DOM NÃO foi usado como critério: medido em servidor local (1 card em 1 s e 19 em 12 s),
+    // encerrar por silêncio em 8 s capturava 1 de 20. Custo: 15 s por busca com cards.
+    // O bloqueio não encerra a espera: uma página silenciosa antes da grade pareceria bloqueada.
+    await page.evaluate(() => { window.__mlInicio = Date.now(); });
     await page
       .waitForFunction(
         () => {
-          if (!window.__mlObs) {
-            window.__mlInicio = Date.now();
-            window.__mlUltima = Date.now();
-            window.__mlObs = new MutationObserver(() => {
-              window.__mlUltima = Date.now();
-            });
-            window.__mlObs.observe(document.documentElement, { childList: true, subtree: true });
-          }
-          const agora = Date.now();
-          const quieta = agora - window.__mlUltima >= 3000;
-          const decorrido = agora - window.__mlInicio;
+          const decorrido = Date.now() - window.__mlInicio;
           const n = document.querySelectorAll('li.ui-search-layout__item, [class*="polycard"]').length;
-          // bloqueio NÃO encerra a espera aqui: uma página silenciosa antes da grade pareceria bloqueada.
-          // O timeout cai no fallback, e o parser decide (marcador só vale sem card).
-          // cards: observa até 15 s e só então encerra. Silêncio NÃO garante grade completa:
-          // medido (teste local, 1 card em 1 s e 19 em 12 s): encerrar por silêncio em 8 s capturava 1 de 20.
           return n > 0 && decorrido >= 15000;
         },
         { timeout: 20000, polling: 500 }

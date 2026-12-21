@@ -159,7 +159,7 @@ test("aliexpress: campo currencyCode ausente vira erro de layout, não 'moeda n�
 
 test("aliexpress: anúncios sem título/preço e sem moeda viram 'layout sem campo de moeda', não 'nenhum produto'", () => {
   const r = parseAliExpress('<html>_dida_config_ {"productId":"1","x":1} "productId":"2","y":2}</html>');
-  assert.match(r.erro, /^layout sem campo de moeda: 0 sem currencyCode, 2 sem título\/preço/);
+  assert.match(r.erro, /^layout sem campo de moeda: sem título\/preço: 2; sem currencyCode: 0/);
 });
 
 test("aliexpress: campo longo (> 1500 caracteres) no meio da página não corta o anúncio", () => {
@@ -168,4 +168,13 @@ test("aliexpress: campo longo (> 1500 caracteres) no meio da página não corta 
   const r = parseAliExpress(html);
   assert.equal(r.anuncios.length, 2);
   assert.equal(r.anuncios[0].titulo, "Item A");
+});
+
+test("aliexpress: página em BRL com UM card sem título continua rotulada 'moeda não USD' (contador dominante)", () => {
+  const txt = fixture("aliexpress-en-usd.html")
+    .replace(/"currencyCode":"USD"/g, '"currencyCode":"BRL"')
+    .replace('"displayTitle":"', '"displayTituloQuebrado":"');
+  const r = parseAliExpress(txt);
+  assert.match(r.erro, /^moeda não USD: 1 anúncios/);
+  assert.match(r.erro, /sem título\/preço: 1/);
 });

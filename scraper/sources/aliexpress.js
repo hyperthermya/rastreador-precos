@@ -65,7 +65,10 @@ export function parseAliExpress(html) {
   for (let i = 0; i < partes.length; i++) {
     // só o último trecho precisa de teto (os demais já terminam no próximo productId);
     // o teto é generoso: o payload real de um anúncio é longo (imagem, selling points)
-    const parte = i === partes.length - 1 ? partes[i].slice(0, 3000) : partes[i];
+    // o último trecho carrega o resto da página: corta no fim do script, não por tamanho fixo
+    const parte = i === partes.length - 1 && partes[i].includes("</script>")
+      ? partes[i].slice(0, partes[i].indexOf("</script>"))
+      : partes[i];
     const id = parte.match(/^(\d+)"/)?.[1];
     if (!id || vistos.has(id)) continue;
     const titulo = parte.match(/"displayTitle":"([^"]+)"/)?.[1];
@@ -95,16 +98,13 @@ export function parseAliExpress(html) {
       url: `https://www.aliexpress.com/item/${id}.html`,
     });
   }
-  // sem nenhum anúncio: campos ausentes ou sem moeda é layout (a contagem de moeda vai junto para o diagnóstico)
-  if (anuncios.length === 0 && descartadosSemMoeda + descartadosSemCampos > 0) {
-    return {
-      erro:
-        `layout sem campo de moeda: ${descartadosSemMoeda} sem currencyCode, ${descartadosSemCampos} sem título/preço` +
-        (descartadosPorMoeda ? `, ${descartadosPorMoeda} com outra moeda` : ""),
-    };
-  }
-  if (anuncios.length === 0 && descartadosPorMoeda > 0) {
-    return { erro: `moeda não USD: ${descartadosPorMoeda} anúncios descartados (o cookie de dólar não valeu)` };
+  // sem nenhum anúncio: a causa dominante dá o rótulo; as duas contagens vão sempre na mensagem
+  if (anuncios.length === 0 && descartadosPorMoeda + descartadosSemMoeda + descartadosSemCampos > 0) {
+    const resumo = `sem título/preço: ${descartadosSemCampos}; sem currencyCode: ${descartadosSemMoeda}; outra moeda: ${descartadosPorMoeda}`;
+    if (descartadosPorMoeda > 0 && descartadosPorMoeda >= descartadosSemMoeda + descartadosSemCampos) {
+      return { erro: `moeda não USD: ${descartadosPorMoeda} anúncios descartados (o cookie de dólar não valeu) [${resumo}]` };
+    }
+    return { erro: `layout sem campo de moeda: ${resumo}` };
   }
   if (anuncios.length === 0) return { erro: "nenhum produto encontrado no JSON embutido da página" };
   return { anuncios };
