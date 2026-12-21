@@ -93,7 +93,7 @@ export async function paginaNoFirefox(url) {
   try {
     const page = await browser.newPage();
     // viewport desktop: o padrão do Puppeteer é 800x600, e o layout muda abaixo disso
-    await page.setViewport({ width: 1366, height: 900 });
+    await page.setViewport({ width: 1920, height: 1080 });
     await page.goto(url, { waitUntil: "load", timeout: 60000 });
     // espera o conteúdo da busca (cards) ou a página de bloqueio, em vez de 6 s fixos.
     // Sem nada em 15 s, cai para uma espera de 6 s e o parser decide.
