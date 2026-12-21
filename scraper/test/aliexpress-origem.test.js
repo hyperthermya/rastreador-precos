@@ -45,3 +45,8 @@ test("aliexpress: saída em R$ pelo câmbio do dia, com o valor em US$ preservad
   assert.equal(o.preco, 55);
   assert.equal(o.precoUSD, 10);
 });
+
+test("aliexpress: oferta sem URL não colapsa com outras sem URL", () => {
+  const r = combinarPorLimite([{ preco: 10 }, { preco: 11 }], [], 45);
+  assert.equal(r.length, 2);
+});

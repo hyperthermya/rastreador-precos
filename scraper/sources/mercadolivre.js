@@ -99,7 +99,6 @@ export async function paginaNoFirefox(url) {
     // espera a página assentar: cards no DOM e nenhuma mudança no DOM por 3 s (MutationObserver), ou 8 s com cards.
     // Uma onda de cards não encerra a espera, porque a próxima onda reinicia a janela de silêncio.
     // Sem isso em 20 s, cai para 6 s fixos e o parser decide com o que tiver.
-    // Bloqueio só conta quando não há card no DOM (texto de script não bloqueia página boa).
     await page
       .waitForFunction(
         () => {
@@ -115,10 +114,10 @@ export async function paginaNoFirefox(url) {
           const quieta = agora - window.__mlUltima >= 3000;
           const decorrido = agora - window.__mlInicio;
           const n = document.querySelectorAll('li.ui-search-layout__item, [class*="polycard"]').length;
-          // bloqueio: só depois de 8 s sem nenhum card (a grade pode chegar depois de um texto de script)
-          if (n === 0 && decorrido >= 8000 && quieta && /suspicious-traffic|requires JavaScript/.test(document.documentElement.outerHTML)) return true;
-          // cards: quando a página assenta, ou no teto de 8 s (página que nunca silencia)
-          return n > 0 && (quieta || decorrido >= 8000);
+          // bloqueio NÃO encerra a espera aqui: uma página silenciosa antes da grade pareceria bloqueada.
+          // O timeout cai no fallback, e o parser decide (marcador só vale sem card).
+          // cards: silêncio depois do piso de 8 s (uma onda não encerra a espera), ou teto de 15 s
+          return n > 0 && ((quieta && decorrido >= 8000) || decorrido >= 15000);
         },
         { timeout: 20000, polling: 500 }
       )

@@ -88,6 +88,18 @@ test("firefox ML: página que nunca silencia não espera o teto inteiro (cards +
     const html = await paginaNoFirefox(`http://127.0.0.1:${srv.address().port}/`);
     const s = (Date.now() - t0) / 1000;
     assert.equal(contarCards(html), 20);
-    assert.ok(s < 15, `levou ${s.toFixed(1)} s`);
+    // teto de 15 s + launch e goto; folga para máquina mais lenta
+    assert.ok(s < 25, `levou ${s.toFixed(1)} s`);
+  } finally { srv.close(); }
+});
+
+test("firefox ML: marcador em script + cards só em 10 s ainda captura os cards", opts, async () => {
+  const srv = await servir(`<!doctype html><html><body><ol id="g"></ol>
+    <script>var aviso = "requires JavaScript";</script><script>${SCRIPT_CARDS}
+    setTimeout(() => addCards(20), 10000);
+  </script></body></html>`);
+  try {
+    const html = await paginaNoFirefox(`http://127.0.0.1:${srv.address().port}/`);
+    assert.equal(contarCards(html), 20);
   } finally { srv.close(); }
 });

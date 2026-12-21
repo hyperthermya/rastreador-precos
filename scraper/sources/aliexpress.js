@@ -53,22 +53,25 @@ export function parseAliExpress(html) {
   if (!html.includes("_dida_config_")) {
     return { erro: "página bloqueada (anti-bot) ou fora do padrão esperado" };
   }
-  const regex =
-    /"productId":"(\d+)"[\s\S]{0,800}?"displayTitle":"([^"]+)"[\s\S]{0,800}?"minPrice":([\d.]+)/g;
+  // cada anúncio vai do seu "productId" até o próximo: título e preço são procurados só dentro
+  // desse trecho, para que um anúncio sem título nunca leve o título de outro (com a URL de um terceiro)
   const anuncios = [];
   const vistos = new Set();
-  for (const m of html.matchAll(regex)) {
-    const [, productId, titulo, precoStr] = m;
-    if (vistos.has(productId)) continue;
-    vistos.add(productId);
+  for (const parte of html.split('"productId":"').slice(1)) {
+    const id = parte.match(/^(\d+)"/)?.[1];
+    if (!id || vistos.has(id)) continue;
+    const titulo = parte.match(/"displayTitle":"([^"]+)"/)?.[1];
+    const precoStr = parte.match(/"minPrice":([\d.]+)/)?.[1];
+    if (!titulo || precoStr === undefined) continue;
     const preco = Number(precoStr);
     if (!Number.isFinite(preco)) continue;
+    vistos.add(id);
     anuncios.push({
       fonte: "aliexpress",
       loja: "AliExpress",
       titulo,
       preco,
-      url: `https://www.aliexpress.com/item/${productId}.html`,
+      url: `https://www.aliexpress.com/item/${id}.html`,
     });
   }
   if (anuncios.length === 0) return { erro: "nenhum produto encontrado no JSON embutido da página" };
@@ -103,8 +106,11 @@ export function combinarPorLimite(geral, soBrasil, limiteUSD) {
   const vistos = new Set();
   const saida = [];
   for (const o of [...geral.filter((x) => x.preco < limiteUSD), ...soBrasil]) {
-    if (vistos.has(o.url)) continue;
-    vistos.add(o.url);
+    // sem URL não há como saber se é o mesmo anúncio: não deduplica
+    if (o.url !== undefined) {
+      if (vistos.has(o.url)) continue;
+      vistos.add(o.url);
+    }
     saida.push(o);
   }
   return saida;
