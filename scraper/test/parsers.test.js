@@ -217,6 +217,9 @@ test("ML: valorDeNivelUm ignora chave de nível 2 (aninhada) antes e depois da c
   assert.equal(valorDeNivelUm('{"a":"x \\"id\\":1","id":"MLB1"}', "id"), "MLB1");
   assert.equal(valorDeNivelUm('{"a":"x \\"id\\":1"}', "id"), undefined);
   assert.equal(valorDeNivelUm('{"a":"}","id":"MLB1"}', "id"), "MLB1");
+  assert.equal(valorDeNivelUm('{"a":"x\\"id":1,"id":"MLB1"}', "id"), "MLB1");
+  assert.equal(valorDeNivelUm('{"a":"x\\"id":1}', "id"), undefined);
+  assert.equal(valorDeNivelUm('{"a":"\\\\","id":"MLB1"}', "id"), "MLB1");
 });
 
 test("ML: valorDeNivelUm: null literal vira undefined; chave com nome dentro de outra não casa", () => {
