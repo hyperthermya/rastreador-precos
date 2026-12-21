@@ -40,10 +40,9 @@ test("cabeçalhos: Chrome recebe a plataforma do próprio UA", () => {
   assert.equal(mac["sec-ch-ua-platform"], '"macOS"');
 });
 
-test("aliexpress: a faixa de preço do produto não corta ofertas do AliExpress (sem travas de preço)", async () => {
-  // 300 está abaixo do precoMin do produto (1000): antes a faixa cortava a oferta do AliExpress
+test("aliexpress: a faixa de preço do produto (R$) continua valendo para ofertas do AliExpress", async () => {
+  // 300 está abaixo do precoMin do produto (1000): a oferta do AliExpress sai do painel
   const aliexpress = { buscar: async () => ({ ofertas: [oferta("aliexpress", "AliExpress", 300, titulo)] }) };
   const r = await coletarProduto(produto, null, agora, { aliexpress });
-  assert.equal(r.ofertas.length, 1, "a oferta do AliExpress fica");
-  assert.equal(r.melhorOferta?.fonte, "aliexpress", "e pode ser a melhor oferta");
+  assert.equal(r.melhorOferta, null, "oferta fora da faixa não vira melhor oferta");
 });

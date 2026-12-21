@@ -248,8 +248,14 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
     await page.goto("https://www.aliexpress.com/", { waitUntil: "domcontentloaded", timeout: timeoutMs });
     await new Promise((r) => setTimeout(r, 1500));
 
-    // sem limite de preço no AliExpress: só o filtro de título relevante
-    const filtrar = (lista) => lista.filter((o) => tituloRelevante(o.titulo, produto));
+    // faixa de preço do produto (R$) continua valendo; o limite de US$ 50 foi removido
+    const filtrar = (lista) =>
+      lista
+        .filter((o) => tituloRelevante(o.titulo, produto))
+        .filter((o) => {
+          const brl = o.preco * taxa;
+          return brl >= (produto.precoMin ?? 0) && brl <= (produto.precoMax ?? Infinity);
+        });
 
     let candidatos;
     if (soBrasil) {
