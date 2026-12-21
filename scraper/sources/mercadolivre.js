@@ -167,7 +167,7 @@ function objetoEm(texto, i) {
   return null;
 }
 
-// Valor de uma chave do primeiro nível de um objeto JSON (ignora chaves de níveis mais fundos e ocorrências dentro de strings).
+// Valor de uma chave do primeiro nível de um objeto JSON (ignora chaves de níveis mais fundos e ocorrências do nome da chave dentro de strings).
 // Devolve o valor como texto: string sem aspas, número, true. null literal e valor vazio devolvem undefined.
 export function valorDeNivelUm(obj, chave) {
   const chaveQuotada = `"${chave}"`;
