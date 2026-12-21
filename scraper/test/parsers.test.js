@@ -73,7 +73,7 @@ test("aliexpress: extrai productId/título/preço do JSON embutido (_dida_config
   const exato = r.anuncios.find((a) => /tongsheng tsdz2b/i.test(a.titulo));
   assert.ok(exato, "produto exato do exemplo deveria estar na busca");
   assert.equal(exato.preco, 2001.99);
-  assert.match(exato.url, /^https:\/\/pt\.aliexpress\.com\/item\/\d+\.html$/);
+  assert.match(exato.url, /^https:\/\/www\.aliexpress\.com\/item\/\d+\.html$/);
   for (const a of r.anuncios) assert.ok(a.preco > 0 && a.preco < 1000000);
 });
 
@@ -135,4 +135,13 @@ test("mercadolivre: layout Nordic (JSON embutido)", () => {
   const r = parseMercadoLivre(fixture("ml-nordic.html"));
   assert.equal(r.anuncios.length, 3);
   assert.ok(r.anuncios.every((a) => a.preco > 0 && a.titulo && a.url.startsWith("https://www.mercadolivre.com.br/")));
+});
+
+test("aliexpress: layout em inglês (USD): título e preço ficam a até ~700 caracteres do productId", () => {
+  const r = parseAliExpress(fixture("aliexpress-en-usd.html"));
+  assert.equal(r.erro, undefined);
+  assert.equal(r.anuncios.length, 2);
+  assert.equal(r.anuncios[0].preco, 3.25);
+  assert.match(r.anuncios[0].titulo, /MCP23017/);
+  assert.match(r.anuncios[0].url, /^https:\/\/www\.aliexpress\.com\/item\/1005008172580010\.html$/);
 });

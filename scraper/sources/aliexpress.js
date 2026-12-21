@@ -54,7 +54,7 @@ export function parseAliExpress(html) {
     return { erro: "página bloqueada (anti-bot) ou fora do padrão esperado" };
   }
   const regex =
-    /"productId":"(\d+)"[\s\S]{0,200}?"displayTitle":"([^"]+)"[\s\S]{0,300}?"minPrice":([\d.]+)/g;
+    /"productId":"(\d+)"[\s\S]{0,800}?"displayTitle":"([^"]+)"[\s\S]{0,800}?"minPrice":([\d.]+)/g;
   const anuncios = [];
   const vistos = new Set();
   for (const m of html.matchAll(regex)) {
@@ -68,7 +68,7 @@ export function parseAliExpress(html) {
       loja: "AliExpress",
       titulo,
       preco,
-      url: `https://pt.aliexpress.com/item/${productId}.html`,
+      url: `https://www.aliexpress.com/item/${productId}.html`,
     });
   }
   if (anuncios.length === 0) return { erro: "nenhum produto encontrado no JSON embutido da página" };
@@ -91,27 +91,33 @@ export function ehDoBrasil(produto) {
   return produto.aliexpressDoBrasil ?? produto.grupo === "Bike";
 }
 
-// Limite (em BRL) a partir do qual um importado deixa de valer e só o envio do Brasil entra.
-// Regra: US$ 50 ou R$ 200, o que vier primeiro (o menor dos dois). Sem câmbio, vale só R$ 200.
-// Campos opcionais no produto: aliexpressLocalAcimaUSD (padrão 50), aliexpressLocalAcimaBRL (padrão 200).
-export function limiteEnvioBrasilBRL(produto, taxaUSD) {
-  const limites = [produto.aliexpressLocalAcimaBRL ?? 200];
-  if (taxaUSD != null) limites.push((produto.aliexpressLocalAcimaUSD ?? 50) * taxaUSD);
-  return Math.min(...limites);
+// Limite em US$ a partir do qual um importado só vale se for enviado do Brasil.
+// Padrão US$ 45 (campo aliexpressLocalAcimaUSD no produto). Sem câmbio: o preço já é em dólar.
+export function limiteEnvioBrasilUSD(produto) {
+  return produto.aliexpressLocalAcimaUSD ?? 45;
 }
 
-// Junta as duas buscas. Abaixo do limite entra tudo que a geral trouxe (importado ou não);
-// acima do limite só o que é enviado do Brasil, que é tudo que a busca só-Brasil devolve.
-// Sem repetir o mesmo anúncio (mesma URL). Função pura (testável).
-export function combinarPorLimite(geral, soBrasil, limiteBRL) {
+// Junta as duas buscas (preços em US$). Abaixo do limite entra tudo que a geral trouxe;
+// acima do limite, só o que é enviado do Brasil. Sem repetir a mesma URL. Função pura (testável).
+export function combinarPorLimite(geral, soBrasil, limiteUSD) {
   const vistos = new Set();
   const saida = [];
-  for (const o of [...geral.filter((x) => x.preco < limiteBRL), ...soBrasil]) {
+  for (const o of [...geral.filter((x) => x.preco < limiteUSD), ...soBrasil]) {
     if (vistos.has(o.url)) continue;
     vistos.add(o.url);
     saida.push(o);
   }
   return saida;
+}
+
+// O painel trabalha em R$: converte o preço de US$ para R$ pelo câmbio do dia.
+// Guarda o valor original em precoUSD. Função pura (testável).
+export function paraBRL(ofertas, taxa) {
+  return ofertas.map((o) => ({
+    ...o,
+    precoUSD: o.preco,
+    preco: Math.round(o.preco * taxa * 100) / 100,
+  }));
 }
 
 async function lerBusca(page, url, timeoutMs) {
@@ -123,47 +129,44 @@ async function lerBusca(page, url, timeoutMs) {
 }
 
 export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, limite = 5 } = {}) {
+  // busca em dólar e em inglês; o câmbio é obrigatório para devolver em R$ (sem ele, nada é gravado)
+  let taxa;
+  try {
+    taxa = await taxaParaBRL("USD");
+  } catch (e) {
+    return { erro: `câmbio indisponível (${e.message}); preço do AliExpress não convertido` };
+  }
   const termo = produto.aliexpressBusca ?? produto.palavrasChave;
   const slug = paraSlug(termo);
-  const base = `https://pt.aliexpress.com/w/wholesale-${slug}.html`;
+  const base = `https://www.aliexpress.com/w/wholesale-${slug}.html`;
   // filtro "Enviado de: Brasil" do próprio site
   const urlBrasil = `${base}?g=y&SearchText=${encodeURIComponent(termo).replace(/%20/g, "+")}&selectedSwitches=filterCode:shipfrom`;
   const urlGeral = `${base}${freteGratis ? "?g=y" : ""}`;
   const soBrasil = ehDoBrasil(produto);
-
-  // câmbio só entra no limite de US$ (produtos de envio do Brasil não usam limite)
-  let taxaUSD = null;
-  if (!soBrasil) {
-    try {
-      taxaUSD = await taxaParaBRL("USD");
-    } catch (e) {
-      console.log(`  aliexpress: câmbio indisponível (${e.message}); limite só em R$ 200`);
-    }
-  }
-  const limiteBRL = limiteEnvioBrasilBRL(produto, taxaUSD);
+  const limiteUSD = limiteEnvioBrasilUSD(produto);
 
   const browser = await getBrowser();
   const page = await browser.newPage();
   try {
     await page.setViewport({ width: 1366, height: 900 });
-    await page.setExtraHTTPHeaders({ "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7" });
-    // força região/moeda do Brasil (o IP do runner do GitHub é dos EUA e, sem isso, o filtro
-    // "Enviado de: Brasil" não aparece nos resultados)
+    await page.setExtraHTTPHeaders({ "Accept-Language": "en-US,en;q=0.9" });
+    // região Brasil (filtro de envio), moeda dólar e idioma inglês
     await page.setCookie(
-      { name: "aep_usuc_f", value: "site=bra&c_tp=BRL&region=BR&b_locale=pt_BR", domain: ".aliexpress.com", path: "/" },
-      { name: "intl_locale", value: "pt_BR", domain: ".aliexpress.com", path: "/" }
+      { name: "aep_usuc_f", value: "site=glo&c_tp=USD&region=BR&b_locale=en_US", domain: ".aliexpress.com", path: "/" },
+      { name: "intl_locale", value: "en_US", domain: ".aliexpress.com", path: "/" }
     );
-    // "aquece" a sessão visitando a home antes da busca — um fetch/navegação
-    // direta pra URL de busca sem isso cai na página de bloqueio anti-bot
-    // (confirmado comparando com HAR de navegação real: cookies como
-    // `xman_us_f` só existem depois de passar pela home).
-    await page.goto("https://pt.aliexpress.com/", { waitUntil: "domcontentloaded", timeout: timeoutMs });
+    // "aquece" a sessão pela home antes da busca (sem isso a busca cai no bloqueio anti-bot)
+    await page.goto("https://www.aliexpress.com/", { waitUntil: "domcontentloaded", timeout: timeoutMs });
     await new Promise((r) => setTimeout(r, 1500));
 
+    // limites de preço do produto são em R$: a comparação é feita convertendo o preço para R$
     const filtrar = (lista) =>
       lista
         .filter((o) => tituloRelevante(o.titulo, produto))
-        .filter((o) => o.preco >= (produto.precoMin ?? 0) && o.preco <= (produto.precoMax ?? Infinity));
+        .filter((o) => {
+          const brl = o.preco * taxa;
+          return brl >= (produto.precoMin ?? 0) && brl <= (produto.precoMax ?? Infinity);
+        });
 
     const local = await lerBusca(page, urlBrasil, timeoutMs);
     let candidatos;
@@ -179,12 +182,12 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
       candidatos = combinarPorLimite(
         geral.erro ? [] : filtrar(geral.anuncios),
         local.erro ? [] : filtrar(local.anuncios),
-        limiteBRL
+        limiteUSD
       );
     }
 
     const relevantes = candidatos.sort((a, b) => a.preco - b.preco).slice(0, limite);
-    return { ofertas: relevantes };
+    return { ofertas: paraBRL(relevantes, taxa) };
   } catch (e) {
     return { erro: e.message };
   } finally {
