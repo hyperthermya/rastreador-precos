@@ -203,11 +203,16 @@ test("ML: valorDeNivelUm tolera espaço antes e depois dos dois-pontos", () => {
   assert.equal(valorDeNivelUm('{"id":   ', "id"), undefined);
 });
 
-test("ML: valor de string igual ao nome da chave não confunde a leitura (tipo:id, tipo:url)", () => {
+test("ML: valor string igual ao nome da chave (tipo:id, tipo:url) não confunde a leitura", () => {
   assert.equal(valorDeNivelUm('{"tipo":"id","id":"MLB1"}', "id"), "MLB1");
   assert.equal(valorDeNivelUm('{"tipo":"url","url":"https://x"}', "url"), "https://x");
   assert.equal(valorDeNivelUm('{"tipo":"id"}', "id"), undefined);
+});
+
+test("ML: valorDeNivelUm ignora chave de nível 2 (aninhada) antes e depois da chave do topo", () => {
   assert.equal(valorDeNivelUm('{"tipo":"id","meta":{"id":"errado"},"id":"MLB1"}', "id"), "MLB1");
+  assert.equal(valorDeNivelUm('{"meta":{"id":"errado"},"id":"MLB1"}', "id"), "MLB1");
+  assert.equal(valorDeNivelUm('{"meta":{"id":"errado"}}', "id"), undefined);
 });
 
 test("ML: valorDeNivelUm: null literal vira undefined; chave com nome dentro de outra não casa", () => {
