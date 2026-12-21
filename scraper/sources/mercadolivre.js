@@ -96,7 +96,7 @@ export async function paginaNoFirefox(url) {
     // guarda: se o viewport falhar, segue com o tamanho padrão em vez de perder a busca inteira
     await page.setViewport({ width: 1920, height: 1080 }).catch(() => {});
     await page.goto(url, { waitUntil: "load", timeout: 60000 });
-    // espera a página assentar: cards no DOM e nenhuma mudança no DOM por 3 s (MutationObserver).
+    // espera a página assentar: cards no DOM e nenhuma mudança no DOM por 3 s (MutationObserver), ou 8 s com cards.
     // Uma onda de cards não encerra a espera, porque a próxima onda reinicia a janela de silêncio.
     // Sem isso em 20 s, cai para 6 s fixos e o parser decide com o que tiver.
     // Bloqueio só conta quando não há card no DOM (texto de script não bloqueia página boa).
@@ -104,17 +104,21 @@ export async function paginaNoFirefox(url) {
       .waitForFunction(
         () => {
           if (!window.__mlObs) {
+            window.__mlInicio = Date.now();
             window.__mlUltima = Date.now();
             window.__mlObs = new MutationObserver(() => {
               window.__mlUltima = Date.now();
             });
             window.__mlObs.observe(document.documentElement, { childList: true, subtree: true });
           }
+          const agora = Date.now();
+          const quieta = agora - window.__mlUltima >= 3000;
+          const decorrido = agora - window.__mlInicio;
           const n = document.querySelectorAll('li.ui-search-layout__item, [class*="polycard"]').length;
-          const quieta = Date.now() - window.__mlUltima >= 3000;
-          // bloqueio só após 3 s sem mudança e sem card: a página pode ainda estar montando os cards
-          if (n === 0 && quieta && /suspicious-traffic|requires JavaScript/.test(document.documentElement.outerHTML)) return true;
-          return n > 0 && quieta;
+          // bloqueio: só depois de 8 s sem nenhum card (a grade pode chegar depois de um texto de script)
+          if (n === 0 && decorrido >= 8000 && quieta && /suspicious-traffic|requires JavaScript/.test(document.documentElement.outerHTML)) return true;
+          // cards: quando a página assenta, ou no teto de 8 s (página que nunca silencia)
+          return n > 0 && (quieta || decorrido >= 8000);
         },
         { timeout: 20000, polling: 500 }
       )

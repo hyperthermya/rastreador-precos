@@ -17,6 +17,11 @@ test("aliexpress: limite é o menor entre US$ 50 e R$ 200 (câmbio 5.0 -> R$ 200
   assert.equal(limiteEnvioBrasilBRL(estufa, 3.0), 150);
 });
 
+test("aliexpress: câmbio abaixo de 4,00 faz o termo em dólar virar o limite (3,9 -> R$ 195); 4,00 empata", () => {
+  assert.equal(limiteEnvioBrasilBRL({ grupo: "Estufa" }, 3.9), 195);
+  assert.equal(limiteEnvioBrasilBRL({ grupo: "Estufa" }, 4.0), 200);
+});
+
 test("aliexpress: sem câmbio o limite é só R$ 200", () => {
   assert.equal(limiteEnvioBrasilBRL({ grupo: "Estufa" }, null), 200);
 });
@@ -26,30 +31,23 @@ test("aliexpress: limites podem ser alterados no produto", () => {
   assert.equal(limiteEnvioBrasilBRL({ aliexpressLocalAcimaUSD: 20 }, 5.0), 100);
 });
 
-test("aliexpress: abaixo do limite vale a busca geral; acima só o que é enviado do Brasil", () => {
+test("aliexpress: abaixo do limite entra o que a geral trouxe; acima só o enviado do Brasil", () => {
   const geral = [anuncio(150, "importado-barato"), anuncio(250, "importado-caro")];
-  const brasil = [anuncio(180, "br-barato"), anuncio(260, "br-caro")];
-  const r = combinarPorLimite(geral, brasil, 200);
-  assert.deepEqual(r.map((o) => o.url), ["importado-barato", "br-caro"]);
+  const brasil = [anuncio(260, "br-caro")];
+  assert.deepEqual(combinarPorLimite(geral, brasil, 200).map((o) => o.url), ["importado-barato", "br-caro"]);
 });
 
-test("aliexpress: importado acima do limite some quando não há equivalente enviado do Brasil", () => {
-  const r = combinarPorLimite([anuncio(300, "importado")], [], 200);
-  assert.deepEqual(r, []);
+test("aliexpress: item nacional abaixo do limite não some quando a geral não o trouxe", () => {
+  const r = combinarPorLimite([anuncio(300, "importado-caro")], [anuncio(100, "br-barato")], 200);
+  assert.deepEqual(r.map((o) => o.url), ["br-barato"]);
 });
 
-test("aliexpress: preço igual ao limite vai para a lista só-Brasil, não para a geral", () => {
+test("aliexpress: o mesmo anúncio nas duas buscas aparece uma vez", () => {
+  const r = combinarPorLimite([anuncio(150, "mesmo")], [anuncio(150, "mesmo")], 200);
+  assert.deepEqual(r.map((o) => o.url), ["mesmo"]);
+});
+
+test("aliexpress: preço igual ao limite não entra pela geral (vale a busca só-Brasil)", () => {
   const r = combinarPorLimite([anuncio(200, "geral-no-limite")], [anuncio(200, "br-no-limite")], 200);
   assert.deepEqual(r.map((o) => o.url), ["br-no-limite"]);
-});
-
-test("aliexpress: sem câmbio o limite é R$ 200 (não há US$ 50 pulando para cima)", () => {
-  assert.equal(limiteEnvioBrasilBRL({ grupo: "Estufa" }, null), 200);
-  const r = combinarPorLimite([anuncio(199, "geral")], [anuncio(199.5, "br")], 200);
-  assert.deepEqual(r.map((o) => o.url), ["geral"]);
-});
-
-test("aliexpress: câmbio abaixo de 4,00 faz o termo em dólar virar o limite (3,9 -> R$ 195)", () => {
-  assert.equal(limiteEnvioBrasilBRL({ grupo: "Estufa" }, 3.9), 195);
-  assert.equal(limiteEnvioBrasilBRL({ grupo: "Estufa" }, 4.0), 200);
 });

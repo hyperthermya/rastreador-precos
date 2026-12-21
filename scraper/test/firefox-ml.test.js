@@ -66,3 +66,28 @@ test("firefox ML: página só com JSON (sem card no DOM) cai no fallback e devol
     assert.ok(s >= 24, `levou ${s.toFixed(1)} s`);
   } finally { srv.close(); }
 });
+
+test("firefox ML: marcador em script não encerra a espera antes dos cards (cards em 5 s)", opts, async () => {
+  const srv = await servir(`<!doctype html><html><body><ol id="g"></ol>
+    <script>var aviso = "requires JavaScript";</script><script>${SCRIPT_CARDS}
+    setTimeout(() => addCards(20), 5000);
+  </script></body></html>`);
+  try {
+    const html = await paginaNoFirefox(`http://127.0.0.1:${srv.address().port}/`);
+    assert.equal(contarCards(html), 20);
+  } finally { srv.close(); }
+});
+
+test("firefox ML: página que nunca silencia não espera o teto inteiro (cards + mutações a cada 800 ms)", opts, async () => {
+  const srv = await servir(`<!doctype html><html><body><ol id="g"></ol><script>${SCRIPT_CARDS}
+    addCards(20);
+    setInterval(() => document.body.appendChild(document.createElement('div')), 800);
+  </script></body></html>`);
+  try {
+    const t0 = Date.now();
+    const html = await paginaNoFirefox(`http://127.0.0.1:${srv.address().port}/`);
+    const s = (Date.now() - t0) / 1000;
+    assert.equal(contarCards(html), 20);
+    assert.ok(s < 15, `levou ${s.toFixed(1)} s`);
+  } finally { srv.close(); }
+});

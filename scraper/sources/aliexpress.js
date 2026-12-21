@@ -100,13 +100,18 @@ export function limiteEnvioBrasilBRL(produto, taxaUSD) {
   return Math.min(...limites);
 }
 
-// Junta a busca geral com a busca só-Brasil: abaixo do limite vale a geral;
-// a partir do limite, só os anúncios que a busca só-Brasil devolveu. Função pura (testável).
+// Junta as duas buscas. Abaixo do limite entra tudo que a geral trouxe (importado ou não);
+// acima do limite só o que é enviado do Brasil, que é tudo que a busca só-Brasil devolve.
+// Sem repetir o mesmo anúncio (mesma URL). Função pura (testável).
 export function combinarPorLimite(geral, soBrasil, limiteBRL) {
-  return [
-    ...geral.filter((o) => o.preco < limiteBRL),
-    ...soBrasil.filter((o) => o.preco >= limiteBRL),
-  ];
+  const vistos = new Set();
+  const saida = [];
+  for (const o of [...geral.filter((x) => x.preco < limiteBRL), ...soBrasil]) {
+    if (vistos.has(o.url)) continue;
+    vistos.add(o.url);
+    saida.push(o);
+  }
+  return saida;
 }
 
 async function lerBusca(page, url, timeoutMs) {
@@ -161,14 +166,21 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
         .filter((o) => o.preco >= (produto.precoMin ?? 0) && o.preco <= (produto.precoMax ?? Infinity));
 
     const local = await lerBusca(page, urlBrasil, timeoutMs);
-    if (local.erro) return { erro: local.erro };
     let candidatos;
     if (soBrasil) {
+      if (local.erro) return { erro: local.erro };
       candidatos = filtrar(local.anuncios);
     } else {
       const geral = await lerBusca(page, urlGeral, timeoutMs);
-      if (geral.erro) return { erro: geral.erro };
-      candidatos = combinarPorLimite(filtrar(geral.anuncios), filtrar(local.anuncios), limiteBRL);
+      // uma busca que falha não derruba a outra; só falham as duas juntas
+      if (local.erro && geral.erro) return { erro: geral.erro };
+      if (local.erro) console.log(`  aliexpress: busca só-Brasil falhou (${local.erro}); usando a geral`);
+      if (geral.erro) console.log(`  aliexpress: busca geral falhou (${geral.erro}); usando a só-Brasil`);
+      candidatos = combinarPorLimite(
+        geral.erro ? [] : filtrar(geral.anuncios),
+        local.erro ? [] : filtrar(local.anuncios),
+        limiteBRL
+      );
     }
 
     const relevantes = candidatos.sort((a, b) => a.preco - b.preco).slice(0, limite);
