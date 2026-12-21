@@ -182,7 +182,8 @@ export function valorDeNivelUm(obj, chave) {
     }
     if (c === '"') {
       if (prof === 1 && obj.startsWith(alvo, k)) {
-        const ini = k + alvo.length;
+        let ini = k + alvo.length;
+        while (ini < obj.length && /\s/.test(obj[ini])) ini++; // tolera espaço após os dois-pontos
         if (obj[ini] === '"') {
           const fim = obj.indexOf('"', ini + 1);
           return fim < 0 ? undefined : obj.slice(ini + 1, fim);

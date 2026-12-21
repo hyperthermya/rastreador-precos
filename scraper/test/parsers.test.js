@@ -191,6 +191,8 @@ test("ML: valorDeNivelUm lê valor string e valor numérico/literal (id 123 não
   assert.equal(valorDeNivelUm('{"id":123,"url":"https://x"}', "url"), "https://x");
   assert.equal(valorDeNivelUm('{"a":{"id":"no-aninhado"},"ok":true}', "ok"), "true");
   assert.equal(valorDeNivelUm('{"a":{"id":"no-aninhado"}}', "id"), undefined);
+  assert.equal(valorDeNivelUm('{"id": "MLB9", "url": 1}', "id"), "MLB9");
+  assert.equal(valorDeNivelUm('{"id": 7}', "id"), "7");
 });
 
 test("aliexpress: productId numérico também separa os anúncios", () => {
