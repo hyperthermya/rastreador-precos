@@ -67,7 +67,7 @@ function reaproveitarAnteriores(nome, resultado, anterior, produto, agora) {
   const ultimoOkEm = anterior?.fontes?.[nome]?.ultimoOkEm ?? null;
   const idadeMs = ultimoOkEm ? Date.parse(agora) - Date.parse(ultimoOkEm) : Infinity;
   const fresco = idadeMs < STALE_MS;
-  // AliExpress com falha nesta rodada não reaproveita ofertas antigas: o produto não aparece (D-3)
+  // AliExpress não entra aqui: a falha é tratada no runner (aliexpress-run.mjs), que mantém as ofertas antigas marcadas como desatualizadas
   const reaproveitar = nome !== "aliexpress";
   const ofertas = (anterior?.ofertas ?? []).filter(
     (o) => reaproveitar && o.fonte === nome && tituloRelevante(o.titulo, produto) && precoNaFaixa(o.preco, produto)
