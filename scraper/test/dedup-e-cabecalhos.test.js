@@ -46,3 +46,14 @@ test("aliexpress: a faixa de preço do produto (R$) continua valendo para oferta
   const r = await coletarProduto(produto, null, agora, { aliexpress });
   assert.equal(r.melhorOferta, null, "oferta fora da faixa não vira melhor oferta");
 });
+
+test("aliexpress: falha nesta rodada não reaproveita ofertas antigas (D-3: o produto não aparece)", async () => {
+  const falha = { buscar: async () => ({ erro: "HTTP 403 bloqueado" }) };
+  const anterior = {
+    fontes: { aliexpress: { ok: true, em: agora, ultimoOkEm: agora } },
+    ofertas: [oferta("aliexpress", "AliExpress", 50, titulo)],
+    promocoes: [],
+  };
+  const r = await coletarProduto(produto, anterior, agora, { aliexpress: falha });
+  assert.equal(r.ofertas.filter((o) => o.fonte === "aliexpress").length, 0, "nenhuma oferta antiga do AliExpress");
+});

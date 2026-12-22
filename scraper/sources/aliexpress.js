@@ -279,7 +279,11 @@ export async function buscar(produto, { timeoutMs = 45000, freteGratis = false, 
       lerGeral: () => lerBusca(page, urlGeral, timeoutMs),
       filtrar,
     });
-    if (escolha.erro) return { erro: escolha.erro };
+    if (escolha.erro) {
+      // aviso no log (D-3): o produto fica sem ofertas do AliExpress nesta rodada
+      console.log(`  AVISO aliexpress: ${escolha.erro}; produto sem ofertas do AliExpress nesta rodada`);
+      return { erro: escolha.erro };
+    }
     const candidatos = escolha.candidatos;
 
     const relevantes = candidatos.sort((a, b) => a.preco - b.preco).slice(0, limite);
