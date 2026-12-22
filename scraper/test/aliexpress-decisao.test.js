@@ -52,6 +52,14 @@ test("decisão: zero ofertas sem antigas é sucesso vazio com data da rodada", (
 });
 
 
+test("decisão: zero ofertas sem antigas mantém a data da última coleta com dado (D-13)", () => {
+  const anterior = "2026-12-09T00:55:29.251Z";
+  const d = decidirResultadoAliexpress({ ofertas: [] }, [], anterior, agora);
+  assert.equal(d.ok, true);
+  assert.equal(d.em, anterior);
+  assert.deepEqual(d.ofertas, []);
+});
+
 test("disjuntor do navegador: para só depois de LIMITE falhas seguidas", () => {
   assert.equal(deveDesistirDoNavegador(LIMITE_FALHAS_NAVEGADOR - 1), false);
   assert.equal(deveDesistirDoNavegador(LIMITE_FALHAS_NAVEGADOR), true);

@@ -16,6 +16,8 @@ export function decidirResultadoAliexpress(r, antigas, emAntiga, agora) {
   if (r.ofertas.length === 0 && antigas.length > 0) {
     return { ok: true, em: emAntiga ?? agora, ofertas: antigas, mantidas: antigas.length };
   }
+  // zero ofertas sem antigas: não é coleta com dado, então 'em' segue a última coleta com dado (D-13)
+  if (r.ofertas.length === 0) return { ok: true, em: emAntiga ?? agora, ofertas: r.ofertas };
   return { ok: true, em: agora, ofertas: r.ofertas };
 }
 
