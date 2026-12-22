@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-22T02:40:49.762Z",
+ "geradoEm": "2026-12-22T03:35:23.480Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T02:40:49.762Z"
+   "em": "2026-12-22T03:35:23.480Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T02:40:49.762Z"
+   "em": "2026-12-22T03:35:23.480Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T02:40:49.762Z"
+   "em": "2026-12-22T03:35:23.480Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T02:40:49.762Z"
+   "em": "2026-12-22T03:35:23.480Z"
   },
   {
    "loja": "KaBuM",
@@ -240,56 +240,56 @@
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
     {
-     "codigo": "NATALZAF12",
-     "descricao": "Válido para placas de vídeo selecionadas. Aplique o cupom no carrinho de compras.",
-     "titulo": "Aproveite para ganhar 12% OFF com cupom KaBuM!",
-     "verificadoHoje": true
-    },
-    {
      "codigo": "CASANINJA8",
      "descricao": "Válido para cabos, adaptadores, extensões e acessórios selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "8% a menos usando cupom promocional KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "INSANOS",
      "descricao": "Válido para monitores gamer ASUS ROG OLED selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "A chance de economizar 5% em compras na KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ENERGIA10",
      "descricao": "Válido para nobreaks e estabilizadores selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 10%",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "HYPERX10",
      "descricao": "Válido para periféricos HyperX selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Compre com código promocional KaBuM! e economize 10%",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "RECEBA",
      "descricao": "Válido para jogos de PlayStation selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Hora do desconto KaBuM!: 30% OFF com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ELGATO10",
      "descricao": "Válido para produtos Elgato selecionados, como Stream Deck, microfones e iluminação. Aplique o cupom no carrinho de compras.",
      "titulo": "Faça compras com cupom KaBuM! e obtenha 10% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LENOVO10",
      "descricao": "Válido para o notebook Lenovo IdeaPad Slim 3 AMD Ryzen 7 8840HS, 8GB RAM e SSD 512GB. Aplique o cupom no carrinho de compras.",
      "titulo": "Garanta economia de 10% com cupom KaBuM!",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "ARIEL10",
+     "descricao": "Válido para fontes selecionadas. Aplique o cupom no carrinho de compras.",
+     "titulo": "Cupom KaBuM! concede desconto de 10%",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-22T02:40:49.762Z"
+   "em": "2026-12-22T03:35:23.480Z"
   }
  ]
 }
