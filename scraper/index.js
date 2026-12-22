@@ -178,8 +178,10 @@ async function main() {
 
   const latest = { geradoEm: agora, produtos: {} };
   for (const produto of products) {
-    console.log(`Coletando: ${produto.nome}`);
+    console.log(`Coletando: ${produto.nome} (início ${new Date().toISOString()})`);
+    const t0 = Date.now();
     latest.produtos[produto.id] = await coletarProduto(produto, latestAnterior.produtos?.[produto.id], agora);
+    console.log(`  tempo do produto: ${((Date.now() - t0) / 1000).toFixed(1)} s`);
     const melhor = latest.produtos[produto.id].melhorOferta;
     console.log(melhor ? `  melhor: R$ ${melhor.preco} (${melhor.fonte})` : "  nenhuma oferta válida nesta rodada");
 
