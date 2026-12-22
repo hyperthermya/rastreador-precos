@@ -131,7 +131,7 @@ function paraSlug(termo) {
 // `produto.aliexpressBusca` (opcional) sobrescreve `palavrasChave` quando o termo em
 // português não existe no catálogo do AliExpress (ex.: peças de e-bike em inglês/chinês).
 // Modo de envio: true = só anúncios enviados do Brasil (grupo Bike por padrão);
-// false = importados permitidos, sem limite de preço.
+// false = importados permitidos, sem limite em US$; a faixa de preço em R$ do produto continua valendo.
 export function ehDoBrasil(produto) {
   return produto.aliexpressDoBrasil ?? produto.grupo === "Bike";
 }
