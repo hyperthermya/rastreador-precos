@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-22T19:20:24.159Z",
+ "geradoEm": "2026-12-22T22:55:14.570Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T19:20:24.159Z"
+   "em": "2026-12-22T22:55:14.570Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T19:20:24.159Z"
+   "em": "2026-12-22T22:55:14.570Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T19:20:24.159Z"
+   "em": "2026-12-22T22:55:14.570Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T19:20:24.159Z"
+   "em": "2026-12-22T22:55:14.570Z"
   },
   {
    "loja": "KaBuM",
@@ -239,6 +239,42 @@
    "alerta": false,
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
+    {
+     "codigo": "METROID30",
+     "descricao": "Válido para o jogo Metroid Prime 4: Beyond para Nintendo Switch. Aplique o cupom no carrinho de compras.",
+     "titulo": "Economize 30% em seu pedido com cupom KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "PLAY150",
+     "descricao": "Válido para consoles PlayStation 5 selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "R$150 OFF com cupom KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "GTANATV",
+     "descricao": "Válido para Smart TVs Samsung selecionadas. Aplique o cupom no carrinho de compras.",
+     "titulo": "Cupom KaBuM! oferece 5% em suas compras",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "IPHONE8OFF",
+     "descricao": "Válido para iPhones selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "KaBuM! concede 8% OFF com cupom",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "TVCOMGTA",
+     "descricao": "Válido para a Smart TV 55\" Crystal UHD. Aplique o cupom no carrinho de compras.",
+     "titulo": "Garanta economia de 7% em suas compras com cupom KaBuM!",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "SOALEGRIA",
+     "descricao": "Válido para o console Sony PlayStation 5 com leitor de discos, SSD 1TB, controle DualSense e 2 jogos. Aplique o cupom no carrinho de compras.",
+     "titulo": "Faça compras com cupom de desconto KaBuM! e economize R$300",
+     "verificadoHoje": true
+    },
     {
      "codigo": "CASANINJA8",
      "descricao": "Válido para cabos, adaptadores, extensões e acessórios selecionados. Aplique o cupom no carrinho de compras.",
@@ -250,46 +286,10 @@
      "descricao": "Válido para monitores gamer ASUS ROG OLED selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "A chance de economizar 5% em compras na KaBuM!",
      "verificadoHoje": true
-    },
-    {
-     "codigo": "ENERGIA10",
-     "descricao": "Válido para nobreaks e estabilizadores selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 10%",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "HYPERX10",
-     "descricao": "Válido para periféricos HyperX selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Compre com código promocional KaBuM! e economize 10%",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "RECEBA",
-     "descricao": "Válido para jogos de PlayStation selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Hora do desconto KaBuM!: 30% OFF com cupom",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "ELGATO10",
-     "descricao": "Válido para produtos Elgato selecionados, como Stream Deck, microfones e iluminação. Aplique o cupom no carrinho de compras.",
-     "titulo": "Faça compras com cupom KaBuM! e obtenha 10% OFF",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "LENOVO10",
-     "descricao": "Válido para o notebook Lenovo IdeaPad Slim 3 AMD Ryzen 7 8840HS, 8GB RAM e SSD 512GB. Aplique o cupom no carrinho de compras.",
-     "titulo": "Garanta economia de 10% com cupom KaBuM!",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "ARIEL10",
-     "descricao": "Válido para fontes selecionadas. Aplique o cupom no carrinho de compras.",
-     "titulo": "Cupom KaBuM! concede desconto de 10%",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-22T19:20:24.159Z"
+   "em": "2026-12-22T22:55:14.570Z"
   }
  ]
 }
