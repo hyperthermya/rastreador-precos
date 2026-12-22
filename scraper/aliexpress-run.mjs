@@ -27,7 +27,8 @@ async function main() {
   try { anterior = JSON.parse(fs.readFileSync(path.join(dataDir, "aliexpress.json"), "utf8")).produtos ?? {}; } catch {}
   for (const produto of alvos) {
     console.log(`Coletando (AliExpress): ${produto.nome}`);
-    const r = await buscar(produto);
+    // exceção fora do try de buscar() (ex.: o navegador não abre) não pode derrubar a rodada inteira
+    const r = await buscar(produto).catch((e) => ({ erro: e.message }));
     const antigas = (anterior[produto.id]?.ofertas ?? []).map((o) => ({ ...o, desatualizado: true }));
     const emAntiga = anterior[produto.id]?.em;
     if (r.erro) {
