@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { erroDeExcecao, decidirResultadoAliexpress } from "../aliexpress-decisao.js";
+import { erroDeExcecao, decidirResultadoAliexpress, deveDesistirDoNavegador, LIMITE_FALHAS_NAVEGADOR } from "../aliexpress-decisao.js";
 
 const agora = "2026-12-22T12:00:00.000Z";
 const antiga = { fonte: "aliexpress", preco: 50, desatualizado: true };
@@ -49,4 +49,11 @@ test("decisão: zero ofertas sem antigas é sucesso vazio com data da rodada", (
   assert.equal(d.ok, true);
   assert.equal(d.em, agora);
   assert.deepEqual(d.ofertas, []);
+});
+
+
+test("disjuntor do navegador: para só depois de LIMITE falhas seguidas", () => {
+  assert.equal(deveDesistirDoNavegador(LIMITE_FALHAS_NAVEGADOR - 1), false);
+  assert.equal(deveDesistirDoNavegador(LIMITE_FALHAS_NAVEGADOR), true);
+  assert.equal(deveDesistirDoNavegador(0), false);
 });

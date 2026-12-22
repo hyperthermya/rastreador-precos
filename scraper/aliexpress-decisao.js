@@ -18,3 +18,11 @@ export function decidirResultadoAliexpress(r, antigas, emAntiga, agora) {
   }
   return { ok: true, em: agora, ofertas: r.ofertas };
 }
+
+// Disjuntor do navegador (D-17): exceções seguidas de buscar() (navegador não abre, página não cria)
+// significam que o ambiente está quebrado, não o produto. Após LIMITE_FALHAS_NAVEGADOR seguidas, o
+// runner para de tentar e marca o restante como falha, em vez de gastar cada produto num lançamento.
+export const LIMITE_FALHAS_NAVEGADOR = 5;
+export function deveDesistirDoNavegador(falhasSeguidas, limite = LIMITE_FALHAS_NAVEGADOR) {
+  return falhasSeguidas >= limite;
+}

@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buscar, fecharBrowser } from "./sources/aliexpress.js";
-import { erroDeExcecao, decidirResultadoAliexpress } from "./aliexpress-decisao.js";
+import { erroDeExcecao, decidirResultadoAliexpress, deveDesistirDoNavegador, LIMITE_FALHAS_NAVEGADOR } from "./aliexpress-decisao.js";
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = path.join(raiz, "docs", "data");
@@ -26,10 +26,18 @@ async function main() {
   // outro catálogo), mantém os anúncios da última coleta boa marcados como desatualizados
   let anterior = {};
   try { anterior = JSON.parse(fs.readFileSync(path.join(dataDir, "aliexpress.json"), "utf8")).produtos ?? {}; } catch {}
+  let falhasSeguidasNavegador = 0;
   for (const produto of alvos) {
     console.log(`Coletando (AliExpress): ${produto.nome}`);
-    // exceção fora do try de buscar() (ex.: o navegador não abre) não pode derrubar a rodada inteira
-    const r = await buscar(produto).catch((e) => ({ erro: erroDeExcecao(e) }));
+    let r;
+    if (deveDesistirDoNavegador(falhasSeguidasNavegador)) {
+      // disjuntor (D-17): navegador quebrado em várias seguidas; não gasta mais lançamentos nesta rodada
+      r = { erro: `navegador indisponível: ${LIMITE_FALHAS_NAVEGADOR} falhas seguidas, produto não tentado` };
+    } else {
+      // exceção fora do try de buscar() (ex.: o navegador não abre) não pode derrubar a rodada inteira
+      r = await buscar(produto).catch((e) => ({ erro: erroDeExcecao(e), excecao: true }));
+      falhasSeguidasNavegador = r.excecao ? falhasSeguidasNavegador + 1 : 0;
+    }
     const antigas = (anterior[produto.id]?.ofertas ?? []).map((o) => ({ ...o, desatualizado: true }));
     const d = decidirResultadoAliexpress(r, antigas, anterior[produto.id]?.em, agora);
     if (!d.ok) {
