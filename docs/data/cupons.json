@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-22T10:50:54.249Z",
+ "geradoEm": "2026-12-22T17:55:02.893Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,31 +11,31 @@
      "codigo": "MELICUPONOMIA",
      "descricao": "12% OFF em compras a partir de R$99 em produtos selecionados, com desconto máximo de R$40.",
      "titulo": "Cupom Mercado Livre exclusivo oferece 12% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MELIGARANTE15",
      "descricao": "15% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Promo Mercado Livre com 15% de desconto utilizando cupom",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "POUPAAGORA15",
      "descricao": "15% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Utilize cupom Mercado Livre e tenha economia de 15%",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "PRECOSPECIALML",
      "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Obtenha 25% OFF em suas compras aplicando código Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "CUPOMNAHORA30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Descontão de 30% com cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LEVEAGORA18",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T10:50:54.249Z"
+   "em": "2026-12-22T17:55:02.893Z"
   },
   {
    "loja": "Amazon",
@@ -69,7 +69,7 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "BRINK20",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T10:50:54.249Z"
+   "em": "2026-12-22T17:55:02.893Z"
   },
   {
    "loja": "Casas Bahia",
@@ -127,13 +127,13 @@
      "codigo": "CUPOMNAHORA30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "30% de desconto com cupom Casas Bahia",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "PRECOSPECIALML",
      "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Cupom Casas Bahia garante 25% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "VEMAGORA",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T10:50:54.249Z"
+   "em": "2026-12-22T17:55:02.893Z"
   },
   {
    "loja": "Magalu",
@@ -181,6 +181,30 @@
    "alerta": false,
    "url": "https://www.cuponomia.com.br/desconto/magazine-luiza",
    "cupons": [
+    {
+     "codigo": "LU300",
+     "descricao": "R$300 OFF para ofertas selecionadas.",
+     "titulo": "R$300 OFF em suas compras com código Magalu",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "LU150",
+     "descricao": "R$150 OFF para ofertas selecionadas.",
+     "titulo": "Use cupom Magalu e tenha R$150 de desconto",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "LU50",
+     "descricao": "R$50 OFF para ofertas selecionadas.",
+     "titulo": "R$50 OFF utilizando cupom Magalu",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "LU250",
+     "descricao": "R$250 OFF para ofertas selecionadas.",
+     "titulo": "Super promo Magalu: Desconto de R$250 com código promocional",
+     "verificadoHoje": true
+    },
     {
      "codigo": "MAGALU200",
      "descricao": "Válido apenas nas compras acima de R$2.000.",
@@ -204,34 +228,10 @@
      "descricao": "Válido apenas nas compras acima de R$1.000.",
      "titulo": "Código Magalu concede R$100 OFF",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "TOMA350",
-     "descricao": "R$350 OFF para itens selecionados vendidos pelo Magalu.",
-     "titulo": "Aproveite R$350 OFF com cupom Magalu",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TOMA250",
-     "descricao": "R$250 OFF para itens selecionados vendidos pelo Magalu.",
-     "titulo": "Cupom Magalu concede desconto de R$250",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TOMA200",
-     "descricao": "R$200 OFF para itens selecionados vendidos pelo Magalu.",
-     "titulo": "Faça compras com cupom Magalu e ganhe R$200 OFF",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TOMA150",
-     "descricao": "R$150 OFF para itens selecionados vendidos pelo Magalu.",
-     "titulo": "R$150 a menos usando cupom Magalu",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-22T10:50:54.249Z"
+   "em": "2026-12-22T17:55:02.893Z"
   },
   {
    "loja": "KaBuM",
@@ -243,19 +243,19 @@
      "codigo": "CASANINJA8",
      "descricao": "Válido para cabos, adaptadores, extensões e acessórios selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "8% a menos usando cupom promocional KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "INSANOS",
      "descricao": "Válido para monitores gamer ASUS ROG OLED selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "A chance de economizar 5% em compras na KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "ENERGIA10",
      "descricao": "Válido para nobreaks e estabilizadores selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 10%",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "HYPERX10",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T10:50:54.249Z"
+   "em": "2026-12-22T17:55:02.893Z"
   }
  ]
 }
