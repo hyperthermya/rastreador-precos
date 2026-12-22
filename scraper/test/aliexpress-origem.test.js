@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ehDoBrasil, paraBRL, escolherBusca } from "../sources/aliexpress.js";
+import { ehDoBrasil, paraBRL, escolherBusca, parseAliExpress } from "../sources/aliexpress.js";
 
 const anuncio = (preco, url) => ({ fonte: "aliexpress", preco, url });
 
@@ -133,14 +133,31 @@ test("escolherBusca: grupo fora do Bike lê só a geral e não toca na só-Brasi
   assert.deepEqual(r.candidatos.map((o) => o.url), ["geral"]);
 });
 
-test("escolherBusca: erro da busca geral derruba o produto (sem segunda fonte; decisão em D-8)", async () => {
-  let localChamada = false;
+test("escolherBusca: erro da busca geral tenta de novo uma vez (D-8) e só então derruba o produto", async () => {
+  let chamadas = 0;
   const r = await escolherBusca({
     soBrasil: false,
-    lerLocal: async () => { localChamada = true; return ok([anuncio(20, "br")]); },
-    lerGeral: async () => comErro("timeout"),
+    lerLocal: async () => ok([]),
+    lerGeral: async () => { chamadas++; return comErro("timeout"); },
     filtrar: identidade,
   });
+  assert.equal(chamadas, 2);
   assert.equal(r.erro, "timeout");
-  assert.equal(localChamada, false);
+});
+
+test("escolherBusca: falha que passa na segunda tentativa não derruba o produto (D-8)", async () => {
+  let chamadas = 0;
+  const r = await escolherBusca({
+    soBrasil: false,
+    lerLocal: async () => ok([]),
+    lerGeral: async () => (++chamadas === 1 ? comErro("timeout") : ok([anuncio(30, "geral")])),
+    filtrar: identidade,
+  });
+  assert.equal(chamadas, 2);
+  assert.deepEqual(r.candidatos.map((o) => o.url), ["geral"]);
+});
+
+test("parseAliExpress: página válida sem produto devolve lista vazia, não erro (D-1)", () => {
+  const r = parseAliExpress('<script>window._dida_config_={}; "productId":"abc"</script>');
+  assert.deepEqual(r, { anuncios: [] });
 });

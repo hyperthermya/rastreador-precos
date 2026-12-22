@@ -115,7 +115,8 @@ export function parseAliExpress(html) {
     }
     return { erro: `layout com campos ausentes: ${resumo}` };
   }
-  if (anuncios.length === 0) return { erro: "nenhum produto encontrado no JSON embutido da página" };
+  // página válida sem nenhum produto: não é erro (D-1). Formato desconhecido continua sendo erro (acima).
+  if (anuncios.length === 0) return { anuncios: [] };
   return { anuncios };
 }
 
@@ -143,7 +144,9 @@ export async function escolherBusca({ soBrasil, lerLocal, lerGeral, filtrar }) {
     if (local.erro) return { erro: local.erro };
     return { candidatos: filtrar(local.anuncios) };
   }
-  const geral = await lerGeral();
+  // busca geral: uma nova tentativa antes de desistir (D-8)
+  let geral = await lerGeral();
+  if (geral.erro) geral = await lerGeral();
   if (geral.erro) return { erro: geral.erro };
   return { candidatos: filtrar(geral.anuncios) };
 }
