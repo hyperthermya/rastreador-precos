@@ -27,6 +27,18 @@ jobs:
         working-directory: scraper
         run: npm ci
 
+      - name: Localizar Firefox para o Mercado Livre
+        run: |
+          # O fallback do Mercado Livre só roda com FIREFOX_PATH definido.
+          # Se não houver Firefox no runner, a rodada segue sem o fallback e o log avisa.
+          FF="$(command -v firefox || true)"
+          if [ -n "$FF" ]; then
+            echo "FIREFOX_PATH=$FF" >> "$GITHUB_ENV"
+            echo "Firefox encontrado em $FF"
+          else
+            echo "Firefox não encontrado; Mercado Livre sem fallback nesta rodada"
+          fi
+
       - name: Coletar preços e avaliar alertas
         working-directory: scraper
         env:
