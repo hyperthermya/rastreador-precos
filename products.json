@@ -235,7 +235,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/cassete-sunshine-8v_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "Sunshine 8 speed bicycle cassette 11-40T 11-42T"
     },
     {
       "id": "ebike-cambio-traseiro-8v-gaiola-longa",
@@ -261,7 +262,8 @@
         "polia",
         "rodas de engrenagem"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "Shimano Altus Acera 8 speed rear derailleur long cage"
     },
     {
       "id": "ebike-passador-shimano-8v",
@@ -355,7 +357,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/suspensao-absolute-nero-32-aro-26-100mm_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "Absolute Nero 32 26 inch suspension fork 100mm"
     },
     {
       "id": "ebike-caixa-direcao-absolute-megaover",
@@ -381,7 +384,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/caixa-direcao-absolute-mega-over-44mm_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "Absolute Mega Over 44mm headset"
     },
     {
       "id": "ebike-espacadores-aheadset-aluminio",
@@ -446,7 +450,8 @@
       "termosProibidos": [
         "mesa"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "aluminum riser handlebar 6061 MTB 440mm 460mm"
     },
     {
       "id": "ebike-manopla-simples",
@@ -491,7 +496,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/selim-absolute-vazado-gel_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "Absolute hollow gel bicycle saddle 268x174mm"
     },
     {
       "id": "ebike-canote-offset-20-30mm",
@@ -635,7 +641,8 @@
         "35l",
         "40l"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "waterproof bicycle frame bag"
     },
     {
       "id": "ebike-torquimetro-2-20nm",
@@ -656,7 +663,8 @@
         "pe de corvo",
         "3/8"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "torque wrench 2-20Nm bicycle"
     },
     {
       "id": "ebike-quebra-corrente-8v",
@@ -900,7 +908,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/freio-hidraulico-shimano-mt200_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "Shimano MT200 hydraulic disc brake"
     },
     {
       "id": "ebike-rotores-203mm",
@@ -917,7 +926,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/rotor-disco-de-freio-203mm-bicicleta_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "203mm disc brake rotor pair bicycle"
     },
     {
       "id": "ebike-pastilhas-sinterizadas",
@@ -999,7 +1009,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/trava-u-lock-bicicleta_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "heavy duty U-lock bicycle"
     },
     {
       "id": "ebike-gps-rastreamento-48v",
@@ -1019,7 +1030,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/gps-rastreador-bicicleta-eletrica_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "GPS tracker 48V ebike battery"
     },
     {
       "id": "ebike-manete-freio-hidraulico",
@@ -1097,7 +1109,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/capa-de-chuva-motociclista-delta-alba-pantaneiro_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "motorcycle cycling rain poncho"
     },
     {
       "id": "ebike-luva-motoqueiro-meio-dedo-protetor",
@@ -1157,7 +1170,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/capacete-de-ciclismo-com-viseira_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "cycling helmet with visor"
     },
     {
       "id": "ebike-descanso-cavalete-central-26-29",
@@ -1242,7 +1256,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/aro-vzan-aro-26-parede-dupla-downhill-freio-a-disco-36-furos_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "VZAN 26 inch rim 36 hole downhill double wall disc"
     },
     {
       "id": "ebike-cubo-absolute-brutus-dj",
@@ -1279,7 +1294,8 @@
         "boost",
         "freehub p"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "Absolute Brutus DJ rear hub 135mm freehub"
     },
     {
       "id": "ebike-cubo-traseiro-36-furos-hg",
@@ -1311,7 +1327,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/cubo-traseiro-36-furos-cassete-bicicleta_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "36 hole rear hub freehub 26 inch bicycle"
     },
     {
       "id": "ebike-raios-inox-niples-latao",
@@ -1344,7 +1361,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/raio-inox-2.3mm-2.5mm-aro-26-niple-latao-bicicleta_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "stainless steel spokes 2.3mm brass nipples 26 inch"
     },
     {
       "id": "ebike-pneus-175-semislick",
@@ -1366,7 +1384,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/pneu-aro-26-bicicleta-kenda-k-847-pirelli-scorpion-mb2_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "Kenda K-847 26x1.75 semi slick tire"
     },
     {
       "id": "ebike-couro-de-bode-antifuro",
@@ -1409,7 +1428,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/antifurto-de-eixo-onipax-bicicleta_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "ONIPAX axle lock bicycle"
     },
     {
       "id": "ebike-camaras-de-ar-aro26",
@@ -1489,7 +1509,8 @@
       "mercadoLivreUrls": [
         "https://lista.mercadolivre.com.br/farol-seta-luz-de-freio-full-range-12v-80v_CustoFrete_Gratis_OrderId_PRICE_NoIndex_True"
       ],
-      "aliexpress": true
+      "aliexpress": true,
+      "aliexpressBusca": "motorcycle LED tail light turn signal 12V 80V"
     },
     {
       "id": "ebike-buzina-caracol-12v",
