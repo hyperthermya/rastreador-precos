@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buscar, fecharBrowser } from "./sources/aliexpress.js";
+import { erroDeExcecao, decidirResultadoAliexpress } from "./aliexpress-decisao.js";
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = path.join(raiz, "docs", "data");
@@ -28,21 +29,17 @@ async function main() {
   for (const produto of alvos) {
     console.log(`Coletando (AliExpress): ${produto.nome}`);
     // exceção fora do try de buscar() (ex.: o navegador não abre) não pode derrubar a rodada inteira
-    const r = await buscar(produto).catch((e) => ({ erro: e?.message || String(e) || "erro desconhecido" }));
+    const r = await buscar(produto).catch((e) => ({ erro: erroDeExcecao(e) }));
     const antigas = (anterior[produto.id]?.ofertas ?? []).map((o) => ({ ...o, desatualizado: true }));
-    const emAntiga = anterior[produto.id]?.em;
-    if (r.erro) {
-      // decisão do dono (22/12): falha mantém as ofertas antigas marcadas como desatualizadas,
-      // e o campo em (data da última coleta boa) mostra a idade do dado no painel
-      console.error(`  falhou: ${r.erro}`);
-      resultado.produtos[produto.id] = { ok: false, erro: r.erro, em: emAntiga ?? agora, ofertas: antigas };
-    } else if (r.ofertas.length === 0 && antigas.length > 0) {
-      console.log(`  0 oferta(s) agora; mantendo ${antigas.length} da coleta anterior (desatualizadas)`);
-      resultado.produtos[produto.id] = { ok: true, em: emAntiga ?? agora, ofertas: antigas };
+    const d = decidirResultadoAliexpress(r, antigas, anterior[produto.id]?.em, agora);
+    if (!d.ok) {
+      console.error(`  falhou: ${d.erro}`);
+    } else if (d.mantidas) {
+      console.log(`  0 oferta(s) agora; mantendo ${d.mantidas} da coleta anterior (desatualizadas)`);
     } else {
-      console.log(`  ${r.ofertas.length} oferta(s) relevante(s)`);
-      resultado.produtos[produto.id] = { ok: true, em: agora, ofertas: r.ofertas };
+      console.log(`  ${d.ofertas.length} oferta(s) relevante(s)`);
     }
+    resultado.produtos[produto.id] = d.ok === false ? d : { ok: d.ok, em: d.em, ofertas: d.ofertas };
   }
 
   fs.mkdirSync(dataDir, { recursive: true });
