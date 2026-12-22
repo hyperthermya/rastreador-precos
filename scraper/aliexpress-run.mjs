@@ -27,12 +27,14 @@ async function main() {
   let anterior = {};
   try { anterior = JSON.parse(fs.readFileSync(path.join(dataDir, "aliexpress.json"), "utf8")).produtos ?? {}; } catch {}
   let falhasSeguidasNavegador = 0;
+  let naoTentados = 0;
   for (const produto of alvos) {
     console.log(`Coletando (AliExpress): ${produto.nome}`);
     let r;
     if (deveDesistirDoNavegador(falhasSeguidasNavegador)) {
       // disjuntor (D-17): navegador quebrado em várias seguidas; não gasta mais lançamentos nesta rodada
       r = { erro: `navegador indisponível: ${LIMITE_FALHAS_NAVEGADOR} falhas seguidas, produto não tentado` };
+      naoTentados++;
     } else {
       // exceção fora do try de buscar() (ex.: o navegador não abre) não pode derrubar a rodada inteira
       r = await buscar(produto).catch((e) => ({ erro: erroDeExcecao(e), excecao: true }));
@@ -50,6 +52,9 @@ async function main() {
     resultado.produtos[produto.id] = d.ok === false ? d : { ok: d.ok, em: d.em, ofertas: d.ofertas };
   }
 
+  if (naoTentados > 0) {
+    console.error(`Disjuntor do navegador: ${naoTentados} produto(s) não tentado(s) após ${LIMITE_FALHAS_NAVEGADOR} falhas seguidas de navegador.`);
+  }
   fs.mkdirSync(dataDir, { recursive: true });
   fs.writeFileSync(path.join(dataDir, "aliexpress.json"), JSON.stringify(resultado, null, 1));
   console.log("Rodada AliExpress concluída.");
