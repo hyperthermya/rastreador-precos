@@ -211,7 +211,11 @@
         [
           "sunshine"
         ],
-        "8v",
+        [
+          "8v",
+          "8 speed",
+          "8s"
+        ],
         [
           "11/40",
           "11/42",
@@ -438,7 +442,8 @@
       "palavrasChave": "guidao rise aluminio mtb 440 460mm",
       "termosObrigatorios": [
         [
-          "rise"
+          "rise",
+          "riser"
         ]
       ],
       "precoAlvo": 100,
@@ -487,7 +492,8 @@
           "absolute"
         ],
         [
-          "vazado"
+          "vazado",
+          "hollow"
         ]
       ],
       "precoAlvo": 100,
@@ -614,7 +620,9 @@
       "palavrasChave": "bolsa quadro tipo alforge bicicleta impermeavel",
       "termosObrigatorios": [
         [
-          "quadro"
+          "quadro",
+          "frame bag",
+          "pannier"
         ]
       ],
       "precoAlvo": 150,
@@ -959,7 +967,8 @@
           "chave"
         ],
         [
-          "freio"
+          "freio",
+          "brake"
         ],
         [
           "bike",
@@ -1273,10 +1282,12 @@
           "brutus"
         ],
         [
-          "cubo"
+          "cubo",
+          "hub"
         ],
         [
-          "traseiro"
+          "traseiro",
+          "rear"
         ]
       ],
       "precoAlvo": 150,
@@ -1305,10 +1316,12 @@
       "palavrasChave": "cubo traseiro 36 furos freehub cassete bicicleta",
       "termosObrigatorios": [
         [
-          "cubo"
+          "cubo",
+          "hub"
         ],
         [
-          "traseiro"
+          "traseiro",
+          "rear"
         ],
         [
           "36"
