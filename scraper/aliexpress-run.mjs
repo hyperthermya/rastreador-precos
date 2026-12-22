@@ -31,9 +31,10 @@ async function main() {
     const antigas = (anterior[produto.id]?.ofertas ?? []).map((o) => ({ ...o, desatualizado: true }));
     const emAntiga = anterior[produto.id]?.em;
     if (r.erro) {
-      // D-3 (decisão do dono): falha nesta rodada não mantém ofertas antigas; o produto não aparece no painel
-      console.error(`  falhou: ${r.erro}; produto sem ofertas do AliExpress nesta rodada`);
-      resultado.produtos[produto.id] = { ok: false, erro: r.erro, em: emAntiga ?? agora, ofertas: [] };
+      // decisão do dono (22/12): falha mantém as ofertas antigas marcadas como desatualizadas,
+      // e o campo em (data da última coleta boa) mostra a idade do dado no painel
+      console.error(`  falhou: ${r.erro}`);
+      resultado.produtos[produto.id] = { ok: false, erro: r.erro, em: emAntiga ?? agora, ofertas: antigas };
     } else if (r.ofertas.length === 0 && antigas.length > 0) {
       console.log(`  0 oferta(s) agora; mantendo ${antigas.length} da coleta anterior (desatualizadas)`);
       resultado.produtos[produto.id] = { ok: true, em: emAntiga ?? agora, ofertas: antigas };
