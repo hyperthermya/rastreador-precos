@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-22T03:35:23.480Z",
+ "geradoEm": "2026-12-22T10:13:46.648Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,53 +11,53 @@
      "codigo": "MELICUPONOMIA",
      "descricao": "12% OFF em compras a partir de R$99 em produtos selecionados, com desconto máximo de R$40.",
      "titulo": "Cupom Mercado Livre exclusivo oferece 12% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MELIGARANTE15",
      "descricao": "15% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Promo Mercado Livre com 15% de desconto utilizando cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "POUPAAGORA15",
      "descricao": "15% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Utilize cupom Mercado Livre e tenha economia de 15%",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PRECOSPECIALML",
      "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Obtenha 25% OFF em suas compras aplicando código Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CUPOMNAHORA30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Descontão de 30% com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LEVEAGORA18",
      "descricao": "18% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Os melhores itens do site com 18% OFF utilizando código Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ESPORTE1212",
      "descricao": "8% OFF em artigos esportivos selecionados, para compras a partir de R$149, limitado a R$100.",
      "titulo": "Compre com código promocional Mercado Livre e economize 8%",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PROTETORSOLAR",
      "descricao": "15% OFF em protetores solares selecionados, para compras a partir de R$79, limitado a R$20.",
      "titulo": "Aproveite desconto imperdível de 15% com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-22T03:35:23.480Z"
+   "em": "2026-12-22T10:13:46.648Z"
   },
   {
    "loja": "Amazon",
@@ -69,7 +69,7 @@
      "codigo": "20OFFAPP",
      "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
      "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "BRINK20",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T03:35:23.480Z"
+   "em": "2026-12-22T10:13:46.648Z"
   },
   {
    "loja": "Casas Bahia",
@@ -127,13 +127,13 @@
      "codigo": "CUPOMNAHORA30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "30% de desconto com cupom Casas Bahia",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PRECOSPECIALML",
      "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Cupom Casas Bahia garante 25% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "VEMAGORA",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T03:35:23.480Z"
+   "em": "2026-12-22T10:13:46.648Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T03:35:23.480Z"
+   "em": "2026-12-22T10:13:46.648Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-22T03:35:23.480Z"
+   "em": "2026-12-22T10:13:46.648Z"
   }
  ]
 }
