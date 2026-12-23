@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-23T17:31:40.638Z",
+ "geradoEm": "2026-12-23T18:59:47.559Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T17:31:40.638Z"
+   "em": "2026-12-23T18:59:47.559Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T17:31:40.638Z"
+   "em": "2026-12-23T18:59:47.559Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T17:31:40.638Z"
+   "em": "2026-12-23T18:59:47.559Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T17:31:40.638Z"
+   "em": "2026-12-23T18:59:47.559Z"
   },
   {
    "loja": "KaBuM",
@@ -270,26 +270,26 @@
      "verificadoHoje": true
     },
     {
+     "codigo": "PLAYNOSOM",
+     "descricao": "Válido para o fone de ouvido sem fio gamer Sony Pulse Explore. Aplique o cupom no carrinho de compras.",
+     "titulo": "Aplique cupom KaBuM! e obtenha 40% de desconto",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "BOTAFORA",
+     "descricao": "Válido para produtos selecionados da Seleção Bota-Fora. Aplique o cupom no carrinho de compras.",
+     "titulo": "Temporada de descontos: Economize 40% com cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "IPHONE8OFF",
      "descricao": "Válido para iPhones selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "KaBuM! concede 8% OFF com cupom",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "TVCOMGTA",
-     "descricao": "Válido para a Smart TV 55\" Crystal UHD. Aplique o cupom no carrinho de compras.",
-     "titulo": "Garanta economia de 7% em suas compras com cupom KaBuM!",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "SOALEGRIA",
-     "descricao": "Válido para o console Sony PlayStation 5 com leitor de discos, SSD 1TB, controle DualSense e 2 jogos. Aplique o cupom no carrinho de compras.",
-     "titulo": "Faça compras com cupom de desconto KaBuM! e economize R$300",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-23T17:31:40.638Z"
+   "em": "2026-12-23T18:59:47.559Z"
   }
  ]
 }
