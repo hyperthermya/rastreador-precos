@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-23T10:28:46.074Z",
+ "geradoEm": "2026-12-23T17:31:40.638Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,37 +11,37 @@
      "codigo": "MELICUPONOMIA",
      "descricao": "12% OFF em compras a partir de R$99 em produtos selecionados, com desconto máximo de R$40.",
      "titulo": "Cupom Mercado Livre exclusivo oferece 12% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "AQUITEMCUPOM22",
      "descricao": "22% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "22% OFF com cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "ECONOMIACOMMELI25",
      "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Mercado Livre garante 25% OFF em seus pedidos com cupom",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "ECONOMIZAMAIS25",
      "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Faça compras com cupom Mercado Livre e ganhe 25% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "ECONOMIZAMAIS30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Aproveite para economizar 30% com cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "PRECOSPECIALML30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Confira desconto imperdível de 30% com cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MELIGARANTE15",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T10:28:46.074Z"
+   "em": "2026-12-23T17:31:40.638Z"
   },
   {
    "loja": "Amazon",
@@ -66,15 +66,15 @@
    "url": "https://www.cuponomia.com.br/desconto/amazon",
    "cupons": [
     {
-     "codigo": "20OFFAPP",
-     "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
-     "titulo": "Ganhe R$20 OFF com cupom Amazon",
-     "verificadoHoje": false
-    },
-    {
      "codigo": "BRINK20",
      "descricao": "20% de desconto em Brinquedos. Consulte as condições da promoção no site.",
      "titulo": "Cupom Amazon garante 20% de desconto",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "20OFFAPP",
+     "descricao": "R$20 OFF na primeira compra feita pelo app. Insira o código na finalização da compra.",
+     "titulo": "Ganhe R$20 OFF com cupom Amazon",
      "verificadoHoje": false
     },
     {
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T10:28:46.074Z"
+   "em": "2026-12-23T17:31:40.638Z"
   },
   {
    "loja": "Casas Bahia",
@@ -127,13 +127,13 @@
      "codigo": "CUPOMNAHORA30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "30% de desconto com cupom Casas Bahia",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "PRECOSPECIALML",
      "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Cupom Casas Bahia garante 25% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "VEMAGORA",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T10:28:46.074Z"
+   "em": "2026-12-23T17:31:40.638Z"
   },
   {
    "loja": "Magalu",
@@ -185,19 +185,19 @@
      "codigo": "LU300",
      "descricao": "R$300 OFF para ofertas selecionadas.",
      "titulo": "R$300 OFF em suas compras com código Magalu",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LU150",
      "descricao": "R$150 OFF para ofertas selecionadas.",
      "titulo": "Use cupom Magalu e tenha R$150 de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LU50",
      "descricao": "R$50 OFF para ofertas selecionadas.",
      "titulo": "R$50 OFF utilizando cupom Magalu",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LU250",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T10:28:46.074Z"
+   "em": "2026-12-23T17:31:40.638Z"
   },
   {
    "loja": "KaBuM",
@@ -240,22 +240,34 @@
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
     {
+     "codigo": "SOMDEPRAIA",
+     "descricao": "Válido para a caixa de som Aiwa Boombox Plus BBS-01-B, Bluetooth, 200W RMS. Aplique o cupom no carrinho de compras.",
+     "titulo": "Compre com código promocional KaBuM! e economize R$200",
+     "verificadoHoje": true
+    },
+    {
+     "codigo": "ZELDINHA",
+     "descricao": "Válido para o jogo The Legend of Zelda: Ocarina of Time para Nintendo Switch 2. Aplique o cupom no carrinho de compras.",
+     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 15%",
+     "verificadoHoje": true
+    },
+    {
      "codigo": "METROID30",
      "descricao": "Válido para o jogo Metroid Prime 4: Beyond para Nintendo Switch. Aplique o cupom no carrinho de compras.",
      "titulo": "Economize 30% em seu pedido com cupom KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "PLAY150",
      "descricao": "Válido para consoles PlayStation 5 selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "R$150 OFF com cupom KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "GTANATV",
      "descricao": "Válido para Smart TVs Samsung selecionadas. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! oferece 5% em suas compras",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "IPHONE8OFF",
@@ -274,22 +286,10 @@
      "descricao": "Válido para o console Sony PlayStation 5 com leitor de discos, SSD 1TB, controle DualSense e 2 jogos. Aplique o cupom no carrinho de compras.",
      "titulo": "Faça compras com cupom de desconto KaBuM! e economize R$300",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "CASANINJA8",
-     "descricao": "Válido para cabos, adaptadores, extensões e acessórios selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "8% a menos usando cupom promocional KaBuM!",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "INSANOS",
-     "descricao": "Válido para monitores gamer ASUS ROG OLED selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "A chance de economizar 5% em compras na KaBuM!",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-23T10:28:46.074Z"
+   "em": "2026-12-23T17:31:40.638Z"
   }
  ]
 }
