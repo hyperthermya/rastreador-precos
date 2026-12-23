@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-23T18:59:47.559Z",
+ "geradoEm": "2026-12-23T22:15:35.587Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T18:59:47.559Z"
+   "em": "2026-12-23T22:15:35.587Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T18:59:47.559Z"
+   "em": "2026-12-23T22:15:35.587Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T18:59:47.559Z"
+   "em": "2026-12-23T22:15:35.587Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T18:59:47.559Z"
+   "em": "2026-12-23T22:15:35.587Z"
   },
   {
    "loja": "KaBuM",
@@ -270,26 +270,26 @@
      "verificadoHoje": true
     },
     {
+     "codigo": "KORUJAO12",
+     "descricao": "12% OFF em placas selecionadas.",
+     "titulo": "Korujão: Placas de Vídeo com 12% OFF aplicando código KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "KORUJAO",
+     "descricao": "Válido para seleção de produtos do link.",
+     "titulo": "Korujão: Produtos com 10% OFF aplicando código KaBuM!",
+     "verificadoHoje": false
+    },
+    {
      "codigo": "PLAYNOSOM",
      "descricao": "Válido para o fone de ouvido sem fio gamer Sony Pulse Explore. Aplique o cupom no carrinho de compras.",
      "titulo": "Aplique cupom KaBuM! e obtenha 40% de desconto",
      "verificadoHoje": false
-    },
-    {
-     "codigo": "BOTAFORA",
-     "descricao": "Válido para produtos selecionados da Seleção Bota-Fora. Aplique o cupom no carrinho de compras.",
-     "titulo": "Temporada de descontos: Economize 40% com cupom KaBuM!",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "IPHONE8OFF",
-     "descricao": "Válido para iPhones selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "KaBuM! concede 8% OFF com cupom",
-     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-23T18:59:47.559Z"
+   "em": "2026-12-23T22:15:35.587Z"
   }
  ]
 }
