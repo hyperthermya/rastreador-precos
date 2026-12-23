@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-23T01:24:41.944Z",
+ "geradoEm": "2026-12-23T03:14:09.615Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T01:24:41.944Z"
+   "em": "2026-12-23T03:14:09.615Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T01:24:41.944Z"
+   "em": "2026-12-23T03:14:09.615Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T01:24:41.944Z"
+   "em": "2026-12-23T03:14:09.615Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-23T01:24:41.944Z"
+   "em": "2026-12-23T03:14:09.615Z"
   },
   {
    "loja": "KaBuM",
@@ -243,53 +243,53 @@
      "codigo": "METROID30",
      "descricao": "Válido para o jogo Metroid Prime 4: Beyond para Nintendo Switch. Aplique o cupom no carrinho de compras.",
      "titulo": "Economize 30% em seu pedido com cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PLAY150",
      "descricao": "Válido para consoles PlayStation 5 selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "R$150 OFF com cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "GTANATV",
      "descricao": "Válido para Smart TVs Samsung selecionadas. Aplique o cupom no carrinho de compras.",
      "titulo": "Cupom KaBuM! oferece 5% em suas compras",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "IPHONE8OFF",
      "descricao": "Válido para iPhones selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "KaBuM! concede 8% OFF com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "TVCOMGTA",
      "descricao": "Válido para a Smart TV 55\" Crystal UHD. Aplique o cupom no carrinho de compras.",
      "titulo": "Garanta economia de 7% em suas compras com cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "SOALEGRIA",
      "descricao": "Válido para o console Sony PlayStation 5 com leitor de discos, SSD 1TB, controle DualSense e 2 jogos. Aplique o cupom no carrinho de compras.",
      "titulo": "Faça compras com cupom de desconto KaBuM! e economize R$300",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CASANINJA8",
      "descricao": "Válido para cabos, adaptadores, extensões e acessórios selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "8% a menos usando cupom promocional KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "INSANOS",
      "descricao": "Válido para monitores gamer ASUS ROG OLED selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "A chance de economizar 5% em compras na KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-23T01:24:41.944Z"
+   "em": "2026-12-23T03:14:09.615Z"
   }
  ]
 }
