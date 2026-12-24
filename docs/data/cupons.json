@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-24T10:23:08.388Z",
+ "geradoEm": "2026-12-24T17:18:45.004Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,13 +11,13 @@
      "codigo": "MELICUPONOMIA",
      "descricao": "12% OFF em compras a partir de R$99 em produtos selecionados, com desconto máximo de R$40.",
      "titulo": "Cupom Mercado Livre exclusivo oferece 12% OFF",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "AQUITEMCUPOM22",
      "descricao": "22% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "22% OFF com cupom Mercado Livre",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "ECONOMIACOMMELI25",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-24T10:23:08.388Z"
+   "em": "2026-12-24T17:18:45.004Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-24T10:23:08.388Z"
+   "em": "2026-12-24T17:18:45.004Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-24T10:23:08.388Z"
+   "em": "2026-12-24T17:18:45.004Z"
   },
   {
    "loja": "Magalu",
@@ -185,25 +185,25 @@
      "codigo": "LU300",
      "descricao": "R$300 OFF para ofertas selecionadas.",
      "titulo": "R$300 OFF em suas compras com código Magalu",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LU150",
      "descricao": "R$150 OFF para ofertas selecionadas.",
      "titulo": "Use cupom Magalu e tenha R$150 de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LU50",
      "descricao": "R$50 OFF para ofertas selecionadas.",
      "titulo": "R$50 OFF utilizando cupom Magalu",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LU250",
      "descricao": "R$250 OFF para ofertas selecionadas.",
      "titulo": "Super promo Magalu: Desconto de R$250 com código promocional",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "MAGALU200",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-24T10:23:08.388Z"
+   "em": "2026-12-24T17:18:45.004Z"
   },
   {
    "loja": "KaBuM",
@@ -240,34 +240,22 @@
    "url": "https://www.cuponomia.com.br/desconto/kabum",
    "cupons": [
     {
-     "codigo": "KORUJAO12",
-     "descricao": "12% OFF em placas selecionadas.",
-     "titulo": "Korujão: Placas de Vídeo com 12% OFF aplicando código KaBuM!",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "KORUJAO",
-     "descricao": "Válido para seleção de produtos do link.",
-     "titulo": "Korujão: Produtos com 10% OFF aplicando código KaBuM!",
-     "verificadoHoje": false
-    },
-    {
      "codigo": "SOMDEPRAIA",
      "descricao": "Válido para a caixa de som Aiwa Boombox Plus BBS-01-B, Bluetooth, 200W RMS. Aplique o cupom no carrinho de compras.",
      "titulo": "Compre com código promocional KaBuM! e economize R$200",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "PLAYNOSOM",
      "descricao": "Válido para o fone de ouvido sem fio gamer Sony Pulse Explore. Aplique o cupom no carrinho de compras.",
      "titulo": "Aplique cupom KaBuM! e obtenha 40% de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "BOTAFORA",
      "descricao": "Válido para produtos selecionados da Seleção Bota-Fora. Aplique o cupom no carrinho de compras.",
      "titulo": "Temporada de descontos: Economize 40% com cupom KaBuM!",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "ZELDINHA",
@@ -286,10 +274,22 @@
      "descricao": "Válido para consoles PlayStation 5 selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "R$150 OFF com cupom KaBuM!",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "GTANATV",
+     "descricao": "Válido para Smart TVs Samsung selecionadas. Aplique o cupom no carrinho de compras.",
+     "titulo": "Cupom KaBuM! oferece 5% em suas compras",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "IPHONE8OFF",
+     "descricao": "Válido para iPhones selecionados. Aplique o cupom no carrinho de compras.",
+     "titulo": "KaBuM! concede 8% OFF com cupom",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-24T10:23:08.388Z"
+   "em": "2026-12-24T17:18:45.004Z"
   }
  ]
 }
