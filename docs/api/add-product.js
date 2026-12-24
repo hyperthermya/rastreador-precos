@@ -2,7 +2,7 @@
 // via API do GitHub e dispara uma coleta imediata. Protegida por senha (ADD_PASSWORD).
 // Sem dependências externas — usa fetch nativo (Node 18+).
 
-const OWNER = "leomerets-prog";
+const OWNER = "hyperthermya";
 const REPO = "rastreador-precos";
 const BRANCH = "main";
 const GH = "https://api.github.com";

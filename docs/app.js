@@ -24,7 +24,7 @@ function tempoRelativo(iso) {
 
 // Links do repositório no GitHub. Em <user>.github.io/<repo>/ são deduzidos da URL;
 // em qualquer outro host (ex.: Vercel) caem para o repositório fixo abaixo.
-const REPO_FIXO = "leomerets-prog/rastreador-precos";
+const REPO_FIXO = "hyperthermya/rastreador-precos";
 function linksRepo() {
   const m = location.hostname.match(/^([\w-]+)\.github\.io$/);
   const repoPath = m ? `${m[1]}/${location.pathname.split("/").filter(Boolean)[0]}` : REPO_FIXO;
