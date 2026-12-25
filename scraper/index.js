@@ -4,11 +4,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as amazon from "./sources/amazon.js";
-import * as mercadolivre from "./sources/mercadolivre.js";
 import * as zoom from "./sources/zoom.js";
 import * as buscape from "./sources/buscape.js";
-import * as pelando from "./sources/pelando.js";
-import * as promobit from "./sources/promobit.js";
 import { precoNaFaixa, tituloRelevante } from "./lib.js";
 import { processarAlertas } from "./alert.js";
 import { buscarCupons, alertarCuponsNovos } from "./cupons.js";
@@ -21,9 +18,9 @@ const dataDir = path.join(raiz, "docs", "data");
 // rebaixar o dado de quem coletou por último.
 const STALE_MS = 6 * 60 * 60 * 1000;
 
-// amazon/ml/zoom/buscape entregam preço de loja (entram na melhor oferta);
-// pelando/promobit entregam promoções/cupons relacionados.
-const FONTES = { amazon, mercadolivre, zoom, buscape, pelando, promobit };
+// amazon/zoom/buscape entregam preço de loja (entram na melhor oferta).
+// ML, Pelando, Promobit e AliExpress saíram: bloqueio ou coleta quebrada.
+const FONTES = { amazon, zoom, buscape };
 
 function lerJson(arquivo, padrao) {
   try {

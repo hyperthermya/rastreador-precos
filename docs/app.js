@@ -113,28 +113,9 @@ function cardProduto(id, p, historico) {
     ${outras.length ? `<details open><summary>Outras ofertas (${outras.length})</summary><ul class="lista">${outras.map((o) => itemOferta(o)).join("")}</ul></details>` : ""}
     ${promos.length
       ? `<details open><summary>Promoções e cupons relacionados (${promos.length})</summary><ul class="lista">${promos.map((o) => itemOferta(o)).join("")}</ul></details>`
-      : `<p class="aviso" style="font-size:.85rem">Nenhuma promoção/cupom relacionado no Pelando/Promobit agora — eles aparecem aqui quando surgirem.</p>`}
+      : `<p class="aviso" style="font-size:.85rem">Nenhuma promoção/cupom relacionado agora.</p>`}
     <div class="fontes">${badges}</div>
   </section>`;
-}
-
-// AliExpress roda separado (workflow diário, headless) e grava em aliexpress.json;
-// aqui a gente mescla essas ofertas nos mesmos cards, sem mexer no pipeline de 3h.
-function mesclarAliexpress(latest, aliexpress) {
-  if (!aliexpress?.produtos) return latest;
-  for (const [id, dados] of Object.entries(aliexpress.produtos)) {
-    const p = latest.produtos?.[id];
-    if (!p || !dados.ofertas?.length) continue;
-    const novas = dados.ofertas.map((o) => ({ ...o, coletadoEm: dados.em }));
-    p.ofertas = [...(p.ofertas ?? []), ...novas];
-    p.fontes = { ...p.fontes, aliexpress: { ok: dados.ok, erro: dados.erro, em: dados.em } };
-    // recalcula a melhor oferta considerando o AliExpress (o backend calculou sem ele)
-    const maisBarataAli = novas.reduce((min, o) => (min == null || o.preco < min.preco ? o : min), null);
-    if (maisBarataAli && (!p.melhorOferta || maisBarataAli.preco < p.melhorOferta.preco)) {
-      p.melhorOferta = maisBarataAli;
-    }
-  }
-  return latest;
 }
 
 // --- Filtro por grupo/subgrupo ---
@@ -207,12 +188,10 @@ document.getElementById("filtros").addEventListener("click", (e) => {
 async function carregar() {
   try {
     const cb = `?t=${Date.now()}`;
-    const [latest, history, aliexpress] = await Promise.all([
+    const [latest, history] = await Promise.all([
       fetch(`data/latest.json${cb}`).then((r) => r.json()),
       fetch(`data/history.json${cb}`).then((r) => r.json()).catch(() => ({})),
-      fetch(`data/aliexpress.json${cb}`).then((r) => r.json()).catch(() => null),
     ]);
-    mesclarAliexpress(latest, aliexpress);
     document.getElementById("ultima-coleta").textContent =
       `última coleta: ${tempoRelativo(latest.geradoEm)} (${new Date(latest.geradoEm).toLocaleString("pt-BR")})`;
     todosProdutos = Object.entries(latest.produtos ?? {}).map(([id, p]) => ({

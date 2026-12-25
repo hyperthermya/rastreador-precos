@@ -7,7 +7,6 @@
   },
   "scripts": {
     "collect": "node index.js",
-    "collect:aliexpress": "node aliexpress-run.mjs",
     "test": "node --test test/parsers.test.js test/alert.test.js"
   },
   "dependencies": {
