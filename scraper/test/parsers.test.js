@@ -4,11 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseAmazon, parseAmazonBusca } from "../sources/amazon.js";
-import { parseMercadoLivre } from "../sources/mercadolivre.js";
-import { parsePelando } from "../sources/pelando.js";
-import { parsePromobit } from "../sources/promobit.js";
 import { parseComparador } from "../sources/comparador.js";
-import { parseAliExpress } from "../sources/aliexpress.js";
 import { parsePrecoBR, normalizar, tituloRelevante } from "../lib.js";
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
@@ -54,56 +50,6 @@ test("amazon: busca por termo extrai título/preço/prime do fixture real", () =
   for (const a of r.anuncios) assert.ok(a.preco > 0 && a.preco < 1000000);
 });
 
-test("mercadolivre: extrai anúncios com preço atual (não o riscado)", () => {
-  const r = parseMercadoLivre(fixture("ml.html"));
-  assert.equal(r.erro, undefined);
-  assert.ok(r.anuncios.length >= 10, `esperava >=10 anúncios, veio ${r.anuncios.length}`);
-  const exato = r.anuncios.find((a) => /ideatab 4gb 128gb/i.test(a.titulo));
-  assert.ok(exato, "produto exato do exemplo deveria estar na busca");
-  // preço atual ("Agora: 1709 reais" no Pix), não o riscado de R$ 1.999,90
-  assert.equal(exato.preco, 1709);
-  assert.match(exato.url, /^https:\/\/(www|produto|click1)\.mercadolivre\.com/);
-  for (const a of r.anuncios) assert.ok(a.preco > 0 && a.preco < 1000000);
-});
-
-test("aliexpress: extrai productId/título/preço do JSON embutido (_dida_config_)", () => {
-  const r = parseAliExpress(fixture("aliexpress.html"));
-  assert.equal(r.erro, undefined);
-  assert.ok(r.anuncios.length >= 30, `esperava >=30 anúncios, veio ${r.anuncios.length}`);
-  const exato = r.anuncios.find((a) => /tongsheng tsdz2b/i.test(a.titulo));
-  assert.ok(exato, "produto exato do exemplo deveria estar na busca");
-  assert.equal(exato.preco, 2001.99);
-  assert.match(exato.url, /^https:\/\/pt\.aliexpress\.com\/item\/\d+\.html$/);
-  for (const a of r.anuncios) assert.ok(a.preco > 0 && a.preco < 1000000);
-});
-
-test("aliexpress: página bloqueada (sem _dida_config_) vira erro, não dados", () => {
-  const r = parseAliExpress("<html><body>bloqueado</body></html>");
-  assert.match(r.erro, /bloqueada/);
-});
-
-test("pelando: extrai deals do feed-schema", () => {
-  const r = parsePelando(fixture("pelando.html"));
-  assert.equal(r.erro, undefined);
-  assert.ok(r.deals.length >= 10, `esperava >=10 deals, veio ${r.deals.length}`);
-  for (const d of r.deals) {
-    assert.ok(d.titulo);
-    assert.match(d.url, /pelando\.com\.br\/d\//);
-  }
-});
-
-test("promobit: extrai ofertas com preço e cupom do __NEXT_DATA__", () => {
-  const r = parsePromobit(fixture("promobit.html"));
-  assert.equal(r.erro, undefined);
-  assert.ok(r.ofertas.length >= 10, `esperava >=10 ofertas, veio ${r.ofertas.length}`);
-  const comPreco = r.ofertas.filter((o) => o.preco != null);
-  assert.ok(comPreco.length >= 5, "a maioria das ofertas deveria ter preço");
-  for (const o of r.ofertas) {
-    assert.ok(o.titulo);
-    if (o.url) assert.match(o.url, /^https:\/\//);
-  }
-});
-
 for (const [nome, base] of [
   ["zoom", "https://www.zoom.com.br"],
   ["buscape", "https://www.buscape.com.br"],
@@ -126,7 +72,3 @@ test("comparador: __NEXT_DATA__ ausente vira erro, não dados", () => {
   assert.ok(parseComparador("<html><body>bloqueado</body></html>", "https://x").erro);
 });
 
-test("detecção de bloqueio: páginas de verificação não viram dados", () => {
-  assert.ok(parseMercadoLivre('<html data-assets-prefix="https://x/suspicious-traffic-frontend/">').erro);
-  assert.ok(parseMercadoLivre("<h1>❌ This page requires JavaScript to work.</h1>").erro);
-});

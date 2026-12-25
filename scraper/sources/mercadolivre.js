@@ -1,98 +1,65 @@
-import {
-  UA_GOOGLEBOT,
-  UAS_DESKTOP,
-  fetchComRetry,
-  parsePrecoBR,
-  normalizar,
-  tituloRelevante,
-  precoNaFaixa,
-  decodificarEntidades,
-} from "../lib.js";
+// Coletor do Mercado Livre pela API oficial (OAuth client_credentials).
+// Endpoint JSON documentado; sem HTML, sem navegador.
+// Sem ML_CLIENT_ID/ML_CLIENT_SECRET a fonte fica pulada (não lança).
+import { obterToken, limparCacheToken } from "../lib/ml-token.js";
+import { tituloRelevante, precoNaFaixa } from "../lib.js";
 
-// Alterna entre o UA do Googlebot (costuma passar direto, ML libera bots de
-// busca) e UAs de navegador real nas tentativas seguintes — só Googlebot fixo
-// se torna previsível sob volume alto de requisições e passa a ser bloqueado
-// junto (2026-07-16: observado em sessão de teste intensa).
-function uaPorTentativa(tentativa) {
-  if (tentativa === 0) return UA_GOOGLEBOT;
-  return UAS_DESKTOP[(tentativa - 1) % UAS_DESKTOP.length];
+const BASE = "https://api.mercadolibre.com";
+const TIMEOUT_MS = 20_000;
+const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
+
+function urlBusca(termo) {
+  return `${BASE}/sites/MLB/search?q=${encodeURIComponent(termo)}&limit=50&condition=new`;
 }
 
-// Extrai anúncios da página de busca do Mercado Livre. Função pura (testável).
-export function parseMercadoLivre(html) {
-  if (html.includes("suspicious-traffic")) return { erro: "bloqueado (verificação anti-robô)" };
-  if (html.includes("micro-landing") || html.includes("requires JavaScript")) {
-    return { erro: "bloqueado (página exige JavaScript)" };
-  }
-  const cards = html.split(/<li class="ui-search-layout__item/).slice(1);
-  if (cards.length === 0) return { erro: "nenhum card de resultado na página" };
-
-  const anuncios = [];
-  for (const card of cards) {
-    const titulo = decodificarEntidades((card.match(/poly-component__title[^>]*>([^<]+)</) || [])[1]);
-    const url = (card.match(/href="(https:\/\/(?:www\.|produto\.|click1\.)?mercadolivre\.com[^"]+)"/) || [])[1];
-    if (!titulo || !url) continue;
-
-    // um card pode ter preço antigo riscado ("--previous") e o preço atual; pegamos o atual
-    let preco = null;
-    for (const bloco of card.matchAll(
-      /class="andes-money-amount([^"]*)"[\s\S]{0,400}?andes-money-amount__fraction[^>]*>([\d.]+)(?:[\s\S]{0,160}?andes-money-amount__cents[^>]*>(\d{1,2}))?/g
-    )) {
-      if (bloco[1].includes("previous") || bloco[1].includes("polylabel")) continue;
-      preco = parsePrecoBR(`${bloco[2]},${bloco[3] ?? "00"}`);
-      break;
-    }
-    if (preco == null) continue;
-    anuncios.push({ fonte: "mercadolivre", loja: "Mercado Livre", titulo, preco, url: url.split("#")[0] });
-  }
-  return { anuncios };
+async function buscarApi(termo, token, fetchFn) {
+  return fetchFn(urlBusca(termo), {
+    headers: { authorization: `Bearer ${token}`, accept: "application/json" },
+    signal: AbortSignal.timeout(TIMEOUT_MS),
+  });
 }
 
-// Além da busca padrão por palavras-chave, um produto pode informar
-// `mercadoLivreUrls`: URLs de busca/categoria já filtradas (ex.: usados,
-// faixa de preço, "com bateria removível") coladas direto da navegação manual.
-// Todas são buscadas e os anúncios combinados antes do filtro de relevância.
-export async function buscar(produto, { freteGratis = false, limite = 5 } = {}) {
-  const slug = normalizar(produto.palavrasChave).replace(/[^a-z0-9 ]/g, "").trim().replace(/\s+/g, "-");
-  const sufixoFrete = freteGratis ? "_CustoFrete_Gratis_NoIndex_True" : "";
-  const urls = [`https://lista.mercadolivre.com.br/${slug}${sufixoFrete}`, ...(produto.mercadoLivreUrls ?? [])];
+export async function buscar(produto, { fetchFn = fetch, env = process.env } = {}) {
+  const clientId = env.ML_CLIENT_ID;
+  const clientSecret = env.ML_CLIENT_SECRET;
+  if (!clientId || !clientSecret) return { ofertas: [], pulada: true, motivo: "sem credencial" };
 
-  const anuncios = [];
-  const erros = [];
-  for (const url of urls) {
-    try {
-      const html = await fetchComRetry(url.split("#")[0], {
-        tentativas: 4,
-        headers: (tentativa) => ({
-          "User-Agent": uaPorTentativa(tentativa),
-          Accept: "text/html,*/*",
-          "Accept-Language": "pt-BR,pt;q=0.9",
-        }),
-        validar: (h) => parseMercadoLivre(h).erro ?? null,
-      });
-      const r = parseMercadoLivre(html);
-      if (r.erro) throw new Error(r.erro);
-      anuncios.push(...r.anuncios);
-    } catch (e) {
-      erros.push(e);
-    }
+  const credenciais = { clientId, clientSecret, fetchFn };
+  const termo = produto.palavrasChave;
+
+  let r = await buscarApi(termo, await obterToken(credenciais), fetchFn);
+  if (r.status === 401) {
+    // token expirou ou foi recusado: descarta e renova uma vez
+    limparCacheToken();
+    r = await buscarApi(termo, await obterToken(credenciais), fetchFn);
   }
-  // só falha se NENHUMA das URLs deu resultado
-  if (anuncios.length === 0 && erros.length > 0) throw erros[0];
+  if (r.status === 429) {
+    await esperar(3000);
+    r = await buscarApi(termo, await obterToken(credenciais), fetchFn);
+  }
+  if (r.status === 403) throw new Error("mercadolivre recusou a credencial (403)");
+  if (!r.ok) throw new Error(`mercadolivre HTTP ${r.status}`);
 
-  const relevantes = anuncios
-    .filter((a) => tituloRelevante(a.titulo, produto) && precoNaFaixa(a.preco, produto))
-    .sort((a, b) => a.preco - b.preco);
-  // dedupe pela URL sem query string (o mesmo anúncio pode aparecer em buscas
-  // diferentes com parâmetros de rastreio/pdp_filters distintos), ficam os 5 mais baratos
+  const json = await r.json();
   const vistos = new Set();
   const ofertas = [];
-  for (const a of relevantes) {
-    const chave = a.url.split("?")[0];
-    if (vistos.has(chave)) continue;
-    vistos.add(chave);
-    ofertas.push(a);
-    if (ofertas.length >= limite) break;
+  for (const item of json.results ?? []) {
+    if (!item.id || vistos.has(item.id)) continue;
+    vistos.add(item.id);
+    const preco = Number(item.price);
+    if (!Number.isFinite(preco) || preco <= 0) continue;
+    if (!tituloRelevante(item.title, produto) || !precoNaFaixa(preco, produto)) continue;
+    ofertas.push({
+      fonte: "mercadolivre",
+      loja: "Mercado Livre",
+      titulo: item.title,
+      preco,
+      url: item.permalink,
+      id: item.id,
+      vendedor: item.seller?.id ?? null,
+      freteGratis: item.shipping?.free_shipping === true,
+      estoque: item.available_quantity ?? null,
+    });
   }
   return { ofertas };
 }
