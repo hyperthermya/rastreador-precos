@@ -105,3 +105,26 @@ test("403 da busca é bloqueio (conta no disjuntor); 401 é credencial recusada 
     return true;
   });
 });
+
+test("falha no /oauth/token (400, 401, 403) é credencial recusada e não conta no disjuntor", async () => {
+  const contaNoDisjuntor = (msg) => /bloqueado|HTTP 403|captcha/i.test(msg);
+  for (const status of [400, 401, 403]) {
+    limparCacheToken();
+    const { fetchFn } = fetchComFila([resposta(status, {})]);
+    await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), (e) => {
+      assert.match(e.message, /credencial recusada/);
+      assert.equal(contaNoDisjuntor(e.message), false);
+      return true;
+    });
+  }
+});
+
+test("renovação de token acontece só em 401 da busca, não em 403", async () => {
+  limparCacheToken();
+  const { fetchFn, chamadas } = fetchComFila([
+    resposta(200, { access_token: "T8", expires_in: 21600 }),
+    resposta(403, {}),
+  ]);
+  await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), /bloqueado \(403\)/);
+  assert.equal(chamadas.length, 2, "403 na busca não pode disparar novo token");
+});

@@ -23,8 +23,8 @@ export async function obterToken({ clientId, clientSecret, fetchFn = fetch, agor
     body,
     signal: AbortSignal.timeout(TIMEOUT_MS),
   });
-  if (r.status === 401) throw new Error("mercadolivre credencial recusada (401)");
-  if (r.status === 403) throw new Error("mercadolivre bloqueado (403)");
+  // falha no token é credencial recusada (400/401/403): não conta no disjuntor
+  if ([400, 401, 403].includes(r.status)) throw new Error(`mercadolivre credencial recusada (${r.status})`);
   if (!r.ok) throw new Error(`mercadolivre token HTTP ${r.status}`);
   const json = await r.json();
   if (!json.access_token) throw new Error("mercadolivre token sem access_token");
