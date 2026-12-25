@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-25T02:38:09.144Z",
+ "geradoEm": "2026-12-25T09:33:43.263Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,13 +11,13 @@
      "codigo": "MELICUPONOMIA",
      "descricao": "12% OFF em compras a partir de R$99 em produtos selecionados, com desconto máximo de R$40.",
      "titulo": "Cupom Mercado Livre exclusivo oferece 12% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "AQUITEMCUPOM22",
      "descricao": "22% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "22% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ECONOMIACOMMELI25",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-25T02:38:09.144Z"
+   "em": "2026-12-25T09:33:43.263Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-25T02:38:09.144Z"
+   "em": "2026-12-25T09:33:43.263Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-25T02:38:09.144Z"
+   "em": "2026-12-25T09:33:43.263Z"
   },
   {
    "loja": "Magalu",
@@ -185,25 +185,25 @@
      "codigo": "LU300",
      "descricao": "R$300 OFF para ofertas selecionadas.",
      "titulo": "R$300 OFF em suas compras com código Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU150",
      "descricao": "R$150 OFF para ofertas selecionadas.",
      "titulo": "Use cupom Magalu e tenha R$150 de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU50",
      "descricao": "R$50 OFF para ofertas selecionadas.",
      "titulo": "R$50 OFF utilizando cupom Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU250",
      "descricao": "R$250 OFF para ofertas selecionadas.",
      "titulo": "Super promo Magalu: Desconto de R$250 com código promocional",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "MAGALU200",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-25T02:38:09.144Z"
+   "em": "2026-12-25T09:33:43.263Z"
   },
   {
    "loja": "KaBuM",
@@ -243,19 +243,19 @@
      "codigo": "SOMDEPRAIA",
      "descricao": "Válido para a caixa de som Aiwa Boombox Plus BBS-01-B, Bluetooth, 200W RMS. Aplique o cupom no carrinho de compras.",
      "titulo": "Compre com código promocional KaBuM! e economize R$200",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "PLAYNOSOM",
      "descricao": "Válido para o fone de ouvido sem fio gamer Sony Pulse Explore. Aplique o cupom no carrinho de compras.",
      "titulo": "Aplique cupom KaBuM! e obtenha 40% de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "BOTAFORA",
      "descricao": "Válido para produtos selecionados da Seleção Bota-Fora. Aplique o cupom no carrinho de compras.",
      "titulo": "Temporada de descontos: Economize 40% com cupom KaBuM!",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ZELDINHA",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-25T02:38:09.144Z"
+   "em": "2026-12-25T09:33:43.263Z"
   }
  ]
 }
