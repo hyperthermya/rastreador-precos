@@ -23,6 +23,7 @@ export async function obterToken({ clientId, clientSecret, fetchFn = fetch, agor
     body,
     signal: AbortSignal.timeout(TIMEOUT_MS),
   });
+  if (r.status === 403) throw new Error("mercadolivre recusou a credencial (403)");
   if (!r.ok) throw new Error(`mercadolivre token HTTP ${r.status}`);
   const json = await r.json();
   if (!json.access_token) throw new Error("mercadolivre token sem access_token");

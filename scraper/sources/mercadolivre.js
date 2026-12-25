@@ -37,6 +37,7 @@ export async function buscar(produto, { fetchFn = fetch, env = process.env } = {
     await esperar(3000);
     r = await buscarApi(termo, await obterToken(credenciais), fetchFn);
   }
+  if (r.status === 403) throw new Error("mercadolivre recusou a credencial (403)");
   if (!r.ok) throw new Error(`mercadolivre HTTP ${r.status}`);
 
   const json = await r.json();
