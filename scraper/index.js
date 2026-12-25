@@ -62,7 +62,15 @@ export function zerarEstadoDaRodada() {
   aliexpress.resetarRodada?.();
 }
 
-async function coletarProduto(produto, anterior, agora) {
+// Ofertas antigas de uma fonte que passam nos filtros ATUAIS do produto.
+// Vale tanto quando a fonte falhou quanto quando voltou sem nenhuma oferta.
+function reaproveitarOfertas(nome, anterior, produto, fresco) {
+  return (anterior?.ofertas ?? [])
+    .filter((o) => o.fonte === nome && tituloRelevante(o.titulo, produto) && precoNaFaixa(o.preco, produto))
+    .map((o) => ({ ...o, desatualizado: !fresco }));
+}
+
+export async function coletarProduto(produto, anterior, agora, fontes = FONTES) {
   // config embutida para o dashboard (products.json da raiz não é servido pelo Pages)
   const resultado = {
     config: {
@@ -80,11 +88,11 @@ async function coletarProduto(produto, anterior, agora) {
   };
 
   const execucoes = await Promise.allSettled(
-    Object.entries(FONTES).map(async ([nome, mod]) => [nome, await buscarComDisjuntor(nome, mod, produto)])
+    Object.entries(fontes).map(async ([nome, mod]) => [nome, await buscarComDisjuntor(nome, mod, produto)])
   );
 
   for (let i = 0; i < execucoes.length; i++) {
-    const nome = Object.keys(FONTES)[i];
+    const nome = Object.keys(fontes)[i];
     const exec = execucoes[i];
     if (exec.status === "fulfilled") {
       const [, r] = exec.value;
@@ -96,6 +104,12 @@ async function coletarProduto(produto, anterior, agora) {
       const promos = (r.promocoes ?? []).map((o) => ({ ...o, coletadoEm: agora }));
       resultado.ofertas.push(...novas);
       resultado.promocoes.push(...promos);
+      if (novas.length === 0) {
+        // busca funcionou e não achou nada: mantém as ofertas antigas, com a mesma regra de idade da falha
+        const ultimoOkAnterior = anterior?.fontes?.[nome]?.ultimoOkEm ?? null;
+        const fresco = ultimoOkAnterior ? Date.parse(agora) - Date.parse(ultimoOkAnterior) < STALE_MS : false;
+        resultado.ofertas.push(...reaproveitarOfertas(nome, anterior, produto, fresco));
+      }
       resultado.fontes[nome] = { ok: true, em: agora, ultimoOkEm: agora };
     } else {
       const erro = exec.reason?.message ?? String(exec.reason);
@@ -107,11 +121,8 @@ async function coletarProduto(produto, anterior, agora) {
       const fresco = idadeMs < STALE_MS;
       // reaproveita só o que ainda passa nos filtros ATUAIS do produto (se o item mudou,
       // ex.: passou a exigir aro 26, os anúncios antigos que não servem somem)
-      const antigasOfertas = (anterior?.ofertas ?? []).filter(
-        (o) => o.fonte === nome && tituloRelevante(o.titulo, produto) && precoNaFaixa(o.preco, produto)
-      );
       const antigasPromos = (anterior?.promocoes ?? []).filter((o) => o.fonte === nome);
-      resultado.ofertas.push(...antigasOfertas.map((o) => ({ ...o, desatualizado: !fresco })));
+      resultado.ofertas.push(...reaproveitarOfertas(nome, anterior, produto, fresco));
       resultado.promocoes.push(...antigasPromos.map((o) => ({ ...o, desatualizado: !fresco })));
       resultado.fontes[nome] = { ok: fresco, erro, em: agora, ultimoOkEm };
       console.error(`  [${produto.id}] fonte ${nome} falhou: ${erro}${fresco ? " (usando dado recente de outra coleta)" : ""}`);
