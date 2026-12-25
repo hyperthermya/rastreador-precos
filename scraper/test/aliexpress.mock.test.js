@@ -4,13 +4,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { assinar, montarParams, montarPayload } from "../lib/aliexpress-sign.js";
-import { buscar } from "../sources/aliexpress.js";
+import { buscar, resetarRodada } from "../sources/aliexpress.js";
 
 const produto = { palavrasChave: "sensor ds18b20", precoMin: 2, precoMax: 25, termosObrigatorios: ["ds18b20"] };
 const credenciais = { ALIEXPRESS_APP_KEY: "123", ALIEXPRESS_APP_SECRET: "segredo-falso", ALIEXPRESS_TRACKING_ID: "tid-falso" };
 
 function resposta(status, corpo) {
-  return { ok: status >= 200 && status < 300, status, json: async () => corpo };
+  return { ok: status >= 200 && status < 300, status, json: async () => corpo, text: async () => JSON.stringify(corpo) };
 }
 
 function fetchComFila(filas) {
@@ -114,9 +114,37 @@ test("parser: devolve ofertas BRL com preço numérico e url; descarta moeda dif
   assert.match(String(chamadas[0].opts.body), /sign=[0-9A-F]{64}/);
 });
 
-test("erros HTTP do AliExpress: 403 é bloqueio, 401 é credencial, outros 4xx viram falha visível", async () => {
-  for (const [status, padrao] of [[403, /bloqueado \(403\)/], [401, /credencial recusada \(401\)/], [400, /aliexpress HTTP 400/]]) {
-    const { fetchFn } = fetchComFila([resposta(status, {})]);
-    await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), padrao);
-  }
+test("401 e 403 com assinatura: fonte abortada no primeiro produto, segunda chamada não acontece", async () => {
+  resetarRodada();
+  const { fetchFn, chamadas } = fetchComFila([resposta(400, { code: "InvalidSignature" })]);
+  await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), /credencial recusada/);
+  await assert.rejects(buscar({ ...produto, palavrasChave: "outro termo" }, { fetchFn, env: credenciais }), /credencial recusada/);
+  assert.equal(chamadas.length, 1, "a segunda busca não pode chamar a API");
+  resetarRodada();
+});
+
+test("erro de assinatura com HTTP 200 (error_response) também aborta a fonte", async () => {
+  resetarRodada();
+  const { fetchFn, chamadas } = fetchComFila([resposta(200, { error_response: { code: "IncompleteSignature" } })]);
+  await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), /credencial recusada/);
+  await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), /credencial recusada/);
+  assert.equal(chamadas.length, 1);
+  resetarRodada();
+});
+
+test("outros 4xx contam como bloqueio e não abortam: a próxima busca ainda chama a API", async () => {
+  resetarRodada();
+  const { fetchFn, chamadas } = fetchComFila([resposta(400, {}), resposta(200, { aliexpress_affiliate_product_query_response: { resp_result: { result: { products: { product: [] } } } } })]);
+  await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), /bloqueado \(400\)/);
+  const r = await buscar(produto, { fetchFn, env: credenciais });
+  assert.deepEqual(r, { ofertas: [] });
+  assert.equal(chamadas.length, 2);
+  resetarRodada();
+});
+
+test("403 sem assinatura conta como bloqueio (403)", async () => {
+  resetarRodada();
+  const { fetchFn } = fetchComFila([resposta(403, {})]);
+  await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), /bloqueado \(403\)/);
+  resetarRodada();
 });
