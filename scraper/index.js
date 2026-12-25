@@ -145,7 +145,6 @@ export async function coletarProduto(produto, anterior, agora, fontes = FONTES) 
   // último conhecido (marcado como desatualizado) se todas as fontes de preço falharem
   const candidatas = [
     ...resultado.ofertas,
-    ...resultado.promocoes.filter((p) => p.fonte === "promobit" && p.preco != null),
   ].filter((o) => precoNaFaixa(o.preco, produto));
   const frescas = candidatas.filter((o) => !o.desatualizado);
   resultado.melhorOferta = (frescas.length ? frescas : candidatas).sort((a, b) => a.preco - b.preco)[0] ?? null;

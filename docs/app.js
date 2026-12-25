@@ -7,8 +7,6 @@ const NOMES_FONTES = {
   mercadolivre: "Mercado Livre",
   zoom: "Zoom",
   buscape: "Buscapé",
-  pelando: "Pelando",
-  promobit: "Promobit",
   aliexpress: "AliExpress",
 };
 
