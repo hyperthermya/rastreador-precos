@@ -51,3 +51,10 @@ test("produto sem oferta e com a única fonte pulada sai como 'sem coleta', não
   const p = { ofertas: [], fontes: { aliexpress: { ok: true, pulada: true } } };
   assert.equal(estadoProduto(p, agora), "sem coleta");
 });
+
+test("preço string inválido ou null não vira 'ok'", () => {
+  const comStringInvalida = { ofertas: [{ preco: "consulte o site", coletadoEm: "2026-12-25T11:59:00.000Z" }], fontes: {} };
+  const comNull = { ofertas: [{ preco: null, coletadoEm: "2026-12-25T11:59:00.000Z" }], fontes: {} };
+  assert.equal(estadoProduto(comStringInvalida, agora), "sem coleta");
+  assert.equal(estadoProduto(comNull, agora), "sem coleta");
+});

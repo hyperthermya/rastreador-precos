@@ -13,7 +13,8 @@
   }
 
   function estadoProduto(p, agora) {
-    const ofertas = (p.ofertas ?? []).filter((o) => Number.isFinite(o.preco));
+    // preço pode vir como string em algum caminho: converte antes de validar
+    const ofertas = (p.ofertas ?? []).filter((o) => o.preco != null && Number.isFinite(Number(o.preco)));
     if (!ofertas.length) return "sem coleta";
     const maisRecente = ofertas.reduce((m, o) => (o.coletadoEm && o.coletadoEm > (m ?? "") ? o.coletadoEm : m), null);
     if (maisRecente === null || horasDesde(maisRecente, agora) > LIMITE_H) return "preço antigo";
