@@ -1,5 +1,5 @@
 // Coletor do AliExpress pela API oficial de Afiliados (Open Platform). Sem HTML, sem navegador.
-// Sem ALIEXPRESS_APP_KEY/ALIEXPRESS_APP_SECRET a fonte fica pulada (não lança).
+// Sem ALIEXPRESS_APP_KEY, ALIEXPRESS_APP_SECRET ou ALIEXPRESS_TRACKING_ID a fonte fica pulada (não lança).
 import { montarParams, assinar } from "../lib/aliexpress-sign.js";
 import { tituloRelevante, precoNaFaixa } from "../lib.js";
 
@@ -21,13 +21,14 @@ async function chamar(params, secret, fetchFn) {
 export async function buscar(produto, { fetchFn = fetch, env = process.env, agora = Date.now } = {}) {
   const appKey = env.ALIEXPRESS_APP_KEY;
   const secret = env.ALIEXPRESS_APP_SECRET;
-  if (!appKey || !secret) return { ofertas: [], pulada: true, motivo: "sem credencial" };
+  const trackingId = env.ALIEXPRESS_TRACKING_ID;
+  if (!appKey || !secret || !trackingId) return { ofertas: [], pulada: true, motivo: "sem credencial" };
 
   // cada chamada assina com timestamp atual
   const montar = () =>
     montarParams({
       appKey,
-      trackingId: env.ALIEXPRESS_TRACKING_ID || "default",
+      trackingId,
       keywords: produto.palavrasChave,
       pageSize: 10,
       pageNo: 1,

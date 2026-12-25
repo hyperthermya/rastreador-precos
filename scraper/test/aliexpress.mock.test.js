@@ -1,12 +1,13 @@
-// Testes do coletor do AliExpress (API de Afiliados) sem rede.
-// A resposta usada no parser é um MOCK com os campos documentados no plano, não uma resposta real.
+// shape não confirmado por resposta real; substituir por fixture na primeira execução
+// Testes do coletor do AliExpress (API de Afiliados), sem rede. A resposta do parser é um MOCK
+// com os campos documentados no plano, não uma resposta real.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { assinar, montarParams, montarPayload } from "../lib/aliexpress-sign.js";
 import { buscar } from "../sources/aliexpress.js";
 
 const produto = { palavrasChave: "sensor ds18b20", precoMin: 2, precoMax: 25, termosObrigatorios: ["ds18b20"] };
-const credenciais = { ALIEXPRESS_APP_KEY: "123", ALIEXPRESS_APP_SECRET: "segredo-falso" };
+const credenciais = { ALIEXPRESS_APP_KEY: "123", ALIEXPRESS_APP_SECRET: "segredo-falso", ALIEXPRESS_TRACKING_ID: "tid-falso" };
 
 function resposta(status, corpo) {
   return { ok: status >= 200 && status < 300, status, json: async () => corpo };
@@ -73,6 +74,14 @@ test("assinatura: o campo sign é excluído do cálculo", () => {
 test("sem credencial: fonte pulada, sem chamada de rede e sem exceção", async () => {
   const { fetchFn, chamadas } = fetchComFila([]);
   const r = await buscar(produto, { fetchFn, env: {} });
+  assert.deepEqual(r, { ofertas: [], pulada: true, motivo: "sem credencial" });
+  assert.equal(chamadas.length, 0);
+});
+
+test("sem ALIEXPRESS_TRACKING_ID: fonte pulada, mesmo com key e secret", async () => {
+  const { fetchFn, chamadas } = fetchComFila([]);
+  const env = { ALIEXPRESS_APP_KEY: "123", ALIEXPRESS_APP_SECRET: "segredo-falso" };
+  const r = await buscar(produto, { fetchFn, env });
   assert.deepEqual(r, { ofertas: [], pulada: true, motivo: "sem credencial" });
   assert.equal(chamadas.length, 0);
 });
