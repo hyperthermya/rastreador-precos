@@ -38,20 +38,28 @@ const LIMITE_BLOQUEIOS = 3;
 const bloqueiosSeguidos = {};
 const ehBloqueio = (msg) => /bloqueado|HTTP 403|captcha/i.test(msg);
 
-async function buscarComDisjuntor(nome, mod, produto) {
-  if ((bloqueiosSeguidos[nome] ?? 0) >= LIMITE_BLOQUEIOS) {
-    throw new Error("pulada nesta rodada: bloqueio persistente");
-  }
+export const PULADA_NA_RODADA = "pulada nesta rodada: bloqueio persistente";
+
+export async function buscarComDisjuntor(nome, mod, produto) {
+  if ((bloqueiosSeguidos[nome] ?? 0) >= LIMITE_BLOQUEIOS) throw new Error(PULADA_NA_RODADA);
   try {
     const r = await mod.buscar(produto);
     if (r?.erro && ehBloqueio(r.erro)) bloqueiosSeguidos[nome] = (bloqueiosSeguidos[nome] ?? 0) + 1;
     else bloqueiosSeguidos[nome] = 0;
     return r;
   } catch (e) {
-    if (ehBloqueio(e?.message ?? "")) bloqueiosSeguidos[nome] = (bloqueiosSeguidos[nome] ?? 0) + 1;
-    else bloqueiosSeguidos[nome] = 0;
+    const msg = e?.message ?? "";
+    // pulada pelo próprio disjuntor não pode zerar o contador
+    if (msg === PULADA_NA_RODADA) throw e;
+    bloqueiosSeguidos[nome] = ehBloqueio(msg) ? (bloqueiosSeguidos[nome] ?? 0) + 1 : 0;
     throw e;
   }
+}
+
+// Zera o estado que vale por rodada. main() chama no início; testes também.
+export function zerarEstadoDaRodada() {
+  for (const nome of Object.keys(bloqueiosSeguidos)) delete bloqueiosSeguidos[nome];
+  aliexpress.resetarRodada?.();
 }
 
 async function coletarProduto(produto, anterior, agora) {
@@ -134,6 +142,7 @@ async function coletarProduto(produto, anterior, agora) {
 }
 
 async function main() {
+  zerarEstadoDaRodada();
   const agora = new Date().toISOString();
   const { products, lojasCupons = [] } = JSON.parse(fs.readFileSync(path.join(raiz, "products.json"), "utf8"));
   const latestAnterior = lerJson(path.join(dataDir, "latest.json"), { produtos: {} });
@@ -189,7 +198,11 @@ async function main() {
   console.log("Rodada concluída.");
 }
 
-main().catch((e) => {
-  console.error("Falha fatal na rodada:", e);
-  process.exit(1);
-});
+// só roda a coleta quando o arquivo é executado direto (node index.js); importar não coleta
+const executadoDireto = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (executadoDireto) {
+  main().catch((e) => {
+    console.error("Falha fatal na rodada:", e);
+    process.exit(1);
+  });
+}
