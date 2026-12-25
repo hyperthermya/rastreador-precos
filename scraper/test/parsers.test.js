@@ -72,3 +72,14 @@ test("comparador: __NEXT_DATA__ ausente vira erro, não dados", () => {
   assert.ok(parseComparador("<html><body>bloqueado</body></html>", "https://x").erro);
 });
 
+
+test("comparador: página válida com hits vazio é resultado sem ofertas, não erro", () => {
+  const html = '<html><script id="__NEXT_DATA__">{"props":{"initialReduxState":{"hits":{"hits":[]}}}}</script></html>';
+  const r = parseComparador(html, "https://x");
+  assert.equal(r.erro, undefined);
+  assert.deepEqual(r.ofertas, []);
+});
+
+test("comparador: sem __NEXT_DATA__ continua sendo erro", () => {
+  assert.ok(parseComparador("<html><body>sem nada</body></html>", "https://x").erro);
+});

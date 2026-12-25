@@ -13,7 +13,8 @@ export function parseComparador(html, base) {
   } catch {
     return { erro: "__NEXT_DATA__ inválido" };
   }
-  if (!Array.isArray(hits) || hits.length === 0) return { erro: "nenhum resultado na página" };
+  // lista vazia é resultado válido (a busca rodou e não achou nada), não falha
+  if (!Array.isArray(hits)) return { erro: "__NEXT_DATA__ sem lista de hits" };
 
   const ofertas = hits
     .filter((h) => h?.name && typeof h.price === "number" && h.price > 0)
