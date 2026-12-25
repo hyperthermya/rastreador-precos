@@ -2,7 +2,7 @@
 // A resposta usada no parser é um MOCK com os campos documentados no plano, não uma resposta real.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { assinar, montarParams } from "../lib/aliexpress-sign.js";
+import { assinar, montarParams, montarPayload } from "../lib/aliexpress-sign.js";
 import { buscar } from "../sources/aliexpress.js";
 
 const produto = { palavrasChave: "sensor ds18b20", precoMin: 2, precoMax: 25, termosObrigatorios: ["ds18b20"] };
@@ -31,6 +31,32 @@ test("assinatura: regressão de hash para parâmetros e segredo fixos (não é v
     assinar(p, "segredo-teste"),
     "C163C3736DCE0B24ABDDDF5E5E32C9E752B6AB9EB463A342BF4D14E03CA5E4A5"
   );
+});
+
+test("payload: literal fixo, caractere a caractere", () => {
+  const esperado =
+    "/sync" +
+    "app_key123" +
+    "formatjson" +
+    "keywordssensor ds18b20" +
+    "methodaliexpress.affiliate.product.query" +
+    "page_no1" +
+    "page_size10" +
+    "ship_to_countryBR" +
+    "sign_methodsha256" +
+    "target_currencyBRL" +
+    "timestamp1700000000000" +
+    "tracking_iddefault" +
+    "v2.0";
+  assert.equal(montarPayload(montarParams(base)), esperado);
+});
+
+test("payload: valor null ou undefined não entra no cálculo", () => {
+  const p = montarParams(base);
+  const comNulos = { ...p, promocao: null, cupom: undefined };
+  assert.equal(montarPayload(comNulos), montarPayload(p));
+  assert.ok(!montarPayload(comNulos).includes("undefined"));
+  assert.ok(!montarPayload(comNulos).includes("null"));
 });
 
 test("assinatura: a ordem de entrada dos parâmetros não muda o resultado", () => {

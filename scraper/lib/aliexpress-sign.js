@@ -26,11 +26,16 @@ export function montarParams({ appKey, trackingId, keywords, pageSize = 10, page
   };
 }
 
-export function assinar(params, secret) {
-  const base = "/sync" + Object.keys(params)
-    .filter((k) => k !== "sign")
+// Payload assinado: chaves ASCII asc (sort sem comparador, NÃO trocar por localeCompare),
+// valores null/undefined excluídos, valores crus (sem encodeURI). Não confundir com o body enviado.
+export function montarPayload(params) {
+  return "/sync" + Object.keys(params)
+    .filter((k) => k !== "sign" && params[k] !== undefined && params[k] !== null)
     .sort()
     .map((k) => k + String(params[k]))
     .join("");
-  return crypto.createHmac("sha256", secret).update(base, "utf8").digest("hex").toUpperCase();
+}
+
+export function assinar(params, secret) {
+  return crypto.createHmac("sha256", secret).update(montarPayload(params), "utf8").digest("hex").toUpperCase();
 }
