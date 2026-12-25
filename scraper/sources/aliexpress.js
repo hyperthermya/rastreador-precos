@@ -40,10 +40,8 @@ export async function buscar(produto, { fetchFn = fetch, env = process.env, agor
     await esperar(2000);
     r = await chamar(montar(), secret, fetchFn);
   }
-  if (r.status >= 400 && r.status < 500) {
-    console.error(`  aliexpress: API respondeu HTTP ${r.status}`);
-    return { ofertas: [] };
-  }
+  if (r.status === 401) throw new Error("aliexpress credencial recusada (401)");
+  if (r.status === 403) throw new Error("aliexpress bloqueado (403)");
   if (!r.ok) throw new Error(`aliexpress HTTP ${r.status}`);
 
   const json = await r.json();

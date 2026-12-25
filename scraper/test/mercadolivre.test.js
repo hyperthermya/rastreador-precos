@@ -83,15 +83,25 @@ test("erro HTTP da busca vira exceção (a fonte falha, o job segue)", async () 
   await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), /HTTP 500/);
 });
 
-test("403 da busca não usa o texto 'HTTP 403' (o disjuntor do index.js trata esse texto como bloqueio)", async () => {
+test("403 da busca é bloqueio (conta no disjuntor); 401 é credencial recusada (não conta)", async () => {
+  const contaNoDisjuntor = (msg) => /bloqueado|HTTP 403|captcha/i.test(msg);
   limparCacheToken();
-  const { fetchFn } = fetchComFila([
-    resposta(200, { access_token: "T5", expires_in: 21600 }),
-    resposta(403, {}),
+  const { fetchFn: f403 } = fetchComFila([resposta(200, { access_token: "T5", expires_in: 21600 }), resposta(403, {})]);
+  await assert.rejects(buscar(produto, { fetchFn: f403, env: credenciais }), (e) => {
+    assert.match(e.message, /bloqueado \(403\)/);
+    assert.equal(contaNoDisjuntor(e.message), true);
+    return true;
+  });
+  limparCacheToken();
+  const { fetchFn: f401 } = fetchComFila([
+    resposta(200, { access_token: "T6", expires_in: 21600 }),
+    resposta(401, {}),
+    resposta(200, { access_token: "T7", expires_in: 21600 }),
+    resposta(401, {}),
   ]);
-  await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), (e) => {
-    assert.match(e.message, /recusou a credencial \(403\)/);
-    assert.doesNotMatch(e.message, /HTTP 403/);
+  await assert.rejects(buscar(produto, { fetchFn: f401, env: credenciais }), (e) => {
+    assert.match(e.message, /credencial recusada \(401\)/);
+    assert.equal(contaNoDisjuntor(e.message), false);
     return true;
   });
 });

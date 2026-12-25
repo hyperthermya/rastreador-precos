@@ -46,3 +46,8 @@ test("texto: cita sem coleta, preço antigo, fonte pulada e fonte com falha", ()
   assert.match(txt, /fontes sem coleta: aliexpress/);
   assert.match(txt, /fontes com falha: mercadolivre, zoom/);
 });
+
+test("produto sem oferta e com a única fonte pulada sai como 'sem coleta', não como saudável", () => {
+  const p = { ofertas: [], fontes: { aliexpress: { ok: true, pulada: true } } };
+  assert.equal(estadoProduto(p, agora), "sem coleta");
+});

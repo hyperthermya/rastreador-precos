@@ -114,8 +114,9 @@ test("parser: devolve ofertas BRL com preço numérico e url; descarta moeda dif
   assert.match(String(chamadas[0].opts.body), /sign=[0-9A-F]{64}/);
 });
 
-test("erro 4xx: registra e devolve lista vazia, sem exceção", async () => {
-  const { fetchFn } = fetchComFila([resposta(403, {})]);
-  const r = await buscar(produto, { fetchFn, env: credenciais });
-  assert.deepEqual(r, { ofertas: [] });
+test("erros HTTP do AliExpress: 403 é bloqueio, 401 é credencial, outros 4xx viram falha visível", async () => {
+  for (const [status, padrao] of [[403, /bloqueado \(403\)/], [401, /credencial recusada \(401\)/], [400, /aliexpress HTTP 400/]]) {
+    const { fetchFn } = fetchComFila([resposta(status, {})]);
+    await assert.rejects(buscar(produto, { fetchFn, env: credenciais }), padrao);
+  }
 });
