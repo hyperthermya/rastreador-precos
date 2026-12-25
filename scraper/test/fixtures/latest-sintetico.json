@@ -1,0 +1,32 @@
+{
+  "_aviso": "SINTÉTICO: não é dado coletado. Substituir por um latest.json real quando existir.",
+  "geradoEm": "2026-12-25T12:00:00.000Z",
+  "produtos": {
+    "ok-fresco": {
+      "ofertas": [{ "fonte": "zoom", "preco": 10, "coletadoEm": "2026-12-25T11:00:00.000Z" }],
+      "fontes": { "zoom": { "ok": true, "ultimoOkEm": "2026-12-25T11:00:00.000Z" } }
+    },
+    "sem-oferta": {
+      "ofertas": [],
+      "fontes": { "zoom": { "ok": true, "ultimoOkEm": "2026-12-25T11:00:00.000Z" } }
+    },
+    "preco-antigo": {
+      "ofertas": [{ "fonte": "zoom", "preco": 12, "coletadoEm": "2026-12-20T00:00:00.000Z" }],
+      "fontes": { "zoom": { "ok": false, "erro": "timeout", "ultimoOkEm": "2026-12-20T00:00:00.000Z" } }
+    },
+    "com-fonte-pulada": {
+      "ofertas": [{ "fonte": "zoom", "preco": 15, "coletadoEm": "2026-12-25T11:30:00.000Z" }],
+      "fontes": {
+        "zoom": { "ok": true, "ultimoOkEm": "2026-12-25T11:30:00.000Z" },
+        "aliexpress": { "ok": true, "pulada": true }
+      }
+    },
+    "ml-falhando": {
+      "ofertas": [{ "fonte": "zoom", "preco": 20, "coletadoEm": "2026-12-25T11:30:00.000Z" }],
+      "fontes": {
+        "zoom": { "ok": true, "ultimoOkEm": "2026-12-25T11:30:00.000Z" },
+        "mercadolivre": { "ok": false, "erro": "mercadolivre recusou a credencial (403)" }
+      }
+    }
+  }
+}
