@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-26T21:50:09.555Z",
+ "geradoEm": "2026-12-27T05:44:47.702Z",
  "produtos": {
   "bicicleta-eletrica-dobravel-500w-48v-lithium": {
    "config": {
@@ -14,11 +14,19 @@
    "ofertas": [
     {
      "fonte": "zoom",
+     "titulo": "Bicicleta Eletrica Ecobikes 1000w 48v Eco Smart Oficial",
+     "preco": 5590,
+     "loja": "Magazine Luiza",
+     "url": "https://www.zoom.com.br/lead?oid=1583803341",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
+    },
+    {
+     "fonte": "zoom",
      "titulo": "Bicicleta Elétrica Cicloarte 1000W - R6 MAX",
      "preco": 8540.5,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1572712096",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -26,7 +34,7 @@
      "preco": 9900,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1583239664",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -34,36 +42,36 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
     "fonte": "zoom",
-    "titulo": "Bicicleta Elétrica Cicloarte 1000W - R6 MAX",
-    "preco": 8540.5,
+    "titulo": "Bicicleta Eletrica Ecobikes 1000w 48v Eco Smart Oficial",
+    "preco": 5590,
     "loja": "Magazine Luiza",
-    "url": "https://www.zoom.com.br/lead?oid=1572712096",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "url": "https://www.zoom.com.br/lead?oid=1583803341",
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-motor-tongsheng-tsdz8-750w": {
@@ -82,28 +90,28 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": null
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": null
     }
    },
@@ -125,27 +133,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -167,7 +175,7 @@
      "preco": 197.91,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1572073836",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -175,7 +183,7 @@
      "preco": 215.91,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1424678030",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -183,7 +191,7 @@
      "preco": 242.78,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1422282885",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -191,27 +199,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -220,7 +228,7 @@
     "preco": 197.91,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1572073836",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-passador-shimano-8v": {
@@ -239,27 +247,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -280,27 +288,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -322,15 +330,7 @@
      "preco": 34.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1576527122",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
-    },
-    {
-     "fonte": "zoom",
-     "titulo": "Pedal P/ Bicicleta De Alumínio Prata Rosca Grossa 9/16 Bike",
-     "preco": 55,
-     "loja": "Amazon",
-     "url": "https://www.zoom.com.br/pecas-bicicleta/pedal-p-bicicleta-de-aluminio-prata-rosca-grossa-9-16-bike",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -338,7 +338,7 @@
      "preco": 56.91,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1401457903",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -346,7 +346,15 @@
      "preco": 58.81,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1416584242",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
+    },
+    {
+     "fonte": "zoom",
+     "titulo": "Pedal Bicicleta Mtb Plataforma Rosca Grossa 9/16 Alumínio Promend PD-M",
+     "preco": 61.8,
+     "loja": "Magazine Luiza",
+     "url": "https://www.zoom.com.br/lead?oid=1379641546",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -354,15 +362,7 @@
      "preco": 64.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1582557429",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
-    },
-    {
-     "fonte": "buscape",
-     "titulo": "Pedal Bicicleta Mtb Plataforma Rosca Grossa 9/16 Alumínio Promend PD-M",
-     "preco": 61.8,
-     "loja": "Magazine Luiza",
-     "url": "https://www.buscape.com.br/lead?oid=1379641546",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -370,27 +370,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -399,7 +399,7 @@
     "preco": 34.99,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1576527122",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-suspensao-absolute-nero-32": {
@@ -418,28 +418,28 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": null
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": null
     }
    },
@@ -461,27 +461,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -502,27 +502,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -543,27 +543,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -585,7 +585,7 @@
      "preco": 48.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1410193172",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -593,7 +593,7 @@
      "preco": 54.95,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1422033958",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -601,7 +601,7 @@
      "preco": 62.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1581283063",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -609,7 +609,7 @@
      "preco": 64.08,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1585517462",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -617,7 +617,7 @@
      "preco": 103.11,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1419462682",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -625,27 +625,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -654,7 +654,7 @@
     "preco": 48.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1410193172",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-manopla-simples": {
@@ -674,7 +674,7 @@
      "preco": 11.31,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1512854880",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -682,7 +682,7 @@
      "preco": 14.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1530742148",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -690,7 +690,7 @@
      "preco": 25.48,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1571414734",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -698,7 +698,7 @@
      "preco": 26,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1576552938",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -706,7 +706,7 @@
      "preco": 36.96,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1561421038",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -714,27 +714,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -743,7 +743,7 @@
     "preco": 11.31,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1512854880",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-selim-absolute-vazado-gel": {
@@ -763,7 +763,7 @@
      "preco": 69.21,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1565260686",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -771,7 +771,7 @@
      "preco": 69.99,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/selim/selim-banco-absolute-atletic-vazado-selle-royal-mtb-bike",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -779,7 +779,7 @@
      "preco": 74.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1574315697",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -787,7 +787,7 @@
      "preco": 82.71,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1564395186",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -795,7 +795,7 @@
      "preco": 89.01,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1499973690",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -803,27 +803,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -832,7 +832,7 @@
     "preco": 69.21,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1565260686",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-canote-offset-20-30mm": {
@@ -851,27 +851,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -892,28 +892,28 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": "2026-12-10T09:46:46.688Z"
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": "2026-12-10T09:46:46.688Z"
     }
    },
@@ -936,7 +936,7 @@
      "preco": 16.14,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1491104621",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -944,7 +944,7 @@
      "preco": 17.01,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1491104345",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -952,7 +952,7 @@
      "preco": 21.89,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1402500097",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -960,7 +960,7 @@
      "preco": 21.9,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/pecas-bicicleta/abracadeira-de-selim-cly-components-31-8mm-em-aluminio",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -968,7 +968,7 @@
      "preco": 22,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1583984511",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -976,27 +976,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -1005,7 +1005,7 @@
     "preco": 16.14,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1491104621",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-paralamas-dianteiro-traseiro": {
@@ -1025,7 +1025,7 @@
      "preco": 29.99,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=888228866",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1033,7 +1033,7 @@
      "preco": 103.85,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1566919747",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -1041,27 +1041,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -1070,7 +1070,7 @@
     "preco": 29.99,
     "loja": "Amazon",
     "url": "https://www.zoom.com.br/lead?oid=888228866",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-powerbank-20000mah": {
@@ -1090,7 +1090,7 @@
      "preco": 131.96,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1372803007",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1098,7 +1098,7 @@
      "preco": 136.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1433564506",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1106,7 +1106,7 @@
      "preco": 138.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1372095083",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1114,7 +1114,7 @@
      "preco": 139.56,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1372891471",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1122,7 +1122,7 @@
      "preco": 144.13,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1373151235",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -1130,27 +1130,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -1159,7 +1159,7 @@
     "preco": 131.96,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1372803007",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-bolsa-alforge-estanque": {
@@ -1179,7 +1179,7 @@
      "preco": 74.61,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1570559009",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1187,7 +1187,7 @@
      "preco": 82.39,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1581406950",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1195,7 +1195,15 @@
      "preco": 139.75,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1466476134",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
+    },
+    {
+     "fonte": "zoom",
+     "titulo": "Bolsa Impermeável Para Bicicleta Quadro Ciclismo Celular",
+     "preco": 141.73,
+     "loja": "Magazine Luiza",
+     "url": "https://www.zoom.com.br/lead?oid=1466472208",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1203,15 +1211,23 @@
      "preco": 142.72,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1466473180",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
-     "fonte": "zoom",
+     "fonte": "buscape",
      "titulo": "Bolsa Para Bicicleta Quadro Impermeável Celular Ciclismo",
-     "preco": 144.68,
+     "preco": 140.72,
      "loja": "Magazine Luiza",
-     "url": "https://www.zoom.com.br/lead?oid=1466460670",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "url": "https://www.buscape.com.br/lead?oid=1466482695",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
+    },
+    {
+     "fonte": "buscape",
+     "titulo": "Bolsa Para Bicicleta Quadro Impermeável Celular Ciclismo",
+     "preco": 141.71,
+     "loja": "Magazine Luiza",
+     "url": "https://www.buscape.com.br/lead?oid=1466472848",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -1219,27 +1235,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -1248,7 +1264,7 @@
     "preco": 74.61,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1570559009",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-torquimetro-2-20nm": {
@@ -1267,27 +1283,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -1308,27 +1324,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -1350,7 +1366,7 @@
      "preco": 17.5,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1415190998",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1358,7 +1374,7 @@
      "preco": 53.39,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=954627137",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -1366,27 +1382,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -1395,7 +1411,7 @@
     "preco": 17.5,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1415190998",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-desmontador-de-pneu": {
@@ -1414,27 +1430,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -1455,27 +1471,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -1497,7 +1513,7 @@
      "preco": 17.49,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1544556847",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1505,7 +1521,7 @@
      "preco": 19.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1512041987",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1513,7 +1529,7 @@
      "preco": 24.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1421639196",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -1521,27 +1537,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -1550,7 +1566,7 @@
     "preco": 17.49,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1544556847",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-extrator-caixa-direcao-megaover": {
@@ -1569,27 +1585,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -1610,27 +1626,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -1651,27 +1667,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -1693,7 +1709,7 @@
      "preco": 47.9,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=1405355849",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1701,7 +1717,7 @@
      "preco": 49.9,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=381688688",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1709,7 +1725,7 @@
      "preco": 79.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1560957527",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -1717,27 +1733,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -1746,7 +1762,7 @@
     "preco": 47.9,
     "loja": "Amazon",
     "url": "https://www.zoom.com.br/lead?oid=1405355849",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-multimetro": {
@@ -1766,7 +1782,7 @@
      "preco": 26.75,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-thompson",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1774,7 +1790,7 @@
      "preco": 49.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-profissional-portatil-md-200l",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1782,7 +1798,7 @@
      "preco": 64.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-display-2-5-pol-brasfort",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1790,7 +1806,7 @@
      "preco": 72.99,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-et-1002-minipa",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1798,7 +1814,7 @@
      "preco": 82.26,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-hm1100-hikari",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -1806,27 +1822,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -1835,7 +1851,7 @@
     "preco": 26.75,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/instrumentos-de-medicao/multimetro-digital-thompson",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-graxa-rolamentos": {
@@ -1854,27 +1870,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -1896,7 +1912,7 @@
      "preco": 114,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1564779911",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1904,7 +1920,7 @@
      "preco": 125.01,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1577616940",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1912,7 +1928,7 @@
      "preco": 157.4,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1505814762",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1920,7 +1936,7 @@
      "preco": 197.91,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1575302740",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1928,7 +1944,7 @@
      "preco": 199.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1577952497",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -1936,27 +1952,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -1965,7 +1981,7 @@
     "preco": 114,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1564779911",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-rotores-203mm": {
@@ -1985,7 +2001,7 @@
      "preco": 53.7,
      "loja": "Americanas",
      "url": "https://www.zoom.com.br/lead?oid=1469216400",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -1993,7 +2009,7 @@
      "preco": 195.14,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/bicicleta/bucklos-iiipro-rotor-de-freio-a-disco-de-bloqueio-de-bicicleta-140mm-160mm-180mm-203mm-mountain-bike-road-bike-mtb-aco-inoxidavel-bloqueio-central-rotores-de-freios-de-bicicleta-para-e-bike-bmx-preto",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -2001,27 +2017,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -2030,7 +2046,7 @@
     "preco": 53.7,
     "loja": "Americanas",
     "url": "https://www.zoom.com.br/lead?oid=1469216400",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-pastilhas-sinterizadas": {
@@ -2049,27 +2065,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -2090,27 +2106,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -2131,27 +2147,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -2173,7 +2189,7 @@
      "preco": 207.36,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1531719769",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -2181,27 +2197,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -2210,7 +2226,7 @@
     "preco": 207.36,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1531719769",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-manete-freio-hidraulico": {
@@ -2230,7 +2246,7 @@
      "preco": 28.82,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/bicicleta/manete-macaneta-freio-gtu-bike-bicicleta-aluminio-vermelho",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -2238,27 +2254,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -2267,7 +2283,7 @@
     "preco": 28.82,
     "loja": "Amazon",
     "url": "https://www.zoom.com.br/bicicleta/manete-macaneta-freio-gtu-bike-bicicleta-aluminio-vermelho",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-parafusos-inox-a4": {
@@ -2287,7 +2303,7 @@
      "preco": 48.52,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1489015544",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2295,7 +2311,7 @@
      "preco": 78.75,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1451343977",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -2303,27 +2319,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -2332,7 +2348,7 @@
     "preco": 48.52,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1489015544",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-descontaminante-ferroso": {
@@ -2352,15 +2368,15 @@
      "preco": 34.11,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1562441147",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
-     "titulo": "Ironlac Cadillac 500ml Descontaminante Ferroso",
+     "titulo": "Descontaminante Ferroso Izer 500ml Vonixx",
      "preco": 39.9,
      "loja": "Magazine Luiza",
-     "url": "https://www.zoom.com.br/lead?oid=1562486676",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "url": "https://www.zoom.com.br/lead?oid=1383900175",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2368,7 +2384,7 @@
      "preco": 42.48,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1572316827",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2376,7 +2392,7 @@
      "preco": 43.57,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1379056994",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2384,7 +2400,15 @@
      "preco": 44.22,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1425440479",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
+    },
+    {
+     "fonte": "buscape",
+     "titulo": "Ironlac Cadillac 500ml Descontaminante Ferroso",
+     "preco": 39.9,
+     "loja": "Magazine Luiza",
+     "url": "https://www.buscape.com.br/lead?oid=1562486676",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -2392,27 +2416,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -2421,7 +2445,7 @@
     "preco": 34.11,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1562441147",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-capa-de-chuva": {
@@ -2441,7 +2465,7 @@
      "preco": 184.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1579365915",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -2449,27 +2473,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -2478,7 +2502,7 @@
     "preco": 184.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1579365915",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-luva-motoqueiro-meio-dedo-protetor": {
@@ -2497,27 +2521,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -2535,11 +2559,19 @@
    "ofertas": [
     {
      "fonte": "zoom",
-     "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
-     "preco": 38.38,
+     "titulo": "Balaclava Masculina Corta-Vento Para Motocicleta, Respirável, Para Cic",
+     "preco": 35.19,
      "loja": "Magazine Luiza",
-     "url": "https://www.zoom.com.br/lead?oid=1544562042",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "url": "https://www.zoom.com.br/lead?oid=1571561446",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
+    },
+    {
+     "fonte": "zoom",
+     "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
+     "preco": 38.6,
+     "loja": "Magazine Luiza",
+     "url": "https://www.zoom.com.br/lead?oid=1539455446",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2547,7 +2579,7 @@
      "preco": 38.94,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1540741646",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2555,7 +2587,7 @@
      "preco": 39,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1537966608",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2563,31 +2595,15 @@
      "preco": 39.06,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1538143622",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
-    },
-    {
-     "fonte": "zoom",
-     "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
-     "preco": 39.12,
-     "loja": "Magazine Luiza",
-     "url": "https://www.zoom.com.br/lead?oid=1554502483",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
-    },
-    {
-     "fonte": "buscape",
-     "titulo": "Balaclava Masculina Corta-Vento Para Motocicleta, Respirável, Para Cic",
-     "preco": 35.19,
-     "loja": "Magazine Luiza",
-     "url": "https://www.buscape.com.br/lead?oid=1571561446",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "buscape",
      "titulo": "Balaclava Geométrica Xadrez Unissex Corta-Vento Para Ciclismo, Proteto",
-     "preco": 38.6,
+     "preco": 38.38,
      "loja": "Magazine Luiza",
-     "url": "https://www.buscape.com.br/lead?oid=1539455446",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "url": "https://www.buscape.com.br/lead?oid=1544562042",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -2595,36 +2611,36 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
-    "fonte": "buscape",
+    "fonte": "zoom",
     "titulo": "Balaclava Masculina Corta-Vento Para Motocicleta, Respirável, Para Cic",
     "preco": 35.19,
     "loja": "Magazine Luiza",
-    "url": "https://www.buscape.com.br/lead?oid=1571561446",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "url": "https://www.zoom.com.br/lead?oid=1571561446",
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-capacete-ciclismo-viseira": {
@@ -2644,7 +2660,7 @@
      "preco": 62.78,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1406378195",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2652,7 +2668,7 @@
      "preco": 98.91,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1562452029",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2660,7 +2676,7 @@
      "preco": 109,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1380228586",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2668,7 +2684,7 @@
      "preco": 111.77,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1406282886",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2676,7 +2692,7 @@
      "preco": 115.9,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=343096318",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -2684,27 +2700,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -2713,7 +2729,7 @@
     "preco": 62.78,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1406378195",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-descanso-cavalete-central-26-29": {
@@ -2733,7 +2749,7 @@
      "preco": 59.64,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1571923518",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2741,7 +2757,7 @@
      "preco": 70.11,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1561097647",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -2749,27 +2765,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -2778,7 +2794,7 @@
     "preco": 59.64,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1571923518",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-lubrificante-corrente-maresia": {
@@ -2797,28 +2813,28 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": null
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": null
     }
    },
@@ -2840,27 +2856,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -2881,27 +2897,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -2923,7 +2939,7 @@
      "preco": 260.91,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1522812562",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -2931,7 +2947,7 @@
      "preco": 269.91,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1522811916",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -2939,27 +2955,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -2968,7 +2984,7 @@
     "preco": 260.91,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1522812562",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-cubo-traseiro-36-furos-hg": {
@@ -2987,28 +3003,28 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": "2026-12-09T21:14:13.507Z"
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": "2026-12-09T21:14:13.507Z"
     }
    },
@@ -3030,27 +3046,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -3072,7 +3088,7 @@
      "preco": 112.23,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1458995262",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -3080,27 +3096,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -3109,7 +3125,7 @@
     "preco": 112.23,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1458995262",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-couro-de-bode-antifuro": {
@@ -3128,27 +3144,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -3169,27 +3185,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -3211,7 +3227,7 @@
      "preco": 17.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1478366330",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3219,7 +3235,7 @@
      "preco": 18,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1434332566",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -3227,27 +3243,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -3256,7 +3272,7 @@
     "preco": 17.99,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1478366330",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-sistema-auxiliar-12v-buckboost": {
@@ -3275,27 +3291,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -3317,7 +3333,7 @@
      "preco": 56.09,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1574356082",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3325,7 +3341,7 @@
      "preco": 56.14,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1576051742",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3333,7 +3349,7 @@
      "preco": 65.54,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1583824700",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -3341,27 +3357,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -3370,7 +3386,7 @@
     "preco": 56.09,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1574356082",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-sinalizacao-full-range-12-80v": {
@@ -3389,27 +3405,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -3431,7 +3447,7 @@
      "preco": 30.79,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/outros-acessorios-e-pecas-para-automoveis/buzina-automotiva-caracol-universal-12v-tipo-buzina-caminha",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3439,7 +3455,7 @@
      "preco": 30.95,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1390346341",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3447,7 +3463,7 @@
      "preco": 36.24,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/outros-acessorios-e-pecas-para-automoveis/buzina-caracol-especifica-fiat-12v-palio-el-edx-weekend",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3455,7 +3471,7 @@
      "preco": 38,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/outros-acessorios-e-pecas-para-automoveis/buzina-tipo-caracol-2-terminais-12v-vto210-vw-gol-parati-saveiro",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3463,7 +3479,7 @@
      "preco": 38.86,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/outros-acessorios-e-pecas-para-automoveis/buzina-caracol-1-terminal-dupla-12v-suzuki-samurai-jimmy",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -3471,27 +3487,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -3500,7 +3516,7 @@
     "preco": 30.79,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/outros-acessorios-e-pecas-para-automoveis/buzina-automotiva-caracol-universal-12v-tipo-buzina-caminha",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "ebike-conduites-cabos-fiacao": {
@@ -3520,7 +3536,7 @@
      "preco": 14.24,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1419306243",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3528,7 +3544,7 @@
      "preco": 14.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1419315443",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3536,7 +3552,7 @@
      "preco": 18.36,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1382048452",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3544,7 +3560,7 @@
      "preco": 18.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1422610974",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3552,7 +3568,7 @@
      "preco": 19.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1422254620",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -3560,27 +3576,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -3589,7 +3605,7 @@
     "preco": 14.24,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1419306243",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "hidraulica-manometro-63mm-20kgf-14npt": {
@@ -3608,28 +3624,28 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": null
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": null
     }
    },
@@ -3651,27 +3667,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -3692,27 +3708,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -3733,28 +3749,28 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     },
     "buscape": {
      "ok": false,
      "erro": "nenhum resultado na página",
-     "em": "2026-12-26T21:50:09.555Z",
+     "em": "2026-12-27T05:44:47.702Z",
      "ultimoOkEm": "2026-09-24T19:24:26.992Z"
     }
    },
@@ -3776,27 +3792,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -3817,27 +3833,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -3859,7 +3875,7 @@
      "preco": 21.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1429690416",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3867,7 +3883,7 @@
      "preco": 29.99,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1583674882",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3875,7 +3891,7 @@
      "preco": 44.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1507901062",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -3883,27 +3899,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -3912,7 +3928,7 @@
     "preco": 21.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1429690416",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-bh1750": {
@@ -3931,27 +3947,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -3973,7 +3989,7 @@
      "preco": 12.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1574211009",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3981,7 +3997,7 @@
      "preco": 17,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1561026332",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -3989,7 +4005,7 @@
      "preco": 17.1,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1370303208",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -3997,27 +4013,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4026,7 +4042,7 @@
     "preco": 12.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1574211009",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-jsn-sr04t": {
@@ -4046,7 +4062,7 @@
      "preco": 25.29,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1539536522",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4054,27 +4070,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4083,7 +4099,7 @@
     "preco": 25.29,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1539536522",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-bpw34": {
@@ -4102,27 +4118,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -4143,27 +4159,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -4184,27 +4200,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -4226,7 +4242,7 @@
      "preco": 16.41,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1481805846",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4234,7 +4250,7 @@
      "preco": 20,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1561026728",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4242,7 +4258,7 @@
      "preco": 26.1,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1578126312",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4250,27 +4266,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4279,7 +4295,7 @@
     "preco": 16.41,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1481805846",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-moc3063": {
@@ -4299,7 +4315,7 @@
      "preco": 12.42,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1561397812",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4307,27 +4323,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4336,7 +4352,7 @@
     "preco": 12.42,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1561397812",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-bta16": {
@@ -4356,7 +4372,7 @@
      "preco": 7.6,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1399515908",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4364,27 +4380,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4393,7 +4409,7 @@
     "preco": 7.6,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1399515908",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-irlz44n": {
@@ -4412,27 +4428,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -4454,7 +4470,7 @@
      "preco": 12.48,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1563286297",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4462,7 +4478,7 @@
      "preco": 16.51,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1502046182",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4470,7 +4486,7 @@
      "preco": 17.01,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1424227103",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4478,7 +4494,7 @@
      "preco": 18.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1424227312",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4486,27 +4502,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4515,7 +4531,7 @@
     "preco": 12.48,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1563286297",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-eletrovalvula-12v": {
@@ -4535,7 +4551,7 @@
      "preco": 49.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1560865496",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4543,27 +4559,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4572,7 +4588,7 @@
     "preco": 49.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1560865496",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-zmpt101b": {
@@ -4591,27 +4607,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -4633,7 +4649,7 @@
      "preco": 20.34,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1372255326",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4641,27 +4657,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4670,7 +4686,7 @@
     "preco": 20.34,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1372255326",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-aht20-bmp280": {
@@ -4690,7 +4706,7 @@
      "preco": 12.18,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1549815192",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4698,27 +4714,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4727,7 +4743,7 @@
     "preco": 12.18,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1549815192",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-esp32s3-n16r8": {
@@ -4747,7 +4763,7 @@
      "preco": 30.63,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1517208018",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4755,7 +4771,7 @@
      "preco": 44.98,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1514083169",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4763,7 +4779,7 @@
      "preco": 47.67,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1519649010",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4771,23 +4787,15 @@
      "preco": 53.41,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1558357002",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
-     "titulo": "Modulo esp32-s3 n16r8",
-     "preco": 81,
-     "loja": "Magazine Luiza",
-     "url": "https://www.zoom.com.br/lead?oid=1583319666",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
-    },
-    {
-     "fonte": "buscape",
      "titulo": "Placa Dual-Core ESP32-S3 N16R8 N8R8 DevKit WiFi Bluetooth 5.0 USB-C CH",
      "preco": 53.51,
      "loja": "Magazine Luiza",
-     "url": "https://www.buscape.com.br/lead?oid=1581672360",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "url": "https://www.zoom.com.br/lead?oid=1581672360",
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4795,27 +4803,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4824,7 +4832,7 @@
     "preco": 30.63,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1517208018",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-74hc595": {
@@ -4844,7 +4852,7 @@
      "preco": 18.9,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1573446794",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4852,7 +4860,7 @@
      "preco": 22,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1583393632",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4860,27 +4868,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4889,7 +4897,7 @@
     "preco": 18.9,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1573446794",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-ina226": {
@@ -4909,7 +4917,7 @@
      "preco": 24.64,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1559506896",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4917,7 +4925,7 @@
      "preco": 26.06,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1559506984",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4925,7 +4933,7 @@
      "preco": 26.56,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1549294389",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -4933,27 +4941,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -4962,7 +4970,7 @@
     "preco": 24.64,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1559506896",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-fugu2-indutor-100uh": {
@@ -4982,7 +4990,7 @@
      "preco": 10.35,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1417470985",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4990,7 +4998,7 @@
      "preco": 11.73,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1416671667",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -4998,7 +5006,7 @@
      "preco": 13.11,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1416986641",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -5006,7 +5014,7 @@
      "preco": 14.49,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1421679312",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -5014,7 +5022,7 @@
      "preco": 15.87,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1371747841",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -5022,27 +5030,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -5051,7 +5059,7 @@
     "preco": 10.35,
     "loja": "Magazine Luiza",
     "url": "https://www.zoom.com.br/lead?oid=1417470985",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   },
   "estufa-fugu2-shunt-10mohm": {
@@ -5070,27 +5078,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": null
@@ -5112,7 +5120,7 @@
      "preco": 61.75,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=1054116623",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -5120,7 +5128,7 @@
      "preco": 159,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1428585425",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -5128,7 +5136,7 @@
      "preco": 227.24,
      "loja": "Amazon",
      "url": "https://www.zoom.com.br/lead?oid=1166158475",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -5136,7 +5144,7 @@
      "preco": 242.09,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1563573109",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     },
     {
      "fonte": "zoom",
@@ -5144,7 +5152,7 @@
      "preco": 268.47,
      "loja": "Magazine Luiza",
      "url": "https://www.zoom.com.br/lead?oid=1579005758",
-     "coletadoEm": "2026-12-26T21:50:09.555Z"
+     "coletadoEm": "2026-12-27T05:44:47.702Z"
     }
    ],
    "promocoes": [],
@@ -5152,27 +5160,27 @@
     "amazon": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "mercadolivre": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "aliexpress": {
      "ok": true,
      "pulada": true,
-     "em": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z"
     },
     "zoom": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     },
     "buscape": {
      "ok": true,
-     "em": "2026-12-26T21:50:09.555Z",
-     "ultimoOkEm": "2026-12-26T21:50:09.555Z"
+     "em": "2026-12-27T05:44:47.702Z",
+     "ultimoOkEm": "2026-12-27T05:44:47.702Z"
     }
    },
    "melhorOferta": {
@@ -5181,7 +5189,7 @@
     "preco": 61.75,
     "loja": "Amazon",
     "url": "https://www.zoom.com.br/lead?oid=1054116623",
-    "coletadoEm": "2026-12-26T21:50:09.555Z"
+    "coletadoEm": "2026-12-27T05:44:47.702Z"
    }
   }
  }
