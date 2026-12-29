@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-29T02:53:19.719Z",
+ "geradoEm": "2026-12-29T07:06:39.394Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,13 +11,13 @@
      "codigo": "MELICUPONOMIA",
      "descricao": "12% OFF em compras a partir de R$99 em produtos selecionados, com desconto máximo de R$40.",
      "titulo": "Cupom Mercado Livre exclusivo oferece 12% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "AQUITEMCUPOM22",
      "descricao": "22% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "22% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "ECONOMIACOMMELI25",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-29T02:53:19.719Z"
+   "em": "2026-12-29T07:06:39.394Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-29T02:53:19.719Z"
+   "em": "2026-12-29T07:06:39.394Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-29T02:53:19.719Z"
+   "em": "2026-12-29T07:06:39.394Z"
   },
   {
    "loja": "Magalu",
@@ -185,7 +185,7 @@
      "codigo": "LU300",
      "descricao": "R$300 OFF para ofertas selecionadas.",
      "titulo": "R$300 OFF em suas compras com código Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU150",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-29T02:53:19.719Z"
+   "em": "2026-12-29T07:06:39.394Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-29T02:53:19.719Z"
+   "em": "2026-12-29T07:06:39.394Z"
   }
  ]
 }
