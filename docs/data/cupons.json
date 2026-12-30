@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-30T17:00:05.647Z",
+ "geradoEm": "2026-12-30T20:48:27.556Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-30T17:00:05.647Z"
+   "em": "2026-12-30T20:48:27.556Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-30T17:00:05.647Z"
+   "em": "2026-12-30T20:48:27.556Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-30T17:00:05.647Z"
+   "em": "2026-12-30T20:48:27.556Z"
   },
   {
    "loja": "Magalu",
@@ -185,13 +185,13 @@
      "codigo": "LU300",
      "descricao": "R$300 OFF para ofertas selecionadas.",
      "titulo": "R$300 OFF em suas compras com código Magalu",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LU150",
      "descricao": "R$150 OFF para ofertas selecionadas.",
      "titulo": "Use cupom Magalu e tenha R$150 de desconto",
-     "verificadoHoje": false
+     "verificadoHoje": true
     },
     {
      "codigo": "LU50",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-30T17:00:05.647Z"
+   "em": "2026-12-30T20:48:27.556Z"
   },
   {
    "loja": "KaBuM",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-30T17:00:05.647Z"
+   "em": "2026-12-30T20:48:27.556Z"
   }
  ]
 }
