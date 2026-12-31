@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-31T01:36:07.902Z",
+ "geradoEm": "2026-12-31T06:21:43.750Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,37 +11,31 @@
      "codigo": "DESCONTOEXTRA",
      "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "25% OFF em seus pedidos aplicando cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "OFERTACOMDESCONTO30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "30% de desconto com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "OFERTANAMAO30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Aproveite suas compras com 30% OFF com cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "SELECAONOML30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Compre com código promocional Mercado Livre tenha 30% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "SEUFAVORITO30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "Festival de ofertas: Suas compras com 30% OFF aplicando cupom Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "MELICUPONOMIA",
-     "descricao": "12% OFF em compras a partir de R$99 em produtos selecionados, com desconto máximo de R$40.",
-     "titulo": "Cupom Mercado Livre exclusivo oferece 12% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LEVEAGORA35",
@@ -54,10 +48,16 @@
      "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "O momento chegou: Aplique cupom Mercado Livre e ganhe 35% OFF",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "PRECOESPECIAL30",
+     "descricao": "Válido em produtos selecionados. Limite de R$500 de desconto.",
+     "titulo": "30% OFF com o cupom Mercado Livre",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-31T01:36:07.902Z"
+   "em": "2026-12-31T06:21:43.750Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-31T01:36:07.902Z"
+   "em": "2026-12-31T06:21:43.750Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-31T01:36:07.902Z"
+   "em": "2026-12-31T06:21:43.750Z"
   },
   {
    "loja": "Magalu",
@@ -185,13 +185,13 @@
      "codigo": "LU300",
      "descricao": "R$300 OFF para ofertas selecionadas.",
      "titulo": "R$300 OFF em suas compras com código Magalu",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU150",
      "descricao": "R$150 OFF para ofertas selecionadas.",
      "titulo": "Use cupom Magalu e tenha R$150 de desconto",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "LU50",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-31T01:36:07.902Z"
+   "em": "2026-12-31T06:21:43.750Z"
   },
   {
    "loja": "KaBuM",
@@ -243,7 +243,7 @@
      "codigo": "ZAFANOVO12",
      "descricao": "Válido em itens selecionados.",
      "titulo": "12% OFF na KaBuM! com cupom",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "CONFORTO10",
@@ -289,7 +289,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-31T01:36:07.902Z"
+   "em": "2026-12-31T06:21:43.750Z"
   }
  ]
 }
