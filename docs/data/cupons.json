@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-31T23:36:55.041Z",
+ "geradoEm": "2027-01-01T03:18:04.540Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -11,19 +11,13 @@
      "codigo": "DESCONTOEXTRA",
      "descricao": "25% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "25% OFF em seus pedidos aplicando cupom Mercado Livre",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "OFERTACOMDESCONTO30",
      "descricao": "30% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "30% de desconto com cupom Mercado Livre",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "MELICUPONOMIA",
-     "descricao": "12% OFF em compras a partir de R$99 em produtos selecionados, com desconto máximo de R$40.",
-     "titulo": "Cupom Mercado Livre exclusivo oferece 12% OFF",
-     "verificadoHoje": true
+     "verificadoHoje": false
     },
     {
      "codigo": "OFERTANAMAO30",
@@ -54,10 +48,16 @@
      "descricao": "35% OFF em produtos selecionados, limitado a R$500.",
      "titulo": "O momento chegou: Aplique cupom Mercado Livre e ganhe 35% OFF",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "PRECOESPECIAL30",
+     "descricao": "Válido em produtos selecionados. Limite de R$500 de desconto.",
+     "titulo": "30% OFF com o cupom Mercado Livre",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-31T23:36:55.041Z"
+   "em": "2027-01-01T03:18:04.540Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-31T23:36:55.041Z"
+   "em": "2027-01-01T03:18:04.540Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-31T23:36:55.041Z"
+   "em": "2027-01-01T03:18:04.540Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2026-12-31T23:36:55.041Z"
+   "em": "2027-01-01T03:18:04.540Z"
   },
   {
    "loja": "KaBuM",
@@ -243,12 +243,6 @@
      "codigo": "ZAFANOVO12",
      "descricao": "Válido em itens selecionados.",
      "titulo": "12% OFF na KaBuM! com cupom",
-     "verificadoHoje": true
-    },
-    {
-     "codigo": "CONFORTO10",
-     "descricao": "Válido em itens selecionados.",
-     "titulo": "Use código KaBuM! para garantir 10% OFF",
      "verificadoHoje": false
     },
     {
@@ -264,32 +258,38 @@
      "verificadoHoje": false
     },
     {
-     "codigo": "ZAFADINHO10",
-     "descricao": "Válido para placas de vídeo selecionadas. Aplique o cupom no carrinho de compras.",
-     "titulo": "Economize 10% em placas de vídeo",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "PERI10",
-     "descricao": "Válido para periféricos selecionados. Aplique o cupom no carrinho de compras.",
-     "titulo": "Suas compras com 10% OFF aplicando cupom KaBuM!",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "5OFFMAGALU",
-     "descricao": "Válido para notebooks e impressoras selecionados.",
-     "titulo": "Aproveite 5% OFF com cupom KaBuM!",
-     "verificadoHoje": false
-    },
-    {
      "codigo": "SUPORTE5",
      "descricao": "Válido para suportes selecionados. Aplique o cupom no carrinho de compras.",
      "titulo": "KaBuM! concede desconto de 5% com cupom",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "SOMDEPRAIA",
+     "descricao": "Válido para a caixa de som Aiwa Boombox Plus BBS-01-B, Bluetooth, 200W RMS. Aplique o cupom no carrinho de compras.",
+     "titulo": "Compre com código promocional KaBuM! e economize R$200",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "PLAYNOSOM",
+     "descricao": "Válido para o fone de ouvido sem fio gamer Sony Pulse Explore. Aplique o cupom no carrinho de compras.",
+     "titulo": "Aplique cupom KaBuM! e obtenha 40% de desconto",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "BOTAFORA",
+     "descricao": "Válido para produtos selecionados da Seleção Bota-Fora. Aplique o cupom no carrinho de compras.",
+     "titulo": "Temporada de descontos: Economize 40% com cupom KaBuM!",
+     "verificadoHoje": false
+    },
+    {
+     "codigo": "ZELDINHA",
+     "descricao": "Válido para o jogo The Legend of Zelda: Ocarina of Time para Nintendo Switch 2. Aplique o cupom no carrinho de compras.",
+     "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 15%",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2026-12-31T23:36:55.041Z"
+   "em": "2027-01-01T03:18:04.540Z"
   }
  ]
 }
