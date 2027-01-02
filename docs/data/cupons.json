@@ -1,5 +1,5 @@
 {
- "geradoEm": "2027-01-02T13:47:13.393Z",
+ "geradoEm": "2027-01-02T14:51:31.505Z",
  "lojas": [
   {
    "loja": "Mercado Livre",
@@ -57,7 +57,7 @@
     }
    ],
    "ok": true,
-   "em": "2027-01-02T13:47:13.393Z"
+   "em": "2027-01-02T14:51:31.505Z"
   },
   {
    "loja": "Amazon",
@@ -115,7 +115,7 @@
     }
    ],
    "ok": true,
-   "em": "2027-01-02T13:47:13.393Z"
+   "em": "2027-01-02T14:51:31.505Z"
   },
   {
    "loja": "Casas Bahia",
@@ -173,7 +173,7 @@
     }
    ],
    "ok": true,
-   "em": "2027-01-02T13:47:13.393Z"
+   "em": "2027-01-02T14:51:31.505Z"
   },
   {
    "loja": "Magalu",
@@ -231,7 +231,7 @@
     }
    ],
    "ok": true,
-   "em": "2027-01-02T13:47:13.393Z"
+   "em": "2027-01-02T14:51:31.505Z"
   },
   {
    "loja": "KaBuM",
@@ -249,12 +249,6 @@
      "codigo": "UPGRADE27",
      "descricao": "Válido em itens selecionados.",
      "titulo": "Cupom KaBuM! com 10% de desconto",
-     "verificadoHoje": false
-    },
-    {
-     "codigo": "TELINHA",
-     "descricao": "Válido nas compras da lista selecionada.",
-     "titulo": "Monitores com 5% de desconto",
      "verificadoHoje": false
     },
     {
@@ -286,10 +280,16 @@
      "descricao": "Válido para o jogo The Legend of Zelda: Ocarina of Time para Nintendo Switch 2. Aplique o cupom no carrinho de compras.",
      "titulo": "Super promo com cupom KaBuM!: Aproveite para economizar 15%",
      "verificadoHoje": false
+    },
+    {
+     "codigo": "METROID30",
+     "descricao": "Válido para o jogo Metroid Prime 4: Beyond para Nintendo Switch. Aplique o cupom no carrinho de compras.",
+     "titulo": "Economize 30% em seu pedido com cupom KaBuM!",
+     "verificadoHoje": false
     }
    ],
    "ok": true,
-   "em": "2027-01-02T13:47:13.393Z"
+   "em": "2027-01-02T14:51:31.505Z"
   }
  ]
 }
